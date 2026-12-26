@@ -1,0 +1,300 @@
+{
+  "not_expert_annotations": true,
+  "largest_anchor_score_gaps": [
+    {
+      "query_id": "kubernetes-train-manualv2-02482",
+      "source_group": "reference_kubectl_generated_kubectl_uncordon",
+      "query_type": "exact_technical_identifier",
+      "oracle_score": 1.0,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 1.0,
+      "optimal_strategies": [
+        "dense"
+      ],
+      "tie_choice": "dense",
+      "all_strategies_zero": false
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-03032",
+      "source_group": "reference_kubectl_generated_kubectl_debug",
+      "query_type": "troubleshooting",
+      "oracle_score": 1.0,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 1.0,
+      "optimal_strategies": [
+        "bm25",
+        "hybrid_rrf"
+      ],
+      "tie_choice": "bm25",
+      "all_strategies_zero": false
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-03686",
+      "source_group": "reference_kubectl_generated_kubectl_exec",
+      "query_type": "exact_technical_identifier",
+      "oracle_score": 1.0,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 1.0,
+      "optimal_strategies": [
+        "hybrid_rrf"
+      ],
+      "tie_choice": "hybrid_rrf",
+      "all_strategies_zero": false
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-01928",
+      "source_group": "tasks_manage-kubernetes-objects_declarative-config",
+      "query_type": "exact_technical_identifier",
+      "oracle_score": 0.6309297535714575,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 0.6309297535714575,
+      "optimal_strategies": [
+        "dense"
+      ],
+      "tie_choice": "dense",
+      "all_strategies_zero": false
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-02543",
+      "source_group": "reference_setup-tools_kubeadm_generated_kubeadm_certs_kubeadm_certs_renew",
+      "query_type": "exact_technical_identifier",
+      "oracle_score": 0.6309297535714575,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 0.6309297535714575,
+      "optimal_strategies": [
+        "bm25"
+      ],
+      "tie_choice": "bm25",
+      "all_strategies_zero": false
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-02717",
+      "source_group": "reference_kubernetes-api_common-definitions_local-object-reference",
+      "query_type": "exact_technical_identifier",
+      "oracle_score": 1.0,
+      "best_fixed_score": 0.43067655807339306,
+      "oracle_gap": 0.5693234419266069,
+      "optimal_strategies": [
+        "bm25",
+        "dense",
+        "hybrid_rrf"
+      ],
+      "tie_choice": "bm25",
+      "all_strategies_zero": false
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-02168",
+      "source_group": "tutorials_kubernetes-basics_update_update-intro",
+      "query_type": "troubleshooting",
+      "oracle_score": 1.0,
+      "best_fixed_score": 0.5,
+      "oracle_gap": 0.5,
+      "optimal_strategies": [
+        "hybrid_rrf"
+      ],
+      "tie_choice": "hybrid_rrf",
+      "all_strategies_zero": false
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-02427",
+      "source_group": "reference_kubectl_generated_kubectl_taint",
+      "query_type": "procedure_or_configuration",
+      "oracle_score": 1.0,
+      "best_fixed_score": 0.5,
+      "oracle_gap": 0.5,
+      "optimal_strategies": [
+        "bm25"
+      ],
+      "tie_choice": "bm25",
+      "all_strategies_zero": false
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-03461",
+      "source_group": "reference_kubernetes-api_config-and-storage-resources_csi-node-v1",
+      "query_type": "conceptual",
+      "oracle_score": 1.0,
+      "best_fixed_score": 0.5,
+      "oracle_gap": 0.5,
+      "optimal_strategies": [
+        "dense"
+      ],
+      "tie_choice": "dense",
+      "all_strategies_zero": false
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-02226",
+      "source_group": "reference_command-line-tools-reference_feature-gates-removed_index",
+      "query_type": "comparison_or_multi_section",
+      "oracle_score": 0.38685280723454163,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 0.38685280723454163,
+      "optimal_strategies": [
+        "dense"
+      ],
+      "tie_choice": "dense",
+      "all_strategies_zero": false
+    }
+  ],
+  "all_strategies_zero_examples": [
+    {
+      "query_id": "kubernetes-train-manualv2-00309",
+      "source_group": "concepts_services-networking_service",
+      "query_type": "comparison_or_multi_section",
+      "oracle_score": 0.0,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 0.0,
+      "optimal_strategies": [
+        "bm25",
+        "dense",
+        "hybrid_rrf",
+        "hybrid_rerank"
+      ],
+      "tie_choice": "bm25",
+      "all_strategies_zero": true
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-01643",
+      "source_group": "reference_node_kubelet-config-directory-merging",
+      "query_type": "conceptual",
+      "oracle_score": 0.0,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 0.0,
+      "optimal_strategies": [
+        "bm25",
+        "dense",
+        "hybrid_rrf",
+        "hybrid_rerank"
+      ],
+      "tie_choice": "bm25",
+      "all_strategies_zero": true
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-01947",
+      "source_group": "tasks_manage-kubernetes-objects_kustomization",
+      "query_type": "procedure_or_configuration",
+      "oracle_score": 0.0,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 0.0,
+      "optimal_strategies": [
+        "bm25",
+        "dense",
+        "hybrid_rrf",
+        "hybrid_rerank"
+      ],
+      "tie_choice": "bm25",
+      "all_strategies_zero": true
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-01972",
+      "source_group": "tasks_inject-data-application_distribute-credentials-secure",
+      "query_type": "comparison_or_multi_section",
+      "oracle_score": 0.0,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 0.0,
+      "optimal_strategies": [
+        "bm25",
+        "dense",
+        "hybrid_rrf",
+        "hybrid_rerank"
+      ],
+      "tie_choice": "bm25",
+      "all_strategies_zero": true
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-02497",
+      "source_group": "reference_kubectl_generated_kubectl_create_kubectl_create_deployment",
+      "query_type": "exact_technical_identifier",
+      "oracle_score": 0.0,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 0.0,
+      "optimal_strategies": [
+        "bm25",
+        "dense",
+        "hybrid_rrf",
+        "hybrid_rerank"
+      ],
+      "tie_choice": "bm25",
+      "all_strategies_zero": true
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-02591",
+      "source_group": "reference_setup-tools_kubeadm_generated_kubeadm_join",
+      "query_type": "comparison_or_multi_section",
+      "oracle_score": 0.0,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 0.0,
+      "optimal_strategies": [
+        "bm25",
+        "dense",
+        "hybrid_rrf",
+        "hybrid_rerank"
+      ],
+      "tie_choice": "bm25",
+      "all_strategies_zero": true
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-02886",
+      "source_group": "reference_setup-tools_kubeadm_kubeadm-init-phase",
+      "query_type": "procedure_or_configuration",
+      "oracle_score": 0.0,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 0.0,
+      "optimal_strategies": [
+        "bm25",
+        "dense",
+        "hybrid_rrf",
+        "hybrid_rerank"
+      ],
+      "tie_choice": "bm25",
+      "all_strategies_zero": true
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-02891",
+      "source_group": "reference_setup-tools_kubeadm_kubeadm-join",
+      "query_type": "procedure_or_configuration",
+      "oracle_score": 0.0,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 0.0,
+      "optimal_strategies": [
+        "bm25",
+        "dense",
+        "hybrid_rrf",
+        "hybrid_rerank"
+      ],
+      "tie_choice": "bm25",
+      "all_strategies_zero": true
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-02910",
+      "source_group": "reference_kubectl_kubectl",
+      "query_type": "exact_technical_identifier",
+      "oracle_score": 0.0,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 0.0,
+      "optimal_strategies": [
+        "bm25",
+        "dense",
+        "hybrid_rrf",
+        "hybrid_rerank"
+      ],
+      "tie_choice": "bm25",
+      "all_strategies_zero": true
+    },
+    {
+      "query_id": "kubernetes-train-manualv2-03213",
+      "source_group": "tasks_administer-cluster_namespaces",
+      "query_type": "conceptual",
+      "oracle_score": 0.0,
+      "best_fixed_score": 0.0,
+      "oracle_gap": 0.0,
+      "optimal_strategies": [
+        "bm25",
+        "dense",
+        "hybrid_rrf",
+        "hybrid_rerank"
+      ],
+      "tie_choice": "bm25",
+      "all_strategies_zero": true
+    }
+  ]
+}

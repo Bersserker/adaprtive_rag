@@ -1,0 +1,16 @@
+{
+  "source_run": "artifacts/runs/stage3/stage3-1798322390567674881-a0862018",
+  "source_manifest_sha256": "d3f6f549bb1ebab160b30b75a17d66debdb7dc836bcbe7419cf8fed0853ebdd2",
+  "report_script_sha256": "36ecb3ca3d7b8909f9092d09cf80794890a4e1fd344506fc51e265961a83e4b8",
+  "outputs_sha256": {
+    "STAGE3_RUN.json": "d3f6f549bb1ebab160b30b75a17d66debdb7dc836bcbe7419cf8fed0853ebdd2",
+    "ORACLE_PER_QUERY.csv": "557b3a98040c1dfcc9db49da2e35e063e971eb92c8a82b3c77065cefafdc2577",
+    "STAGE3_SUMMARY.json": "614872bbabfcf12e344e4de2274aacf8f5f5aabbfd28767c64c29c8052a7e429",
+    "INDEPENDENT_VERIFICATION.json": "8dd1ed70866bc37f2d621587684575432b57a41babf1790ff55ee18112a2a257",
+    "PROTOCOL_UPDATE.json": "ed2b1e05d1cf34c090cd91d5f92fbe8510295344d6d89443c7fee2f5730c1a1c",
+    "STAGE3_REPORT.md": "2ce96859c3c5de4a15f0b9c73bdae0f774ddfe4d3350b026d7c9787200342109",
+    "REVIEW_CASES.json": "6e5a5af0af2293e7bd6e459a231e38b0bda845f04c1d5f5ca24b976333c3ce95",
+    "PROTOCOL_STATE_BEFORE.json": "a11c1c6a9e8056de2736997169fc36bacbf1d6b9e709e33a95abf257eefa6ee9",
+    "PILOT_MATRIX.csv": "011a8655d5bdebef113c7d02293431792a0a6d29a6239c71c95455794bfa37d6"
+  }
+}

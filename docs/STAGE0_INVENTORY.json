@@ -1,0 +1,145 @@
+{
+  "stage": 0,
+  "status": "inventory_only",
+  "captured_at": "2026-12-26T22:58:33.911112+03:00",
+  "timezone": "Europe/Moscow",
+  "python": {
+    "version": "3.12.3",
+    "executable": "/usr/bin/python3",
+    "virtual_environment": false
+  },
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "tools": {
+    "python": null,
+    "python3": "/usr/bin/python3",
+    "uv": "/home/alex/.local/bin/uv",
+    "pip": "/usr/bin/pip",
+    "poetry": null,
+    "nvidia-smi": "/usr/bin/nvidia-smi",
+    "nvcc": null
+  },
+  "packages_in_system_python": {
+    "pip": "24.0",
+    "torch": null,
+    "sentence-transformers": null,
+    "transformers": null,
+    "numpy": null,
+    "scipy": null,
+    "scikit-learn": null,
+    "rank-bm25": null,
+    "faiss-cpu": null,
+    "PyYAML": "6.0.1",
+    "pytest": null,
+    "ruff": null,
+    "pandas": null,
+    "pyarrow": null
+  },
+  "checks": [
+    {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "stdout": "16e1f988d5c4d8a06a594f53369d5027588b10a7",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--short"
+      ],
+      "exit_code": 0,
+      "stdout": "?? adaptive_rag_thesis_md_bundle/\n?? oracl/",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "uv",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "uv 0.11.7 (x86_64-unknown-linux-gnu)",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "nvidia-smi",
+        "--query-gpu=name,driver_version,memory.total,memory.free",
+        "--format=csv"
+      ],
+      "exit_code": 9,
+      "stdout": "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "free",
+        "-b"
+      ],
+      "exit_code": 0,
+      "stdout": "total        used        free      shared  buff/cache   available\nMem:     33492434944  5362835456 24915640320   128086016  3733311488 28129599488\nSwap:     8589930496           0  8589930496",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "lscpu"
+      ],
+      "exit_code": 0,
+      "stdout": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           48 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  16\nOn-line CPU(s) list:                     0-15\nVendor ID:                               AuthenticAMD\nModel name:                              AMD Ryzen 7 5800H with Radeon Graphics\nCPU family:                              25\nModel:                                   80\nThread(s) per core:                      2\nCore(s) per socket:                      8\nSocket(s):                               1\nStepping:                                0\nFrequency boost:                         enabled\nCPU(s) scaling MHz:                      61%\nCPU max MHz:                             4465.2612\nCPU min MHz:                             403.4880\nBogoMIPS:                                6387.93\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif v_spec_ctrl umip pku ospke vaes vpclmulqdq rdpid overflow_recov succor smca fsrm debug_swap\nVirtualization:                          AMD-V\nL1d cache:                               256 KiB (8 instances)\nL1i cache:                               256 KiB (8 instances)\nL2 cache:                                4 MiB (8 instances)\nL3 cache:                                16 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-15\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Mitigation; Safe RET\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Mitigation; Clear CPU buffers\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace",
+      "stderr": ""
+    }
+  ],
+  "disk_bytes": {
+    "total": 271236096000,
+    "used": 210118356992,
+    "free": 47265161216
+  },
+  "input_sha256": {
+    "oracl/AGENTS.md": "5300a10441a549d1ca5800b5f975cea4c81b4b13a73d12fa0f966d7b8db2fcb6",
+    "oracl/PROMPT.md": "9ad67e33e3a2677a5b76c47a75a374670c2c81458b1888fe21eb89ed8a57f27b",
+    "oracl/PROTOCOL.yaml": "8ea44a433ae49e6392c052bb5911f914f329b4e23604df79ba15deb602b79ced",
+    "oracl/RUNBOOK.md": "da98598c8636195d69e46d5d67e5a1cc2683fc703d0bd3fca6dcba0ebfb675fd"
+  },
+  "protocol_status": "draft; input hash is not a freeze hash",
+  "gpu": {
+    "available": true,
+    "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "vram_bytes": 6442450944,
+    "execution_context": "host outside sandbox",
+    "reason": "Successful nvidia-smi and CUDA driver API initialization/device enumeration; PyTorch runtime not tested"
+  },
+  "adaptive_rag_skills": {
+    "available_in_session_catalog": false,
+    "local_search_found": false,
+    "fallback": "oracl instructions"
+  },
+  "scope": {
+    "downloads": false,
+    "dependency_installation": false,
+    "test_access": false,
+    "router_training": false,
+    "experiments": false
+  },
+  "gpu_recheck": {
+    "captured_at": "2026-12-26T23:11:33.036986+03:00",
+    "execution_context": "outside sandbox, approved read-only diagnostics",
+    "nvidia_smi_exit_code": 0,
+    "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "driver_version": "620.73.04",
+    "cuda_driver_api_version": 13050,
+    "cuInit_return_code": 0,
+    "cuDeviceGetCount_return_code": 0,
+    "device_count": 1,
+    "nvidia_smi_memory_mib": {
+      "total": 6144,
+      "used": 1006,
+      "free": 4795
+    },
+    "cuDeviceTotalMem_v2_bytes": 6082134016,
+    "torch_check": "not performed: torch absent from inspected system interpreter",
+    "conclusion": "Host CUDA driver API available; sandbox hides GPU device nodes. Original inventory retained as a historical sandbox observation."
+  }
+}

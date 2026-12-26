@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "scope": "development_only",
+  "synthetic": true,
+  "splits": {
+    "train": [
+      "synthetic-query-0",
+      "synthetic-query-1",
+      "synthetic-query-2",
+      "synthetic-query-3",
+      "synthetic-query-4"
+    ],
+    "validation": [
+      "synthetic-query-5",
+      "synthetic-query-6",
+      "synthetic-query-7",
+      "synthetic-query-8",
+      "synthetic-query-9"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "method": "independent_standard_library_rank_arithmetic",
+  "verified_at": "2026-12-27T01:24:33.030099+03:00",
+  "selection_cells": 2980,
+  "pilot_cells": 800,
+  "raw_files_unchanged": 4,
+  "prepared_outputs_unchanged": 25,
+  "bootstrap_replicates": 2000,
+  "blank_pool_rows": 2027
+}

@@ -1,0 +1,221 @@
+{
+  "queries": 200,
+  "source_groups": 200,
+  "best_fixed_strategy": "hybrid_rerank",
+  "strategy_metrics": {
+    "bm25": {
+      "recall_at_1": 0.58,
+      "recall_at_5": 0.805,
+      "recall_at_10": 0.86,
+      "mrr_at_10": 0.6688670634920635,
+      "ndcg_at_5": 0.6974643830882714
+    },
+    "dense": {
+      "recall_at_1": 0.5,
+      "recall_at_5": 0.79,
+      "recall_at_10": 0.84,
+      "mrr_at_10": 0.6201369047619048,
+      "ndcg_at_5": 0.6580365795620275
+    },
+    "hybrid_rrf": {
+      "recall_at_1": 0.565,
+      "recall_at_5": 0.84,
+      "recall_at_10": 0.895,
+      "mrr_at_10": 0.6831170634920635,
+      "ndcg_at_5": 0.7170532543507241
+    },
+    "hybrid_rerank": {
+      "recall_at_1": 0.69,
+      "recall_at_5": 0.92,
+      "recall_at_10": 0.945,
+      "mrr_at_10": 0.7825555555555556,
+      "ndcg_at_5": 0.8146744229187113
+    }
+  },
+  "oracle_score": 0.8876690528465276,
+  "best_fixed_score": 0.8146744229187113,
+  "oracle_gap": 0.07299462992781655,
+  "bootstrap": {
+    "confidence_level": 0.95,
+    "method": "paired_source_group_percentile",
+    "iterations": 2000,
+    "seed": 42,
+    "groups": 200,
+    "fixed_selection_uncertainty": "conditional_on_frozen_validation_choice",
+    "intervals": {
+      "oracle_score": [
+        0.850445340914392,
+        0.9216852637469005
+      ],
+      "best_fixed_score": [
+        0.7711071079095884,
+        0.8567703951760761
+      ],
+      "oracle_gap": [
+        0.048983300956995504,
+        0.09908850902729147
+      ]
+    }
+  },
+  "all_strategies_zero_queries": 10,
+  "strict_improvement_queries": 36,
+  "tied_optimum_queries": 153,
+  "oracle_tie_choice_distribution": {
+    "bm25": 135,
+    "dense": 32,
+    "hybrid_rrf": 5,
+    "hybrid_rerank": 28
+  },
+  "by_query_type": {
+    "comparison_or_multi_section": {
+      "queries": 40,
+      "oracle_score": 0.9004445640201499,
+      "best_fixed_score": 0.8580866454696942,
+      "oracle_gap": 0.042357918550455835,
+      "strategy_ndcg_at_5": {
+        "bm25": 0.7094783919238197,
+        "dense": 0.6937955050278535,
+        "hybrid_rrf": 0.7354127068750052,
+        "hybrid_rerank": 0.8580866454696942
+      }
+    },
+    "conceptual": {
+      "queries": 42,
+      "oracle_score": 0.920207436056606,
+      "best_fixed_score": 0.8731531268729353,
+      "oracle_gap": 0.04705430918367071,
+      "strategy_ndcg_at_5": {
+        "bm25": 0.7231290130159769,
+        "dense": 0.5806830097182244,
+        "hybrid_rrf": 0.6837203590357652,
+        "hybrid_rerank": 0.8731531268729353
+      }
+    },
+    "exact_technical_identifier": {
+      "queries": 42,
+      "oracle_score": 0.8677780581447017,
+      "best_fixed_score": 0.7071624004509198,
+      "oracle_gap": 0.16061565769378192,
+      "strategy_ndcg_at_5": {
+        "bm25": 0.6210791744269211,
+        "dense": 0.6857641691605816,
+        "hybrid_rrf": 0.6644950272552012,
+        "hybrid_rerank": 0.7071624004509196
+      }
+    },
+    "procedure_or_configuration": {
+      "queries": 40,
+      "oracle_score": 0.8410248796023925,
+      "best_fixed_score": 0.8081898698958044,
+      "oracle_gap": 0.03283500970658807,
+      "strategy_ndcg_at_5": {
+        "bm25": 0.662707118843058,
+        "dense": 0.6069910516987228,
+        "hybrid_rrf": 0.7089757735099941,
+        "hybrid_rerank": 0.8081898698958044
+      }
+    },
+    "troubleshooting": {
+      "queries": 36,
+      "oracle_score": 0.9105456129985809,
+      "best_fixed_score": 0.8308492172644547,
+      "oracle_gap": 0.07969639573412618,
+      "strategy_ndcg_at_5": {
+        "bm25": 0.7819086753993738,
+        "dense": 0.732918670289795,
+        "hybrid_rrf": 0.8058351508478956,
+        "hybrid_rerank": 0.8308492172644547
+      }
+    }
+  },
+  "selection": {
+    "strategy_id": "hybrid_rerank",
+    "validation_ndcg_at_5": {
+      "bm25": 0.6891384288784508,
+      "dense": 0.671916020322406,
+      "hybrid_rrf": 0.7410818534368248,
+      "hybrid_rerank": 0.8314202028737712
+    },
+    "query_count": 745,
+    "frozen_at": "2026-12-27T01:14:04.769958+03:00",
+    "selection_matrix_sha256": "2f6e069e4fc79c36f60a0be2902e0e417d3d7f1eb51834963c2f1608810429ed",
+    "pilot_scoring_started": false
+  },
+  "latency_ms": {
+    "selection": {
+      "bm25": {
+        "p50": 19.422951,
+        "p95": 34.48678979999999,
+        "sample_count": 745
+      },
+      "dense": {
+        "p50": 27.850786,
+        "p95": 39.87321739999998,
+        "sample_count": 745
+      },
+      "hybrid_rrf": {
+        "p50": 50.255982,
+        "p95": 71.58379339999999,
+        "sample_count": 745
+      },
+      "hybrid_rerank": {
+        "p50": 995.659886,
+        "p95": 1260.6547036,
+        "sample_count": 745
+      }
+    },
+    "pilot": {
+      "bm25": {
+        "p50": 20.1877165,
+        "p95": 36.800487749999974,
+        "sample_count": 400
+      },
+      "dense": {
+        "p50": 30.0399895,
+        "p95": 36.02793309999987,
+        "sample_count": 400
+      },
+      "hybrid_rrf": {
+        "p50": 54.878133500000004,
+        "p95": 92.41798679999297,
+        "sample_count": 400
+      },
+      "hybrid_rerank": {
+        "p50": 1090.4671625,
+        "p95": 1305.4871135499998,
+        "sample_count": 400
+      }
+    }
+  },
+  "decision": {
+    "exploratory_signal_threshold_met": true,
+    "minimum_gap": 0.03,
+    "positive_lower_95_ci": true,
+    "research_gate": "hold_for_verified_pool",
+    "router_training_authorized": false,
+    "reason": "Binary incomplete unverified anchors cannot establish confirmatory headroom"
+  },
+  "annotation_coverage": {
+    "source_anchor_pairs": 200,
+    "verified_graded_pairs": 0,
+    "unjudged_top5_pairs_by_strategy": {
+      "bm25": 839,
+      "dense": 842,
+      "hybrid_rrf": 832,
+      "hybrid_rerank": 816
+    },
+    "unjudged_metric_convention": 0,
+    "explicit_negative_labels": 0
+  },
+  "pooling": {
+    "status": "unjudged_pool_no_llm_annotation",
+    "rows": 2027,
+    "query_count": 200,
+    "top_k_per_strategy": 5,
+    "strategy_names_hidden_from_annotation_csv": true
+  },
+  "truncation_diagnostics": {
+    "embedding_input_calls_truncated": 0,
+    "reranker_pair_calls_truncated": 0
+  }
+}

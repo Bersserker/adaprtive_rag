@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "profile": "synthetic_test_doubles",
+  "seed": 42,
+  "strategies": ["bm25", "dense", "hybrid_rrf", "hybrid_rerank"],
+  "candidate_depth_per_backend": 50,
+  "rrf_constant": 60,
+  "rerank_candidate_depth": 50,
+  "saved_ranking_depth": 10,
+  "final_context_k": 5,
+  "bm25": {"k1": 1.5, "b": 0.75, "tokenizer": "technical_unicode_v1"},
+  "embedding": {"id": "authored_fixture_vectors", "revision": "synthetic-v1", "dimensions": 8, "normalize": true},
+  "reranker": {"id": "authored_fixture_scores", "revision": "synthetic-v1"},
+  "index_directory": "artifacts/smoke/retrieval_indexes",
+  "warmup_queries": 1,
+  "timing_repetitions": 2,
+  "stage2_max_queries": 5,
+  "quality_metrics": false
+}

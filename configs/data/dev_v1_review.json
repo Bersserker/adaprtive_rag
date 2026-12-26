@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "dataset_version": "dev_v1",
+  "source_revision": "f8194207544316e1db44ce1f0e81e5cf34a8055b",
+  "authorization": "User approved dev cleanup, train duplicate removal retaining eval, unrecoverable missing-anchor exclusion and source-anchor binary qrels for Pilot Oracle only.",
+  "missing_anchor_policy": "exclude_only_if_no_same_revision_id_or_index_recovery",
+  "duplicate_policy": "reviewed_equivalent_keep_eval_drop_train; conflicts_require_separate_review",
+  "duplicate_reviews": [
+    {
+      "train_id": "kubernetes-train-manualv2-00007",
+      "eval_id": "kubernetes-eval-manualv2-0305",
+      "decision": "confirmed_equivalent",
+      "rationale": "Both answers state that cross-namespace owner references are disallowed; both anchors contain the same supporting rule.",
+      "review_kind": "assistant_inspection_of_question_answer_and_released_anchors_not_expert_annotation",
+      "train_record_sha256": "227d56559e8758515c9143c7ea043e7ddb23959f890ae72e5b0576ddb16ce2a0",
+      "eval_record_sha256": "74715db142b4d623a9d6fff41e993a0304ce5d3337587a21bff5a6c77cb408e6",
+      "train_anchor_sha256": "a827e7d633ae10b3311ab32528bd385070648efc055983f7179a24cac1e240a7",
+      "eval_anchor_sha256": "1c44fcdf6ba6c0789183b0013a03356951b616cafdc868c3e91a43f938fb4580"
+    },
+    {
+      "train_id": "kubernetes-train-manualv2-00033",
+      "eval_id": "kubernetes-eval-manualv2-0291",
+      "decision": "confirmed_equivalent",
+      "rationale": "Both answers identify Prometheus format; the expanded eval answer does not contradict the shorter train answer.",
+      "review_kind": "assistant_inspection_of_question_answer_and_released_anchors_not_expert_annotation",
+      "train_record_sha256": "6354c377b2f9c3ab303af8368ca731e93e709041cf0b1ffce78e5bea2ada3011",
+      "eval_record_sha256": "b8bcdbf5ea6673595cc7b4d66f301abbfd1690eb57604e953190b03794cbd647",
+      "train_anchor_sha256": "9f23d5c6133d394681e315015572449bb969b7f44954d47d07cea1f0baae5354",
+      "eval_anchor_sha256": "3db9263386f07f572e280dfb0db5d93a3cf256728cfa33c6963d4938d0690a35"
+    },
+    {
+      "train_id": "kubernetes-train-manualv2-00242",
+      "eval_id": "kubernetes-eval-manualv2-1554",
+      "decision": "confirmed_equivalent",
+      "rationale": "Changing the active context and setting current-context in kubeconfig describe the same kubectl operation; both anchors support it.",
+      "review_kind": "assistant_inspection_of_question_answer_and_released_anchors_not_expert_annotation",
+      "train_record_sha256": "8b74e43e0ff9b43179b60818f573a4800c8f7592393b22386a1949bdcd0c5a24",
+      "eval_record_sha256": "f3189f1af3f6d491ac70215f79cc050588a0105fef98f473268a0282b5d5dfee",
+      "train_anchor_sha256": "2fb110762fff9e108244e987d20a99726be988f71ee64c01d0d047d65e0aa222",
+      "eval_anchor_sha256": "db1e00c63718f1c81c7bdf6ff4d7ade81fdcb631210b0bb99af7284d8452cae1"
+    },
+    {
+      "train_id": "kubernetes-train-manualv2-00332",
+      "eval_id": "kubernetes-eval-manualv2-0280",
+      "decision": "confirmed_equivalent",
+      "rationale": "Both answers recommend Gateway instead of Ingress; the eval answer expands the same fact supported by both anchors.",
+      "review_kind": "assistant_inspection_of_question_answer_and_released_anchors_not_expert_annotation",
+      "train_record_sha256": "d82fccbe1bf53f8e4b39f767542299a0f1793d862d6584f0b8aa46d52a4e9a5c",
+      "eval_record_sha256": "c1dac7d980c1dfb6008ac5c49e3daef31c489221e655fa220fe106c1542f4dbf",
+      "train_anchor_sha256": "897c20f00296b23ddfde1f0f48d6881700613beba5c3db9cef49acb12094c83c",
+      "eval_anchor_sha256": "20979f2ca0012fd4ef9352997282befd678eec06119ffca861b1a0b38305d95e"
+    }
+  ]
+}

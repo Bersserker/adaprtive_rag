@@ -1,0 +1,136 @@
+{
+  "created_at": "2026-12-26T23:31:43.796308+03:00",
+  "source_revision": "f8194207544316e1db44ce1f0e81e5cf34a8055b",
+  "scope": "development_only",
+  "synthetic": false,
+  "source_integrity_passed": false,
+  "scientific_ready": false,
+  "counts": {
+    "corpus_chunks": 7908,
+    "corpus_pages": 952,
+    "queries": {
+      "train": 3614,
+      "validation": 745
+    },
+    "query_pages": {
+      "train": 578,
+      "validation": 131
+    },
+    "graded_qrels": 0,
+    "reference_answer_exact_substrings": {
+      "train": 816,
+      "validation": 716
+    }
+  },
+  "issues": {
+    "missing_source_chunks": [
+      {
+        "query_id": "kubernetes-train-manualv2-02162",
+        "split": "train",
+        "source_chunk": "tutorials_kubernetes-basics_expose-6",
+        "source_page": "tutorials_kubernetes-basics_expose"
+      },
+      {
+        "query_id": "kubernetes-train-manualv2-02163",
+        "split": "train",
+        "source_chunk": "tutorials_kubernetes-basics_expose-8",
+        "source_page": "tutorials_kubernetes-basics_expose"
+      },
+      {
+        "query_id": "kubernetes-train-manualv2-02164",
+        "split": "train",
+        "source_chunk": "tutorials_kubernetes-basics_expose-10",
+        "source_page": "tutorials_kubernetes-basics_expose"
+      },
+      {
+        "query_id": "kubernetes-train-manualv2-02837",
+        "split": "train",
+        "source_chunk": "reference_kubernetes-api_extend-resources_mutating-webhook-configuration-v1-16",
+        "source_page": "reference_kubernetes-api_extend-resources_mutating-webhook-configuration-v1"
+      }
+    ],
+    "source_page_mismatches": [],
+    "duplicate_query_ids": [],
+    "duplicate_chunk_ids": [],
+    "cross_split_source_groups": [],
+    "cross_split_normalized_query_duplicates": [
+      [
+        {
+          "query_id": "kubernetes-train-manualv2-00007",
+          "split": "train"
+        },
+        {
+          "query_id": "kubernetes-eval-manualv2-0305",
+          "split": "validation"
+        }
+      ],
+      [
+        {
+          "query_id": "kubernetes-train-manualv2-00033",
+          "split": "train"
+        },
+        {
+          "query_id": "kubernetes-eval-manualv2-0291",
+          "split": "validation"
+        }
+      ],
+      [
+        {
+          "query_id": "kubernetes-train-manualv2-00242",
+          "split": "train"
+        },
+        {
+          "query_id": "kubernetes-eval-manualv2-1554",
+          "split": "validation"
+        }
+      ],
+      [
+        {
+          "query_id": "kubernetes-train-manualv2-00332",
+          "split": "train"
+        },
+        {
+          "query_id": "kubernetes-eval-manualv2-0280",
+          "split": "validation"
+        }
+      ]
+    ]
+  },
+  "duplicate_normalized_query_families_total": 5,
+  "corpus_fields": [
+    "chunk_index",
+    "id",
+    "page_id",
+    "page_kind",
+    "section",
+    "section_anchor",
+    "text",
+    "title",
+    "url"
+  ],
+  "query_fields": [
+    "answer",
+    "answer_mode",
+    "context_policy",
+    "id",
+    "page_kind",
+    "provenance",
+    "question",
+    "source_chunk",
+    "source_page"
+  ],
+  "raw_sha256": {
+    "LICENSE": "f84fd0e27a619fa5ad1e40665af6700b8c75fd46758b942abdd8f806bc2d0b91",
+    "corpus.jsonl": "f4f460ef95fcc2e910736b2e9b37d76def04cac55d998669189f0106ed4417d2",
+    "qa_train.jsonl": "c9485a800842f244ac6f2e7fd725c051230c9b33814b5f228afcf7b0e39ad9f2",
+    "qa_eval.jsonl": "bb5de2d9c46e51ce5fddc003e9dacf8a42f7b521af20b1e1b6a182e8f318c650"
+  },
+  "test_and_judge_labels": "not downloaded or opened; metadata filenames only",
+  "limitations": [
+    "source anchors are not independently verified, graded or exhaustive qrels",
+    "exact answer substring presence is a diagnostic, not relevance verification",
+    "semantic paraphrase/version audit not performed",
+    "test split content remains sealed; full split audit not performed",
+    "no automatic query exclusions, source-anchor repairs or split changes"
+  ]
+}

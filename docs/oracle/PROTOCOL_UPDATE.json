@@ -1,0 +1,9 @@
+{
+  "change_scope": "development_modes.binary_pilot execution metadata only",
+  "before_sha256": "4ad562bb07aed51b922d6424dbcd7c67b26dacfe287a6a5df1b8a6853909668e",
+  "after_sha256": "7bf0d7c6123314c62af86c659efb73ad59001a53c2b1ce73dc7c991e189fdec9",
+  "confirmatory_mapping_unchanged": true,
+  "freeze_status": "draft",
+  "frozen_config_hash": null,
+  "reason": "User requested stage3; record completed binary pilot and annotation hold without changing confirmatory methods"
+}

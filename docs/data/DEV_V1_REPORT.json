@@ -1,0 +1,270 @@
+{
+  "created_at": "2026-12-26T23:47:21.945246+03:00",
+  "status": "binary_pilot_data_ready_graded_research_not_ready",
+  "dataset_path": "data/processed/dev_v1",
+  "summary": {
+    "before": {
+      "train": 3614,
+      "validation": 745
+    },
+    "after": {
+      "train": 3606,
+      "validation": 745
+    },
+    "excluded_queries": 8,
+    "missing_anchor_exclusions": 4,
+    "recovered_chunks": 0,
+    "removed_cross_split_duplicates": 4,
+    "conflicting_duplicate_annotations": [],
+    "dataset_version": "dev_v1",
+    "evaluation_mode": "binary_pilot",
+    "binary_qrels": 4351,
+    "pilot_size": 200,
+    "fixed_selection_size": 745,
+    "corpus_chunks_preserved": 7908,
+    "raw_unchanged": true,
+    "expert_relevance_annotation_performed": false
+  },
+  "pilot_sampling": {
+    "seed": 42,
+    "size": 200,
+    "source_split": "train",
+    "algorithm": "sorted IDs, seeded category shuffle, scarce strata first, unique pages",
+    "query_type_source": "query_text_only_rules_v1_not_expert_annotation",
+    "requested_type_quotas": {
+      "comparison_or_multi_section": 40,
+      "conceptual": 40,
+      "exact_technical_identifier": 40,
+      "procedure_or_configuration": 40,
+      "troubleshooting": 40
+    },
+    "available_query_type_counts": {
+      "comparison_or_multi_section": 51,
+      "conceptual": 1392,
+      "exact_technical_identifier": 1778,
+      "procedure_or_configuration": 313,
+      "troubleshooting": 72
+    },
+    "selected_query_type_counts": {
+      "comparison_or_multi_section": 40,
+      "conceptual": 42,
+      "exact_technical_identifier": 42,
+      "procedure_or_configuration": 40,
+      "troubleshooting": 36
+    },
+    "distinct_source_groups": 200,
+    "fixed_selection_split": "validation",
+    "fixed_selection_source_groups_disjoint": true,
+    "results_used_for_sampling": false
+  },
+  "canonical_audit": {
+    "created_at": "2026-12-26T23:47:18.976328+03:00",
+    "scope": "development_only",
+    "synthetic": false,
+    "evaluation_mode": "binary_pilot",
+    "structural_validation_passed": true,
+    "scientific_ready": false,
+    "pilot_data_ready": true,
+    "counts": {
+      "documents": 952,
+      "chunks": 7908,
+      "queries": 4351,
+      "qrels": 4351,
+      "evidence_candidates": 4351
+    },
+    "split_counts": {
+      "train": 3606,
+      "validation": 745
+    },
+    "query_type_counts": {
+      "conceptual": 1781,
+      "exact_technical_identifier": 2063,
+      "procedure_or_configuration": 365,
+      "troubleshooting": 79,
+      "comparison_or_multi_section": 63
+    },
+    "independent_source_groups": 708,
+    "judged_queries": 0,
+    "source_anchor_positive_queries": 4351,
+    "qrel_covered_queries": 4351,
+    "unjudged_queries": 0,
+    "within_or_cross_split_duplicate_query_families": [
+      [
+        "kubernetes-train-manualv2-03534",
+        "kubernetes-train-manualv2-03541"
+      ]
+    ],
+    "cross_split_duplicate_query_families": [],
+    "cross_split_source_groups": [],
+    "duplicate_chunk_text_hash_groups": 68,
+    "full_test_leakage_audit": "not performed; test remains sealed",
+    "errors": [],
+    "scientific_blockers": [
+      "protocol and primary metric conflict still require agreement",
+      "manual paraphrase/version and pooled-judgment audit required",
+      "upstream chunking vs proposed 512/64 chunking decision required",
+      "source-anchor binary labels are Pilot Oracle only, not graded research"
+    ],
+    "table_sha256": {
+      "documents": "85af3c86dbba74b38d8151ccf4ba983af79ace7464eb2b65c3f28f5e9186362e",
+      "chunks": "aa1f66f130a612a34bf0a42661d390041252fc4aff99509548878efbc56a415d",
+      "queries": "c7d0362e9c10bb644442790084cef653a2efa5a55f9c69ff0140c27282c550bf",
+      "qrels": "3167e290ed1447b0cf578f17ed76eecd3834025f7f3c0ca05e661481e41f324b",
+      "evidence_candidates": "e20879c526ce83f95fc4ec97fdde10320e651d294e334be1943608fc3a9d0498"
+    }
+  },
+  "checks": [
+    {
+      "command": [
+        "make",
+        "prepare-dev"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "artifacts/reports/dev_v1/verify_preparation.log"
+    },
+    {
+      "command": [
+        "make",
+        "audit-data",
+        "MODE=binary_pilot",
+        "PROCESSED_DIR=data/processed/dev_v1"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "artifacts/reports/dev_v1/corrected_audit.log"
+    },
+    {
+      "command": [
+        "make",
+        "import-data",
+        "MODE=binary_pilot",
+        "PROCESSED_DIR=data/processed/dev_v1"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "artifacts/reports/dev_v1/corrected_import.log"
+    },
+    {
+      "command": [
+        "make",
+        "validate-data",
+        "MODE=binary_pilot",
+        "PROCESSED_DIR=data/processed/dev_v1"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "artifacts/reports/dev_v1/canonical_validation.log"
+    },
+    {
+      "command": [
+        "make",
+        "data-gate",
+        "MODE=binary_pilot",
+        "PROCESSED_DIR=data/processed/dev_v1"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "artifacts/reports/dev_v1/pilot_data_gate.log"
+    },
+    {
+      "command": [
+        "make",
+        "audit-data",
+        "MODE=graded_research"
+      ],
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "log": "artifacts/reports/dev_v1/original_strict_audit.log"
+    },
+    {
+      "command": [
+        "make",
+        "import-data",
+        "MODE=graded_research"
+      ],
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "log": "artifacts/reports/dev_v1/original_strict_import.log"
+    },
+    {
+      "command": [
+        "make",
+        "validate-data",
+        "MODE=graded_research",
+        "PROCESSED_DIR=data/processed/dev_v1"
+      ],
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "log": "artifacts/reports/dev_v1/mode_separation.log"
+    },
+    {
+      "command": [
+        "make",
+        "run"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "artifacts/reports/dev_v1/synthetic_smoke.log"
+    },
+    {
+      "command": [
+        "make",
+        "pilot-plan"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "artifacts/reports/dev_v1/pilot_plan.log"
+    }
+  ],
+  "tests": {
+    "last_command": "make check",
+    "passed": 48,
+    "lint": "passed",
+    "format": "passed"
+  },
+  "full_size_reproduction": {
+    "passed": true,
+    "compared_file_count": 16,
+    "content_sha256": {
+      "annotation_conflicts.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "chunk_lineage.jsonl": "f764f3023ca82d65d5ada14e326736b1373fda056fc6ecfd12fb6a9c2d2c4f7a",
+      "chunks.jsonl": "aa1f66f130a612a34bf0a42661d390041252fc4aff99509548878efbc56a415d",
+      "documents.jsonl": "85af3c86dbba74b38d8151ccf4ba983af79ace7464eb2b65c3f28f5e9186362e",
+      "evidence_candidates.jsonl": "e20879c526ce83f95fc4ec97fdde10320e651d294e334be1943608fc3a9d0498",
+      "excluded_queries.jsonl": "a1954c749478a0e73c7e0f22784873d565e22801e237f6ce9cbc1a3e5cbc1ae8",
+      "pilot/fixed_selection_qrels.jsonl": "1ca0337888fb46aaee69a25fd8df13fb95093499700f8ad029e5161ba0e51b90",
+      "pilot/fixed_selection_queries.jsonl": "ffd7db7e52ceea226048acd4e153e8f2e7bd66ab8112b8080f220a169588a331",
+      "pilot/qrels.jsonl": "4233cf8d57548d6342d1a41157e9ae78ff389d19b584cbe37183bc995000e3e9",
+      "pilot/queries.jsonl": "d60957d45b9acf8a473ff12cad9c4cf5f775c0c8a07c797fb28558a6bd04cb83",
+      "qrels.jsonl": "3167e290ed1447b0cf578f17ed76eecd3834025f7f3c0ca05e661481e41f324b",
+      "queries.jsonl": "c7d0362e9c10bb644442790084cef653a2efa5a55f9c69ff0140c27282c550bf",
+      "query_lineage.jsonl": "5968dbc14e21051ef20fba74bba871853227fe8f276445c2d03db5a0d2bb7ce5",
+      "pilot/manifest.json": "671efd01b870494758d80d3e03b20c026cb6badad3c74b20a0a6b140da2dbe73",
+      "pilot/protocol.json": "324b0e913e2dd9695653cd641c9bec774600b8e54ca27032b384ba00b6402aec",
+      "cleaning_summary.json": "c2fe5fa9ab491361e91584bb5705422cf16e79857669641d294656ea64e72067"
+    }
+  },
+  "protocol_change": {
+    "original_confirmatory_fields_unchanged": true,
+    "before_sha256": "8ea44a433ae49e6392c052bb5911f914f329b4e23604df79ba15deb602b79ced",
+    "after_sha256": "4ad562bb07aed51b922d6424dbcd7c67b26dacfe287a6a5df1b8a6853909668e",
+    "change": "Appended user-approved development_modes; main graded protocol remains draft"
+  },
+  "raw_sha256": {
+    "LICENSE": "f84fd0e27a619fa5ad1e40665af6700b8c75fd46758b942abdd8f806bc2d0b91",
+    "corpus.jsonl": "f4f460ef95fcc2e910736b2e9b37d76def04cac55d998669189f0106ed4417d2",
+    "qa_train.jsonl": "c9485a800842f244ac6f2e7fd725c051230c9b33814b5f228afcf7b0e39ad9f2",
+    "qa_eval.jsonl": "bb5de2d9c46e51ce5fddc003e9dacf8a42f7b521af20b1e1b6a182e8f318c650"
+  },
+  "preparation_manifest_sha256": "ad9b3aaef89197d4e62d18c72083f454975e7b105079aacfc99b8583b8042e7f",
+  "python": "3.12.3",
+  "no_test_data_access": true,
+  "no_new_downloads": true,
+  "heavy_models_run": false,
+  "router_trained": false,
+  "oracle_metrics_computed": false,
+  "pooling_status": "only source-seed rows and blank template; no real rankings yet",
+  "unjudged_metric_convention": "binary_pilot only: absent qrel pairs score as 0; they remain unknown in storage",
+  "binary_positives_independently_verified": false
+}

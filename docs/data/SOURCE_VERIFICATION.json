@@ -1,0 +1,71 @@
+{
+  "verified_at": "2026-12-26T23:25:03.868484+03:00",
+  "metadata_url": "https://huggingface.co/api/datasets/evgenypal/k8s-docs-rag-bench/revision/f8194207544316e1db44ce1f0e81e5cf34a8055b",
+  "tree_url": "https://huggingface.co/api/datasets/evgenypal/k8s-docs-rag-bench/tree/f8194207544316e1db44ce1f0e81e5cf34a8055b",
+  "repository": "evgenypal/k8s-docs-rag-bench",
+  "revision": "f8194207544316e1db44ce1f0e81e5cf34a8055b",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "type": "file",
+      "oid": "30e3ef6f303fd347e7993b90042efcab89269705",
+      "size": 2608,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "a298c013646ebd01fe488c8f6b4a38599fb62d57",
+      "size": 19047,
+      "path": "LICENSE"
+    },
+    {
+      "type": "file",
+      "oid": "3aa7fb855887877844d3846b2f591183af9077a7",
+      "size": 10106,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "f31c0ae16efa9d59fb0ef7defd7a01a2298482d5",
+      "size": 11036442,
+      "lfs": {
+        "oid": "f4f460ef95fcc2e910736b2e9b37d76def04cac55d998669189f0106ed4417d2",
+        "size": 11036442,
+        "pointerSize": 133
+      },
+      "xetHash": "a30c20e8183223ca0ae2d51b3dd87d3013688d82af8961dadefcef5ef943bf71",
+      "path": "corpus.jsonl"
+    },
+    {
+      "type": "file",
+      "oid": "36138ff9f321ac573ebd639f316aa9a2eda5d30b",
+      "size": 121046938,
+      "lfs": {
+        "oid": "6dce2a12927668934d84787e517b210f73fc0530852a59e8185569218e05276d",
+        "size": 121046938,
+        "pointerSize": 134
+      },
+      "xetHash": "75f1d34aa214b4ab90ce66e160c6416dfb5368048cbd3c2e0d871c03d8bec2e5",
+      "path": "judge_labels.jsonl"
+    },
+    {
+      "type": "file",
+      "oid": "ac80215bb7a7f600069cecc1ad48f6d2ae85c0e1",
+      "size": 347308,
+      "path": "qa_eval.jsonl"
+    },
+    {
+      "type": "file",
+      "oid": "7b179fa8ab7db5ebdc19ffbe398649139de9aa1b",
+      "size": 345440,
+      "path": "qa_test.jsonl"
+    },
+    {
+      "type": "file",
+      "oid": "abbdbd397fcf4466e182e3e5c60fe5d19f89a780",
+      "size": 1615871,
+      "path": "qa_train.jsonl"
+    }
+  ],
+  "content_accessed": "repository metadata only; no dataset rows"
+}

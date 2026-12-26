@@ -1,0 +1,88 @@
+{
+  "run_id": "stage3-1798322390567674881-a0862018",
+  "stage": 3,
+  "status": "passed",
+  "started_at": "2026-12-27T00:59:50.569811+03:00",
+  "plan_sha256": "01a21978d27ef5237d62007a7a00929dcc47524536c481aac90d54fd242e1e86",
+  "plan": "docs/oracle/STAGE3_PLAN.json",
+  "dependencies": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "torch": "2.16.0",
+    "transformers": "4.57.6"
+  },
+  "hardware": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "git_revision": "16e1f988d5c4d8a06a594f53369d5027588b10a7",
+  "git_dirty": true,
+  "test_access": false,
+  "router_training": false,
+  "confirmatory_thesis_claim": false,
+  "inputs": {
+    "preparation_manifest_sha256": "ad9b3aaef89197d4e62d18c72083f454975e7b105079aacfc99b8583b8042e7f",
+    "corpus_sha256": "aa1f66f130a612a34bf0a42661d390041252fc4aff99509548878efbc56a415d",
+    "pilot_spec_sha256": "324b0e913e2dd9695653cd641c9bec774600b8e54ca27032b384ba00b6402aec",
+    "counts": {
+      "selection": 745,
+      "pilot": 200
+    },
+    "group_counts": {
+      "selection": 131,
+      "pilot": 200
+    },
+    "phase_files_sha256": {
+      "fixed_selection_queries.jsonl": "ffd7db7e52ceea226048acd4e153e8f2e7bd66ab8112b8080f220a169588a331",
+      "fixed_selection_qrels.jsonl": "1ca0337888fb46aaee69a25fd8df13fb95093499700f8ad029e5161ba0e51b90",
+      "queries.jsonl": "d60957d45b9acf8a473ff12cad9c4cf5f775c0c8a07c797fb28558a6bd04cb83",
+      "qrels.jsonl": "4233cf8d57548d6342d1a41157e9ae78ff389d19b584cbe37183bc995000e3e9"
+    },
+    "zero_idcg_queries": 0,
+    "all_prepared_hashes_verified": true
+  },
+  "indexing": {
+    "cache": {
+      "bm25": {
+        "reused": true,
+        "key": "bf08f420c2f548c7038488aacca90fa9015cbaca5e5bbcbaee664e6f41ecb30f"
+      },
+      "dense": {
+        "reused": true,
+        "key": "f78970355b888deaed60763dc8998a032ff4a46b81d755f04204272bc5c76769"
+      }
+    },
+    "index_load_or_build_ms": 341.428055000506,
+    "model_initialization_ms": 8905.636653998954,
+    "runtime": {
+      "device": "cuda",
+      "dtype": "float16",
+      "cpu_fallback": false,
+      "cuda_build": "13.2",
+      "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU"
+    },
+    "model_test_doubles": false
+  },
+  "chunk_count": 7908,
+  "matrix_cells": {
+    "selection": 2980,
+    "pilot": 800
+  },
+  "finished_at": "2026-12-27T01:22:19.529795+03:00",
+  "errors": [],
+  "output_sha256": {
+    "selection_rankings.jsonl": "650c505f6bf0680aa48a045cc52a6f5adc27831a06ece62cf49c862e60724bf9",
+    "annotation_pool.csv": "be6c7650f994a25001657d54b0c1802b23d345f2b3a5110a9437723f8a933880",
+    "pilot_timings.jsonl": "2d84d187bb3d1e33219df2e653fb6b736c99da425071cb6ab0dd09fc3f444edd",
+    "registered_plan.json": "01a21978d27ef5237d62007a7a00929dcc47524536c481aac90d54fd242e1e86",
+    "pilot_matrix.csv": "011a8655d5bdebef113c7d02293431792a0a6d29a6239c71c95455794bfa37d6",
+    "errors.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "summary.json": "614872bbabfcf12e344e4de2274aacf8f5f5aabbfd28767c64c29c8052a7e429",
+    "progress.json": "2d0181fce7299103beaf7bffccda41d31a712205088489332c9c7e8027aa4fda",
+    "oracle_per_query.jsonl": "b8b8059767a259eff32e5518ba5c2e72d4a44c6e80adacbbf6eb30c7fcbaf472",
+    "bootstrap_replicates.jsonl": "a547206724052a7b6148645c96ad6d1eaac7d853cf442f5c6916014d14cf74dc",
+    "pilot_rankings.jsonl": "fc0953c9f4c342cefc793d1f6cab86497932529c4f5870b11ed2ece244183b80",
+    "best_fixed_selection.json": "0c1c330a607f613102b231945c444e75cb7e2d1bf5f227a5cb1fca2513f85da2",
+    "annotation_pool.provenance.json": "37594088f1a78526feaf6090c7a49fa7cc23597526b0e01a58334d2f140d4a0f",
+    "selection_timings.jsonl": "46d4b1556ee50234ebef1ae8797b6db025c7e411e661158378a140ed16d20b63",
+    "pilot_matrix.jsonl": "da5a3857aab022204e5fa3c6ea6881b650faa0068c25aff5d8716eb8896ce648",
+    "selection_matrix.jsonl": "2f6e069e4fc79c36f60a0be2902e0e417d3d7f1eb51834963c2f1608810429ed"
+  }
+}

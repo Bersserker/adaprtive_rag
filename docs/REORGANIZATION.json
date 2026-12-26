@@ -1,0 +1,148 @@
+{
+  "performed_at": "2026-12-26T23:14:49.844970+03:00",
+  "reason": "User requested folder structure optimization and README update.",
+  "deleted_files": [],
+  "files": [
+    {
+      "old_path": "introduction.md",
+      "new_path": "thesis/introduction.md",
+      "sha256_before_move": "7df6d4e073e0d17dbdf5c9145dfb201e3e5b85b90a1e2bc59e2ee4dd2c2a103e",
+      "sha256_after_reorganization": "7df6d4e073e0d17dbdf5c9145dfb201e3e5b85b90a1e2bc59e2ee4dd2c2a103e",
+      "content_change": null
+    },
+    {
+      "old_path": "chapter_1.md",
+      "new_path": "thesis/chapter_1.md",
+      "sha256_before_move": "90f682643bd3853d57def2db64093b911b64ad045573f310a6009dd433223225",
+      "sha256_after_reorganization": "02399f5dc853d85c5a9362158c60ececdf41a746f10c7e95b213b27a87c29803",
+      "content_change": "Updated paths to research notes in citation convention only."
+    },
+    {
+      "old_path": "references.bib",
+      "new_path": "thesis/references.bib",
+      "sha256_before_move": "af0249fd560e41d4ee0429fae7741392356b07baa0c65fc0408bdd19222fc89c",
+      "sha256_after_reorganization": "af0249fd560e41d4ee0429fae7741392356b07baa0c65fc0408bdd19222fc89c",
+      "content_change": null
+    },
+    {
+      "old_path": "research_plan.md",
+      "new_path": "research/research_plan.md",
+      "sha256_before_move": "81a51edd9801599c94178ddc4d9a12613d3108000dd11a8bde2d339e057142a9",
+      "sha256_after_reorganization": "81a51edd9801599c94178ddc4d9a12613d3108000dd11a8bde2d339e057142a9",
+      "content_change": null
+    },
+    {
+      "old_path": "literature_matrix.md",
+      "new_path": "research/literature_matrix.md",
+      "sha256_before_move": "b3c9ea1fefc42d211e1561f2807acdcdeb0e1790e54635abcfa3c09dc2179c08",
+      "sha256_after_reorganization": "8209c9414cd6b128229ad47adbfe4408b1eb13f998c1c3f0f53e9086cddd8405",
+      "content_change": "Updated bibliography path description only."
+    },
+    {
+      "old_path": "research_gaps.md",
+      "new_path": "research/research_gaps.md",
+      "sha256_before_move": "9e7459ad485419d76c094d3ce04cb983c65b877b02a6899e168d563cde659fb5",
+      "sha256_after_reorganization": "9e7459ad485419d76c094d3ce04cb983c65b877b02a6899e168d563cde659fb5",
+      "content_change": null
+    },
+    {
+      "old_path": "bibliography_verification.md",
+      "new_path": "research/bibliography_verification.md",
+      "sha256_before_move": "01a7c8bb9f2b58505d5a73e8c0189c5a7619c49ff6f4ef9c43600067e63c8d07",
+      "sha256_after_reorganization": "01a7c8bb9f2b58505d5a73e8c0189c5a7619c49ff6f4ef9c43600067e63c8d07",
+      "content_change": null
+    },
+    {
+      "old_path": "review_report.md",
+      "new_path": "research/review_report.md",
+      "sha256_before_move": "eeac740d07e51df3c2cdd3f4f5a7ee1816bb420f1511493d3af3877b6e187b97",
+      "sha256_after_reorganization": "eeac740d07e51df3c2cdd3f4f5a7ee1816bb420f1511493d3af3877b6e187b97",
+      "content_change": null
+    },
+    {
+      "old_path": "docs/Тепляков_А_Н_заявка_на_обоснование_темы_ВКР.docx",
+      "new_path": "docs/originals/Тепляков_А_Н_заявка_на_обоснование_темы_ВКР.docx",
+      "sha256_before_move": "206b542f670074ef3e3a60b42421d0ec51c8a825984e5056abb8a16d6d156cea",
+      "sha256_after_reorganization": "206b542f670074ef3e3a60b42421d0ec51c8a825984e5056abb8a16d6d156cea",
+      "content_change": null
+    },
+    {
+      "old_path": "docs/план_Тепляков_А_Н.docx",
+      "new_path": "docs/originals/план_Тепляков_А_Н.docx",
+      "sha256_before_move": "5d03c7c9e0cfbed7393eaefa5bce3ee455e3931503eb57f002fd9fb5ffd7f8a3",
+      "sha256_after_reorganization": "5d03c7c9e0cfbed7393eaefa5bce3ee455e3931503eb57f002fd9fb5ffd7f8a3",
+      "content_change": null
+    },
+    {
+      "old_path": "adaptive_rag_thesis_md_bundle.zip",
+      "new_path": "archive/imports/adaptive_rag_thesis_md_bundle.zip",
+      "sha256_before_move": "9f9d39764f465a1bc7f88e03295616b49a9e8d9b074844d0add8293a512ebe11",
+      "sha256_after_reorganization": "9f9d39764f465a1bc7f88e03295616b49a9e8d9b074844d0add8293a512ebe11",
+      "content_change": null
+    },
+    {
+      "old_path": "adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/CODEX_TASK.md",
+      "new_path": "archive/imports/adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/CODEX_TASK.md",
+      "sha256_before_move": "fa9b5f581938c05b5f32ec7fa4de1a6d8574e2cbfa0aaab12d5c766a51d77e80",
+      "sha256_after_reorganization": "fa9b5f581938c05b5f32ec7fa4de1a6d8574e2cbfa0aaab12d5c766a51d77e80",
+      "content_change": null
+    },
+    {
+      "old_path": "adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/README.md",
+      "new_path": "archive/imports/adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/README.md",
+      "sha256_before_move": "35291f2bcfdde677722360bebe2c546da4f15e0c87f473511b8365101bfe14bb",
+      "sha256_after_reorganization": "35291f2bcfdde677722360bebe2c546da4f15e0c87f473511b8365101bfe14bb",
+      "content_change": null
+    },
+    {
+      "old_path": "adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/research/bibliography_verification.md",
+      "new_path": "archive/imports/adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/research/bibliography_verification.md",
+      "sha256_before_move": "ae272ad04c000e616124c9c66bcdcc1ea34006bcfeee78dabf0b43cbabbcf7e0",
+      "sha256_after_reorganization": "ae272ad04c000e616124c9c66bcdcc1ea34006bcfeee78dabf0b43cbabbcf7e0",
+      "content_change": null
+    },
+    {
+      "old_path": "adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/research/literature_matrix.md",
+      "new_path": "archive/imports/adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/research/literature_matrix.md",
+      "sha256_before_move": "d628b0ae6061cd94b1d627e55a54f895da4a500d07596374870e891fd626beea",
+      "sha256_after_reorganization": "d628b0ae6061cd94b1d627e55a54f895da4a500d07596374870e891fd626beea",
+      "content_change": null
+    },
+    {
+      "old_path": "adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/research/research_gaps.md",
+      "new_path": "archive/imports/adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/research/research_gaps.md",
+      "sha256_before_move": "6a82951556c646e3e12cb4fec36a1c0621781686e115732f15c5f7b110f7784c",
+      "sha256_after_reorganization": "6a82951556c646e3e12cb4fec36a1c0621781686e115732f15c5f7b110f7784c",
+      "content_change": null
+    },
+    {
+      "old_path": "adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/research/research_plan.md",
+      "new_path": "archive/imports/adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/research/research_plan.md",
+      "sha256_before_move": "8e3bacca6f01024e7b83ad0231704a3eaf479261847accfce9d8ede3ead28d9e",
+      "sha256_after_reorganization": "8e3bacca6f01024e7b83ad0231704a3eaf479261847accfce9d8ede3ead28d9e",
+      "content_change": null
+    },
+    {
+      "old_path": "adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/thesis/chapter_1.md",
+      "new_path": "archive/imports/adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/thesis/chapter_1.md",
+      "sha256_before_move": "e16f35fc797257e2dc38d914c6bf8a1902df4e926310308eeeb20a8b7435016d",
+      "sha256_after_reorganization": "e16f35fc797257e2dc38d914c6bf8a1902df4e926310308eeeb20a8b7435016d",
+      "content_change": null
+    },
+    {
+      "old_path": "adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/thesis/introduction.md",
+      "new_path": "archive/imports/adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/thesis/introduction.md",
+      "sha256_before_move": "995627f4e217e3d430b878272ef5cb1fa0cc45ddc37ad2b1274eceff04476b57",
+      "sha256_after_reorganization": "995627f4e217e3d430b878272ef5cb1fa0cc45ddc37ad2b1274eceff04476b57",
+      "content_change": null
+    },
+    {
+      "old_path": "adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/thesis/references.bib",
+      "new_path": "archive/imports/adaptive_rag_thesis_md_bundle/adaptive_rag_thesis/thesis/references.bib",
+      "sha256_before_move": "3edc4cbd61effc772a56241e2cc9b51bd916e341b24ea9c1732172ba8fb0d072",
+      "sha256_after_reorganization": "3edc4cbd61effc772a56241e2cc9b51bd916e341b24ea9c1732172ba8fb0d072",
+      "content_change": null
+    }
+  ],
+  "note": "All 20 moved files were hash-verified immediately after relocation. Two working Markdown files subsequently received path-only edits. Archive snapshots, Word originals, bibliography and oracl inputs were preserved byte-for-byte."
+}

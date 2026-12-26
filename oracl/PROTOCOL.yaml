@@ -1,0 +1,118 @@
+# Предлагаемый протокол. До согласования и freeze все значения предварительные.
+# Поменять только с обоснованием и до просмотра тестовых результатов.
+status: draft
+research_title: "Разработка метода адаптивного выбора стратегии извлечения контекста в RAG-системах для технической документации"
+seed: 42
+data:
+  preferred_candidate: "K8s Docs RAG Bench"
+  verify_source_license_revision_and_qrels: true
+  fallback: "version-pinned open Kubernetes or approved technical documentation"
+  split_policy: "official if leakage audit passes; group paraphrase families"
+  pilot_split: development_only
+  sealed_test: true
+  evidence_granularity: chunk_if_verified_else_document
+  graded_relevance: [0, 1, 2, 3]
+  binary_relevance_minimum: 2
+  unlabeled_policy: "unjudged; disclose evaluation convention and pooled coverage"
+  query_types:
+    - exact_technical_identifier
+    - conceptual
+    - procedure_or_configuration
+    - troubleshooting
+    - comparison_or_multi_section
+retrieval:
+  strategies: [bm25, dense, hybrid_rrf, hybrid_rerank]
+  common_corpus: true
+  shared_chunking:
+    method: heading_aware
+    max_tokens: 512
+    overlap_tokens: 64
+    status: proposed
+  embedding_model: BAAI/bge-m3
+  embedding_revision: null  # pin after verifying actual model
+  reranker_model: BAAI/bge-reranker-v2-m3
+  reranker_revision: null  # pin after verifying actual model
+  candidate_depth_per_backend: 50
+  rrf_constant: 60
+  rerank_candidate_depth: 50
+  primary_k: 5
+  additional_k: [1, 3, 10]
+  candidate_tie_order: chunk_id
+oracle:
+  primary_metric: ndcg_at_5
+  gain: exponential
+  strategy_tie_order: [bm25, dense, hybrid_rrf, hybrid_rerank]
+  fixed_selection_split: validation
+  pilot_min_absolute_gap: 0.03
+  require_positive_lower_ci_for_confirmed_gate: true
+  min_pilot_size: null  # agree after available-data inventory and grouping
+router:
+  primary: logistic_regression
+  features: [tfidf, query_length, technical_indicators]
+  optional_development_alternative: expected_quality_regression
+  training_labels: train_oracle
+  tuning_split: validation
+  inference_requires_only_query: true
+  secondary_cost_aware_policy: disabled
+evaluation:
+  metrics:
+    retrieval: [ndcg_at_5, recall_at_k, mrr_at_k, regret, recovered_oracle_gap]
+    answer: [answer_correctness, groundedness]
+    cost: [retrieval_latency_p50_ms, retrieval_latency_p95_ms, calls, input_tokens, output_tokens]
+  primary_zero_idcg_handling: "exclude from primary common universe and report counts separately"
+  baselines: [bm25, dense, hybrid_rrf, hybrid_rerank, best_fixed_validation, seeded_random, heuristic_router, adaptive_router, oracle]
+  bootstrap:
+    confidence_level: 0.95
+    iterations: 2000
+    unit: independent_query_group
+    paired: true
+  hypothesis:
+    minimum_absolute_ndcg_gain_vs_best_fixed: 0.02
+    require_positive_paired_ci_lower: true
+    maximum_online_p95_ratio_vs_best_fixed: 1.2
+  latency:
+    include_router_features_and_selected_retriever: true
+    same_hardware_and_cache_regime: true
+    cached_replay_as_online_latency: false
+  ablation: [without_technical_features, without_tfidf_or_heuristic_only]
+generation:
+  model: null  # agree local model and revision after hardware/quality check
+  common_prompt: true
+  common_context_token_budget: null  # freeze before evaluation
+  temperature: 0
+  evaluation_subset: null  # preregister, same for all methods
+  report_actual_judgment_source: true
+freeze:
+  require_user_confirmation_before_test: true
+  frozen_config_hash: null
+
+# User-approved exception for preliminary binary Pilot Oracle. Confirmatory settings above
+# are unchanged; source-anchor binary labels cannot confirm the thesis hypothesis.
+development_modes:
+  graded_research:
+    status: draft_not_ready
+    relevance_scale: [0, 1, 2, 3]
+    binary_relevance_minimum: 2
+    require_verified_evidence_spans: true
+  binary_pilot:
+    status: stage3_completed_exploratory_hold_for_verified_pool
+    dataset_version: data/processed/dev_v1
+    specification: configs/evaluation/pilot_binary.json
+    cleanup_review: configs/data/dev_v1_review.json
+    qrels_scope: pilot_oracle_only
+    positive_source_chunk_relevance: 1
+    binary_relevance_minimum: 1
+    unjudged_storage: absent
+    unjudged_metric_convention: 0
+    expert_annotation_claimed: false
+    chunking: preserve_pinned_upstream_chunks_for_source_anchor_mapping
+    training_pilot_queries: 200
+    seed: 42
+    fixed_selection_split: independent_validation_source_page_groups
+    confirmatory_hypothesis_test: false
+    test_access: false
+    heavy_model_execution_this_iteration: true
+    execution_protocol: docs/oracle/STAGE3_PROTOCOL.md
+    registered_plan: docs/oracle/STAGE3_PLAN.json
+    execution_report: docs/oracle/STAGE3_REPORT.md
+    router_training: false

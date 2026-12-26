@@ -1,0 +1,62 @@
+# Python environments and generated caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints/
+.hypothesis/
+
+# Credentials and private local configuration
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# Raw/private data and generated experiment artifacts. Fixtures remain trackable.
+/data/raw/
+/data/processed/
+/data/splits/
+/artifacts/
+/models/
+/downloads/
+.cache/
+/.uv-cache/
+/data/private/
+/data/sealed/
+/data/test/
+# Fixtures and provenance/configuration files stay trackable.
+!data/fixtures/
+
+# Downloaded weights, including accidentally placed root-level checkpoints
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.bin
+
+# Interrupted downloads and local/editor files
+*.part
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*~

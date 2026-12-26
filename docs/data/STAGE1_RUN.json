@@ -1,0 +1,114 @@
+{
+  "stage": 1,
+  "created_at": "2026-12-26T23:31:43.980549+03:00",
+  "status": "engineering_passed_scientific_import_blocked",
+  "source_revision": "f8194207544316e1db44ce1f0e81e5cf34a8055b",
+  "git_revision": "16e1f988d5c4d8a06a594f53369d5027588b10a7",
+  "git_dirty": true,
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "hardware": "CPU-only import/audit/smoke; host RTX 3060 Laptop CUDA verified in stage 0 but unused",
+  "dependencies": {
+    "adaptive-rag-research": "0.1.0",
+    "pytest": "9.2.0",
+    "ruff": "0.17.8",
+    "iniconfig": "2.3.1",
+    "packaging": "26.4",
+    "pluggy": "1.7.0",
+    "pygments": "2.21.1"
+  },
+  "build_backend": "hatchling==1.33.0",
+  "seed": 42,
+  "test_count_passed": 36,
+  "test_runtime_seconds": 0.13,
+  "commands": [
+    {
+      "command": [
+        "make",
+        "stage1"
+      ],
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "log": "artifacts/reports/stage1_checks.log"
+    },
+    {
+      "command": [
+        "make",
+        "import-data"
+      ],
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "log": "artifacts/reports/import_attempt.log"
+    },
+    {
+      "command": [
+        "make",
+        "run"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "artifacts/reports/run_smoke.log"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "artifacts/reports/git_diff_check.log"
+    }
+  ],
+  "downloaded_bytes": 13018668,
+  "models_downloaded": false,
+  "test_dataset_accessed": false,
+  "paid_calls": 0,
+  "scientific_dataset_published": false,
+  "retrieval_metrics_computed": false,
+  "router_trained": false,
+  "expected_failures": "make stage1 and import-data fail due to raw-source integrity; no rows excluded or repaired",
+  "source_input_hashes_unchanged": true,
+  "ignore_checks": {
+    "ignored": [
+      ".env",
+      ".venv/bin/python",
+      ".cache/uv/probe",
+      "data/raw/k8s_docs/corpus.jsonl",
+      "data/processed/probe.jsonl",
+      "data/splits/probe.json",
+      "artifacts/reports/raw_audit.json",
+      "weights.safetensors",
+      "secret.key",
+      "data/sealed/probe.jsonl"
+    ],
+    "trackable": [
+      ".env.example",
+      "uv.lock",
+      "configs/data/k8s_docs.json",
+      "data/fixtures/synthetic/queries.jsonl",
+      "docs/data/DATA_CARD.md",
+      "src/adaptive_rag/data/source.py"
+    ]
+  },
+  "code_and_config_sha256": {
+    "Makefile": "6efaacf7b673663da924a766337830082e63bd0206a4e57f877788134cbc9505",
+    "pyproject.toml": "777b64bb53d4090d6f78162b0ffec47538f1670bf93f972d3c20f999387c29cc",
+    "uv.lock": "e0977128c69fb6ed5dcfae5f89b29e516291131d7fb290ef81f52be26ab388ac",
+    ".gitignore": "69fc155c2301f47b9468555e9c4a3814294152cf37d1821705cab38f8a76ef87",
+    "src/adaptive_rag/__init__.py": "6e1edadc0dedbf4950c09948b588d9168de16bacf16a963efbc479b86acd04fa",
+    "src/adaptive_rag/cli/__init__.py": "e8a4ab0517b93301468f6493d7a58ec44584b317a359e6bf2e6a819232ca8d43",
+    "src/adaptive_rag/cli/__main__.py": "e586ed2564d50d3b442dd973b872634e177f2f47bdca146ac1d5fa8d99971fc6",
+    "src/adaptive_rag/data/__init__.py": "1d465fbe9ea707475c92b08687d9ea596d844e7a0802d0f9aa72c5aa3b36f19f",
+    "src/adaptive_rag/data/audit.py": "2f2fa37cbeba63bdc09467f9298644033c704ca2ffefeae72dde974123ff7bbd",
+    "src/adaptive_rag/data/importer.py": "14a4452de4d8da156d3786daf72ec394bbb2cc0fe98f27e40e4744202f71c997",
+    "src/adaptive_rag/data/io.py": "603a8d10f9744b8db6f5999f85f811c263b3b0e4bad2aceb9bcc166b4d751ebd",
+    "src/adaptive_rag/data/source.py": "464de1f514a5b4756f6f879cd2225bdb47468f264a813bca379971207e64b5f6",
+    "src/adaptive_rag/data/validate.py": "d0c0d6949a42b8e5d01b2e155348823ba62fd6256d18468b0adbb4688ae8cf9f",
+    "tests/integration/test_import.py": "262102a83eb86d28c4783f508b27a0c2f15c14627c4e1ada813133adce807ea1",
+    "tests/unit/test_data_validation.py": "03d44d8524e7f4e33c0e9bf1f66acc8c0daec7ac107b4ce82b401588fecdd213",
+    "tests/unit/test_source.py": "7619448cf594ae0ddc1e1f3ab28fb6a36d59d37c7df08300adcafc52fdd587b9",
+    "configs/data/k8s_docs.json": "97b8ea4c03444b9ef89bd1573fa5a4d40619d614e8feac386e9aa9088a4eb88b"
+  },
+  "audit_sha256": "9e498643f6808bcc68bbb556927e9dd3213d17ae05006bac759e3473e341d9d3"
+}

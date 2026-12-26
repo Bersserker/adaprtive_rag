@@ -1,0 +1,201 @@
+query_id,source_group,query_type,oracle_score,best_fixed_score,oracle_gap,optimal_strategies,tie_choice,all_strategies_zero
+kubernetes-train-manualv2-00042,concepts_cluster-administration_system-traces,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00076,concepts_architecture_control-plane-node-communication,conceptual,1.0,1.0,0.0,"['bm25', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00088,concepts_architecture_mixed-version-proxy,troubleshooting,0.6309297535714575,0.5,0.13092975357145753,['dense'],dense,False
+kubernetes-train-manualv2-00092,concepts_cluster-administration_admission-webhooks-good-practices,conceptual,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00134,concepts_configuration_liveness-readiness-startup-probes,troubleshooting,0.5,0.5,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-00136,concepts_configuration_manage-resources-containers,procedure_or_configuration,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-00162,concepts_configuration_windows-resource-management,conceptual,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00178,concepts_containers_container-lifecycle-hooks,troubleshooting,1.0,1.0,0.0,"['bm25', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00182,concepts_containers_cri,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00198,concepts_extend-kubernetes,conceptual,1.0,1.0,0.0,"['bm25', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00219,concepts_extend-kubernetes_compute-storage-net,conceptual,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-00233,concepts_overview,conceptual,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00263,concepts_policy,exact_technical_identifier,0.6309297535714575,0.5,0.13092975357145753,"['bm25', 'hybrid_rrf']",bm25,False
+kubernetes-train-manualv2-00271,concepts_policy_limit-range,exact_technical_identifier,0.6309297535714575,0.6309297535714575,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-00284,concepts_policy_node-resource-managers,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00291,concepts_policy_resource-quotas,troubleshooting,0.5,0.5,0.0,"['dense', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-00309,concepts_services-networking_service,comparison_or_multi_section,0.0,0.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,True
+kubernetes-train-manualv2-00335,concepts_services-networking_ingress,conceptual,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00342,concepts_services-networking_network-policies,procedure_or_configuration,0.6309297535714575,0.6309297535714575,0.0,"['hybrid_rrf', 'hybrid_rerank']",hybrid_rrf,False
+kubernetes-train-manualv2-00357,concepts_services-networking_dns-pod-service,conceptual,1.0,0.6309297535714575,0.36907024642854247,"['dense', 'hybrid_rrf']",dense,False
+kubernetes-train-manualv2-00374,concepts_cluster-administration_system-logs,procedure_or_configuration,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-00378,concepts_extend-kubernetes_compute-storage-net_device-plugins,conceptual,0.6309297535714575,0.6309297535714575,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-00396,concepts_extend-kubernetes_compute-storage-net_network-plugins,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00403,concepts_extend-kubernetes_operator,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00422,concepts_scheduling-eviction_taint-and-toleration,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00429,concepts_scheduling-eviction_topology-spread-constraints,conceptual,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00450,concepts_security_api-server-bypass-risks,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00463,concepts_security_hardening-guide_scheduler,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00483,concepts_security_pod-security-standards,conceptual,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-00537,concepts_overview_working-with-objects_namespaces,conceptual,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00567,concepts_scheduling-eviction_dynamic-resource-allocation,comparison_or_multi_section,1.0,0.6309297535714575,0.36907024642854247,"['dense', 'hybrid_rrf']",dense,False
+kubernetes-train-manualv2-00597,concepts_scheduling-eviction_scheduling-framework,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00604,concepts_scheduling-eviction_node-declared-features,procedure_or_configuration,1.0,1.0,0.0,"['dense', 'hybrid_rrf', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-00621,concepts_security_secrets-good-practices,conceptual,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00627,concepts_security_pod-security-policy,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00639,concepts_services-networking_dual-stack,conceptual,1.0,0.6309297535714575,0.36907024642854247,"['bm25', 'hybrid_rrf']",bm25,False
+kubernetes-train-manualv2-00645,concepts_services-networking_gateway,conceptual,1.0,1.0,0.0,"['dense', 'hybrid_rrf', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-00656,concepts_services-networking_windows-networking,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00671,concepts_storage_ephemeral-volumes,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00691,concepts_storage_persistent-volumes,conceptual,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-00705,concepts_storage_projected-volumes,conceptual,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00724,concepts_storage_storage-limits,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00739,concepts_storage_volume-health-monitoring,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00757,concepts_storage_volume-snapshots,procedure_or_configuration,1.0,1.0,0.0,"['dense', 'hybrid_rrf', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-00790,concepts_storage_volumes,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00808,concepts_windows_user-guide,conceptual,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00862,concepts_workloads_autoscaling_vertical-pod-autoscale,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00880,concepts_workloads_controllers_deployment,procedure_or_configuration,1.0,1.0,0.0,"['dense', 'hybrid_rrf', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-00897,concepts_workloads_controllers_replicaset,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00913,concepts_workloads_controllers_replicationcontroller,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-00919,concepts_workloads_controllers_job,comparison_or_multi_section,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-01015,concepts_workloads_pods,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01051,concepts_workloads_pods_advanced-pod-config,conceptual,0.6309297535714575,0.6309297535714575,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-01072,concepts_workloads_pods_ephemeral-containers,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01085,concepts_workloads_pods_pod-lifecycle,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01279,reference_access-authn-authz_abac,procedure_or_configuration,0.6309297535714575,0.38685280723454163,0.2440769463369159,"['bm25', 'hybrid_rrf']",bm25,False
+kubernetes-train-manualv2-01303,reference_access-authn-authz_admission-controllers,troubleshooting,0.6309297535714575,0.5,0.13092975357145753,['bm25'],bm25,False
+kubernetes-train-manualv2-01306,reference_access-authn-authz_authentication,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01340,reference_access-authn-authz_certificate-signing-requests,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01361,reference_access-authn-authz_extensible-admission-controllers,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01377,reference_access-authn-authz_bootstrap-tokens,conceptual,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01384,reference_access-authn-authz_kubelet-authn-authz,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01407,reference_access-authn-authz_mutating-admission-policy,exact_technical_identifier,1.0,1.0,0.0,"['dense', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-01431,reference_debug-cluster_flow-control,troubleshooting,1.0,1.0,0.0,"['dense', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-01451,tasks_debug_debug-cluster_kubectl-node-debug,troubleshooting,0.6309297535714575,0.6309297535714575,0.0,"['dense', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-01473,tasks_run-application_delete-stateful-set,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01476,tasks_run-application_force-delete-stateful-set-pod,troubleshooting,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-01486,tasks_access-application-cluster_configure-access-multiple-clusters,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01497,tasks_access-application-cluster_port-forward-access-application-cluster,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01507,tasks_job_automated-tasks-with-cron-jobs,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01511,tasks_job_indexed-parallel-processing-static,comparison_or_multi_section,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-01512,tasks_job_pod-failure-policy,troubleshooting,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01518,reference_node_seccomp,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01556,tasks_configure-pod-container_security-context,comparison_or_multi_section,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-01563,tasks_configure-pod-container_share-process-namespace,procedure_or_configuration,0.43067655807339306,0.43067655807339306,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-01578,reference_instrumentation_metrics,conceptual,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01583,reference_instrumentation_node-metrics,comparison_or_multi_section,1.0,0.6309297535714575,0.36907024642854247,"['bm25', 'hybrid_rrf']",bm25,False
+kubernetes-train-manualv2-01585,reference_instrumentation_understand-psi-metrics,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01599,tasks_administer-cluster_encrypt-data,procedure_or_configuration,1.0,1.0,0.0,"['dense', 'hybrid_rrf', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-01602,tasks_administer-cluster_kms-provider,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01615,tasks_administer-cluster_safely-drain-node,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01618,tasks_configure-pod-container_assign-resources_allocate-devices-dra,comparison_or_multi_section,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-01643,reference_node_kubelet-config-directory-merging,conceptual,0.0,0.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,True
+kubernetes-train-manualv2-01645,reference_node_kubelet-files,conceptual,1.0,1.0,0.0,"['bm25', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01678,tasks_administer-cluster_dns-horizontal-autoscaling,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01705,tasks_administer-cluster_migrating-from-dockershim_check-if-dockershim-removal-affects-you,conceptual,0.38685280723454163,0.38685280723454163,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-01708,tasks_administer-cluster_migrating-from-dockershim_migrating-telemetry-and-security-agents,conceptual,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01712,tasks_administer-cluster_migrating-from-dockershim_troubleshooting-cni-plugin-related-errors,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01721,tasks_administer-cluster_configure-upgrade-etcd,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01742,tasks_administer-cluster_reserve-compute-resources,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01746,tasks_administer-cluster_topology-manager,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01753,tasks_administer-cluster_migrating-from-dockershim,conceptual,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01771,tasks_administer-cluster_manage-resources_cpu-default-namespace,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01791,tasks_administer-cluster_quota-api-object,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01797,tasks_administer-cluster_sysctl-cluster,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01804,tasks_administer-cluster_switch-to-evented-pleg,procedure_or_configuration,1.0,0.6309297535714575,0.36907024642854247,"['bm25', 'dense', 'hybrid_rrf']",bm25,False
+kubernetes-train-manualv2-01815,tasks_administer-cluster_use-cascading-deletion,conceptual,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-01846,tasks_debug_debug-cluster_monitor-node-health,procedure_or_configuration,1.0,1.0,0.0,"['dense', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-01861,tasks_tls_managing-tls-in-a-cluster,exact_technical_identifier,1.0,1.0,0.0,"['dense', 'hybrid_rrf', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-01869,tasks_network_customize-hosts-file-for-pods,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01874,tasks_network_extend-service-ip-ranges,troubleshooting,1.0,0.6309297535714575,0.36907024642854247,"['dense', 'hybrid_rrf']",dense,False
+kubernetes-train-manualv2-01880,tasks_network_reconfigure-default-service-ip-ranges,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01913,tasks_extend-kubernetes_http-proxy-access-api,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01920,tasks_extend-kubernetes_socks5-proxy-access-api,comparison_or_multi_section,1.0,1.0,0.0,"['dense', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-01928,tasks_manage-kubernetes-objects_declarative-config,exact_technical_identifier,0.6309297535714575,0.0,0.6309297535714575,['dense'],dense,False
+kubernetes-train-manualv2-01940,tasks_manage-kubernetes-objects_imperative-config,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01947,tasks_manage-kubernetes-objects_kustomization,procedure_or_configuration,0.0,0.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,True
+kubernetes-train-manualv2-01959,tasks_manage-kubernetes-objects_storage-version-migration,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01963,tasks_inject-data-application_define-command-argument-container,conceptual,1.0,0.6309297535714575,0.36907024642854247,['bm25'],bm25,False
+kubernetes-train-manualv2-01968,tasks_inject-data-application_define-interdependent-environment-variables,conceptual,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-01972,tasks_inject-data-application_distribute-credentials-secure,comparison_or_multi_section,0.0,0.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,True
+kubernetes-train-manualv2-01997,tasks_manage-daemon_rollback-daemon-set,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02007,tasks_manage-daemon_update-daemon-set,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02034,tutorials_stateful-application_mysql-wordpress-persistent-volume,procedure_or_configuration,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-02045,setup_best-practices_multiple-zones,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02052,setup_best-practices_node-conformance,conceptual,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-02053,tasks_tools_install-kubectl-linux,comparison_or_multi_section,0.6309297535714575,0.43067655807339306,0.20025319549806447,['dense'],dense,False
+kubernetes-train-manualv2-02077,setup_production-environment_tools_kubeadm_create-cluster-kubeadm,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02090,setup_production-environment_tools_kubeadm_high-availability,comparison_or_multi_section,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-02128,tutorials_services_connect-applications-service,comparison_or_multi_section,1.0,1.0,0.0,"['hybrid_rrf', 'hybrid_rerank']",hybrid_rrf,False
+kubernetes-train-manualv2-02132,tutorials_services_pods-and-endpoint-termination-flow,conceptual,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-02168,tutorials_kubernetes-basics_update_update-intro,troubleshooting,1.0,0.5,0.5,['hybrid_rrf'],hybrid_rrf,False
+kubernetes-train-manualv2-02171,reference_using-api_api-concepts,comparison_or_multi_section,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-02203,reference_scheduling_config,conceptual,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-02211,reference_labels-annotations-taints,conceptual,1.0,1.0,0.0,"['bm25', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02226,reference_command-line-tools-reference_feature-gates-removed_index,comparison_or_multi_section,0.38685280723454163,0.0,0.38685280723454163,['dense'],dense,False
+kubernetes-train-manualv2-02235,reference_using-api_deprecation-policy,conceptual,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02269,reference_command-line-tools-reference_kubelet,troubleshooting,1.0,0.6309297535714575,0.36907024642854247,"['bm25', 'hybrid_rrf']",bm25,False
+kubernetes-train-manualv2-02294,reference_config-api_client-authentication.v1,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02306,reference_config-api_kubelet-config.v1beta1,conceptual,1.0,0.6309297535714575,0.36907024642854247,['bm25'],bm25,False
+kubernetes-train-manualv2-02327,reference_config-api_kubeadm-config.v1beta3,procedure_or_configuration,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-02353,reference_config-api_kubelet-credentialprovider.v1,exact_technical_identifier,1.0,0.6309297535714575,0.36907024642854247,"['bm25', 'dense', 'hybrid_rrf']",bm25,False
+kubernetes-train-manualv2-02370,reference_kubectl_generated_kubectl_apply,exact_technical_identifier,0.43067655807339306,0.43067655807339306,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-02382,reference_kubectl_generated_kubectl_config_kubectl_config_view,exact_technical_identifier,0.43067655807339306,0.43067655807339306,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-02427,reference_kubectl_generated_kubectl_taint,procedure_or_configuration,1.0,0.5,0.5,['bm25'],bm25,False
+kubernetes-train-manualv2-02441,reference_kubectl_docker-cli-to-kubectl,exact_technical_identifier,1.0,0.6309297535714575,0.36907024642854247,['bm25'],bm25,False
+kubernetes-train-manualv2-02449,reference_kubectl_generated_kubectl_apply_kubectl_apply_edit-last-applied,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02466,reference_kubectl_generated_kubectl_config_kubectl_config_set,procedure_or_configuration,0.38685280723454163,0.38685280723454163,0.0,"['hybrid_rrf', 'hybrid_rerank']",hybrid_rrf,False
+kubernetes-train-manualv2-02473,reference_kubectl_generated_kubectl_create_kubectl_create_configmap,exact_technical_identifier,0.6309297535714575,0.43067655807339306,0.20025319549806447,['bm25'],bm25,False
+kubernetes-train-manualv2-02482,reference_kubectl_generated_kubectl_uncordon,exact_technical_identifier,1.0,0.0,1.0,['dense'],dense,False
+kubernetes-train-manualv2-02497,reference_kubectl_generated_kubectl_create_kubectl_create_deployment,exact_technical_identifier,0.0,0.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,True
+kubernetes-train-manualv2-02505,reference_kubectl_generated_kubectl_create_kubectl_create_ingress,exact_technical_identifier,0.43067655807339306,0.43067655807339306,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02513,reference_kubectl_generated_kubectl_rollout,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02525,reference_kubectl_generated_kubectl_create,exact_technical_identifier,1.0,1.0,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-02526,reference_kubectl_generated_kubectl_alpha_kubectl_alpha_kuberc,exact_technical_identifier,1.0,0.6309297535714575,0.36907024642854247,['bm25'],bm25,False
+kubernetes-train-manualv2-02543,reference_setup-tools_kubeadm_generated_kubeadm_certs_kubeadm_certs_renew,exact_technical_identifier,0.6309297535714575,0.0,0.6309297535714575,['bm25'],bm25,False
+kubernetes-train-manualv2-02591,reference_setup-tools_kubeadm_generated_kubeadm_join,comparison_or_multi_section,0.0,0.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,True
+kubernetes-train-manualv2-02650,reference_setup-tools_kubeadm_generated_kubeadm_upgrade_kubeadm_upgrade_apply_phase_bootstrap-token,procedure_or_configuration,0.5,0.43067655807339306,0.06932344192660694,"['bm25', 'dense', 'hybrid_rrf']",bm25,False
+kubernetes-train-manualv2-02701,reference_kubernetes-api_cluster-resources_namespace-v1,exact_technical_identifier,1.0,1.0,0.0,"['dense', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-02717,reference_kubernetes-api_common-definitions_local-object-reference,exact_technical_identifier,1.0,0.43067655807339306,0.5693234419266069,"['bm25', 'dense', 'hybrid_rrf']",bm25,False
+kubernetes-train-manualv2-02728,reference_kubernetes-api_common-parameters_common-parameters,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02734,reference_kubernetes-api_config-and-storage-resources_config-map-v1,comparison_or_multi_section,1.0,1.0,0.0,"['dense', 'hybrid_rrf', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-02754,reference_kubernetes-api_policy-resources_limit-range-v1,exact_technical_identifier,1.0,1.0,0.0,"['dense', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-02762,reference_kubernetes-api_policy-resources_resource-quota-v1,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02784,reference_kubernetes-api_workload-resources_replica-set-v1,exact_technical_identifier,1.0,0.6309297535714575,0.36907024642854247,['dense'],dense,False
+kubernetes-train-manualv2-02798,reference_kubernetes-api_config-and-storage-resources,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02809,reference_kubernetes-api_cluster-resources_api-service-v1,exact_technical_identifier,1.0,0.6309297535714575,0.36907024642854247,['dense'],dense,False
+kubernetes-train-manualv2-02879,reference_setup-tools_kubeadm_kubeadm-config,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02886,reference_setup-tools_kubeadm_kubeadm-init-phase,procedure_or_configuration,0.0,0.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,True
+kubernetes-train-manualv2-02891,reference_setup-tools_kubeadm_kubeadm-join,procedure_or_configuration,0.0,0.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,True
+kubernetes-train-manualv2-02892,reference_setup-tools_kubeadm_kubeadm-join-phase,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02899,reference_setup-tools_kubeadm_kubeadm-reset-phase,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02906,reference_kubectl,exact_technical_identifier,1.0,1.0,0.0,"['dense', 'hybrid_rrf', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-02910,reference_kubectl_kubectl,exact_technical_identifier,0.0,0.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,True
+kubernetes-train-manualv2-02944,tasks_manage-hugepages_scheduling-hugepages,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-02950,reference_debug-cluster,troubleshooting,0.5,0.5,0.0,"['dense', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-02993,reference_command-line-tools-reference_kube-apiserver,procedure_or_configuration,0.43067655807339306,0.43067655807339306,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03012,reference_config-api_kube-controller-manager-config.v1alpha1,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03032,reference_kubectl_generated_kubectl_debug,troubleshooting,1.0,0.0,1.0,"['bm25', 'hybrid_rrf']",bm25,False
+kubernetes-train-manualv2-03044,reference_kubernetes-api_authentication-resources_service-account-v1,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03062,reference_kubernetes-api_service-resources_ingress-v1,conceptual,1.0,1.0,0.0,"['bm25', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03094,reference_kubernetes-api_workload-resources_pod-v1,conceptual,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03101,reference_networking_virtual-ips,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03155,setup_production-environment_tools_kubeadm_troubleshooting-kubeadm,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03176,tasks_administer-cluster_kubeadm_kubeadm-certs,troubleshooting,1.0,0.6309297535714575,0.36907024642854247,"['bm25', 'hybrid_rrf']",bm25,False
+kubernetes-train-manualv2-03190,tasks_debug_debug-application_debug-pods,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03207,tasks_debug_debug-cluster_audit,troubleshooting,1.0,1.0,0.0,"['bm25', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03213,tasks_administer-cluster_namespaces,conceptual,0.0,0.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,True
+kubernetes-train-manualv2-03247,tasks_extend-kubernetes_configure-aggregation-layer,procedure_or_configuration,1.0,1.0,0.0,"['dense', 'hybrid_rrf', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-03266,tasks_run-application_run-replicated-stateful-application,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03284,tutorials_cluster-management_install-use-dra,exact_technical_identifier,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03310,tutorials_stateful-application_zookeeper,troubleshooting,0.38685280723454163,0.38685280723454163,0.0,['hybrid_rerank'],hybrid_rerank,False
+kubernetes-train-manualv2-03378,concepts_workloads_controllers_cron-jobs,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03399,concepts_storage_volume-pvc-datasource,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03406,concepts_security_pod-security-admission,conceptual,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03433,reference_access-authn-authz_kubelet-tls-bootstrapping,procedure_or_configuration,1.0,1.0,0.0,"['dense', 'hybrid_rrf', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-03443,contribute_localization,conceptual,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03461,reference_kubernetes-api_config-and-storage-resources_csi-node-v1,conceptual,1.0,0.5,0.5,['dense'],dense,False
+kubernetes-train-manualv2-03474,reference_kubernetes-api_policy-resources_flow-schema-v1,comparison_or_multi_section,1.0,1.0,0.0,"['dense', 'hybrid_rerank']",dense,False
+kubernetes-train-manualv2-03493,reference_setup-tools_kubeadm_kubeadm-init,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03522,tasks_configure-pod-container_assign-pod-level-resources,conceptual,1.0,1.0,0.0,"['bm25', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03575,reference_config-api_apiserver-config.v1alpha1,exact_technical_identifier,1.0,0.6309297535714575,0.36907024642854247,"['dense', 'hybrid_rrf']",dense,False
+kubernetes-train-manualv2-03596,reference_config-api_kube-scheduler-config.v1,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03610,reference_using-api_server-side-apply,comparison_or_multi_section,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03654,reference_config-api_kubelet-config.v1,procedure_or_configuration,1.0,1.0,0.0,"['bm25', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03670,reference_kubectl_generated_kubectl_create_kubectl_create_priorityclass,procedure_or_configuration,0.6309297535714575,0.5,0.13092975357145753,['bm25'],bm25,False
+kubernetes-train-manualv2-03686,reference_kubectl_generated_kubectl_exec,exact_technical_identifier,1.0,0.0,1.0,['hybrid_rrf'],hybrid_rrf,False
+kubernetes-train-manualv2-03758,reference_using-api_declarative-validation,comparison_or_multi_section,1.0,0.6309297535714575,0.36907024642854247,"['bm25', 'dense', 'hybrid_rrf']",bm25,False
+kubernetes-train-manualv2-03770,setup_best-practices_cluster-large,troubleshooting,1.0,1.0,0.0,"['bm25', 'dense', 'hybrid_rrf', 'hybrid_rerank']",bm25,False
+kubernetes-train-manualv2-03801,reference_kubernetes-api_workload-resources_stateful-set-v1,exact_technical_identifier,1.0,0.6309297535714575,0.36907024642854247,"['bm25', 'dense', 'hybrid_rrf']",bm25,False

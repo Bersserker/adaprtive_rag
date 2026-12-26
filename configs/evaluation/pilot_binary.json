@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "mode": "binary_pilot",
+  "status": "data_preparation_approved_execution_not_started",
+  "seed": 42,
+  "sample_size": 200,
+  "sample_split": "train",
+  "sampling": "query_only_heuristic_stratification_one_query_per_source_page",
+  "query_type_labels": "provisional_heuristics_not_expert_annotation",
+  "fixed_selection_split": "validation",
+  "independent_source_groups_required": true,
+  "strategies": [
+    "bm25",
+    "dense",
+    "hybrid_rrf",
+    "hybrid_rerank"
+  ],
+  "qrels": {
+    "positive_grade": 1,
+    "binary_relevance_minimum": 1,
+    "judgment_source": "upstream_source_chunk_anchor",
+    "independently_verified": false,
+    "unjudged_storage": "absent",
+    "unjudged_metric_convention": 0,
+    "gain": "2^relevance-1",
+    "scope": "pilot_oracle_only_not_confirmatory"
+  },
+  "metrics": [
+    "recall_at_1",
+    "recall_at_5",
+    "recall_at_10",
+    "mrr_at_10",
+    "ndcg_at_5",
+    "oracle_score",
+    "best_fixed_score",
+    "oracle_gap"
+  ],
+  "primary_metric": "ndcg_at_5",
+  "bootstrap": {
+    "paired": true,
+    "confidence_level": 0.95,
+    "iterations": 2000,
+    "unit": "source_page",
+    "seed": 42,
+    "interval": "percentile",
+    "fixed_selection": "freeze validation-selected strategy before resampling pilot groups"
+  },
+  "latency": {
+    "statistics": [
+      "p50",
+      "p95"
+    ],
+    "measurement": "online query retrieval including query embedding and reranking; same hardware/cache/batch/warmup",
+    "offline_replay_is_online_latency": false,
+    "status": "not_measured"
+  },
+  "pooling": {
+    "top_k_per_strategy": 5,
+    "include_source_chunk": true,
+    "deduplicate_by": "chunk_id",
+    "target_grades": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "initial_relevance": null,
+    "automatic_llm_annotation": false
+  },
+  "chunking": "preserve pinned upstream chunks for this source-anchor pilot; no new chunks or 512/64 rechunking in this iteration",
+  "confirmatory_protocol": "oracl/PROTOCOL.yaml remains draft and separate; binary pilot cannot confirm thesis hypothesis",
+  "test_access": false,
+  "models_downloaded_or_run_this_iteration": false
+}

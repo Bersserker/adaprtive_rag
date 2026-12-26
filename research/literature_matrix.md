@@ -2,7 +2,7 @@
 
 **Updated:** 22 December 2026. **Scope:** Targeted literature review. The accessible full-text methods and results of the three closest 2026 studies were inspected; numerical tables embedded outside the extracted text were not independently audited. Other entries have the verification depth recorded in `bibliography_verification.md`. This is not a systematic review or a replication.
 
-The `Citation key` column corresponds to the root-level `references.bib`.
+The `Citation key` column corresponds to `thesis/references.bib` (from the repository root).
 
 | Citation key / source | Main problem and approach | Evaluation information available from source description | Relevance to thesis | Important limitation / follow-up |
 |---|---|---|---|---|

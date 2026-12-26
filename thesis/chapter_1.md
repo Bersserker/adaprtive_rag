@@ -248,4 +248,4 @@ The next chapter will specify feature extraction, annotation procedures, algorit
 
 ---
 
-**Citation convention:** `[@key]` refers to the adjacent `references.bib`. Bibliographic details, evidence locations, and unresolved verification issues are recorded in `bibliography_verification.md` and `literature_matrix.md`.
+**Citation convention:** `[@key]` refers to the adjacent `references.bib`. Bibliographic details, evidence locations, and unresolved verification issues are recorded in `../research/bibliography_verification.md` and `../research/literature_matrix.md`.

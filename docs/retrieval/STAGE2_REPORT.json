@@ -1,0 +1,378 @@
+{
+  "created_at": "2026-12-26T21:15:31.713043+00:00",
+  "stage": 2,
+  "status": "stage2_complete_engineering_smoke_passed",
+  "tests": {
+    "command": "make check",
+    "passed": 66,
+    "lint": "passed",
+    "format": "passed"
+  },
+  "data_integrity": {
+    "raw_files_unchanged": 4,
+    "prepared_outputs_unchanged": 25,
+    "preparation_manifest_sha256": "ad9b3aaef89197d4e62d18c72083f454975e7b105079aacfc99b8583b8042e7f"
+  },
+  "runs": [
+    {
+      "kind": "synthetic_test_doubles",
+      "manifest": "artifacts/smoke/retrieval_runs/stage2-1798319393835371231-3ed0d79f/run_manifest.json",
+      "manifest_sha256": "80d83f2c4a33583d91358515f6ef48e35640cb1429a037a46285e8d3c6ea247c",
+      "status": "passed",
+      "chunk_count": 10,
+      "ranking_cells": 20,
+      "latency_ms": {
+        "bm25": {
+          "p50": 0.038589,
+          "p95": 0.05093389999999999,
+          "sample_count": 10
+        },
+        "dense": {
+          "p50": 0.062126,
+          "p95": 0.0695611,
+          "sample_count": 10
+        },
+        "hybrid_rrf": {
+          "p50": 0.1322845,
+          "p95": 0.14243555,
+          "sample_count": 10
+        },
+        "hybrid_rerank": {
+          "p50": 0.190534,
+          "p95": 0.2092588,
+          "sample_count": 10
+        }
+      },
+      "errors": [],
+      "quality_or_oracle_metrics_computed": false,
+      "test_access": false
+    },
+    {
+      "kind": "real_bm25",
+      "manifest": "artifacts/runs/stage2_bm25/stage2-1798319400547122981-ebf0e22c/run_manifest.json",
+      "manifest_sha256": "998a0e81988d1b9e9fcc7885d07521bc1496295ed8761b015d0bfabfde803efc",
+      "status": "passed",
+      "chunk_count": 7908,
+      "ranking_cells": 5,
+      "latency_ms": {
+        "bm25": {
+          "p50": 14.0415355,
+          "p95": 41.12285309999996,
+          "sample_count": 10
+        }
+      },
+      "errors": [],
+      "quality_or_oracle_metrics_computed": false,
+      "test_access": false
+    },
+    {
+      "kind": "real_neural_attempt",
+      "manifest": "artifacts/runs/stage2_neural/stage2-1798319479994062226-b156daa8/run_manifest.json",
+      "manifest_sha256": "cfb66b7756b855a9ad6e746545cbd177ae246d59c0cfc8b945d207d3c41b8067",
+      "status": "failed",
+      "ranking_cells": 0,
+      "errors": [
+        {
+          "type": "ValueError",
+          "message": "Pinned local weights unavailable: BAAI/bge-m3; see model-plan",
+          "query_id": null,
+          "strategy_id": null
+        }
+      ],
+      "quality_or_oracle_metrics_computed": false,
+      "test_access": false
+    },
+    {
+      "kind": "real_dense_preflight",
+      "manifest": "artifacts/runs/stage2_dense_preflight/stage2-1798320786404658247-5766abb3/run_manifest.json",
+      "manifest_sha256": "d499606ac5d8995f47188802b66a52dd919d223df051a6389eabc7a285f6f60a",
+      "status": "passed",
+      "chunk_count": 7908,
+      "ranking_cells": 15,
+      "latency_ms": {
+        "bm25": {
+          "p50": 16.8065005,
+          "p95": 111.61893559999983,
+          "sample_count": 10
+        },
+        "dense": {
+          "p50": 28.760748,
+          "p95": 29.71019765,
+          "sample_count": 10
+        },
+        "hybrid_rrf": {
+          "p50": 57.0801725,
+          "p95": 225.3631033,
+          "sample_count": 10
+        }
+      },
+      "errors": [],
+      "quality_or_oracle_metrics_computed": false,
+      "test_access": false,
+      "indexing": {
+        "cache": {
+          "bm25": {
+            "reused": false,
+            "key": "bf08f420c2f548c7038488aacca90fa9015cbaca5e5bbcbaee664e6f41ecb30f"
+          },
+          "dense": {
+            "reused": false,
+            "key": "f78970355b888deaed60763dc8998a032ff4a46b81d755f04204272bc5c76769"
+          }
+        },
+        "index_load_or_build_ms": 139666.58019999976,
+        "model_initialization_ms": 9704.489812000247,
+        "runtime": {
+          "device": "cuda",
+          "dtype": "float16",
+          "cpu_fallback": false,
+          "cuda_build": "13.2",
+          "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU"
+        },
+        "model_test_doubles": false
+      },
+      "truncation_diagnostics": {
+        "embedding_input_calls_truncated": 0,
+        "reranker_pair_calls_truncated": 0
+      }
+    },
+    {
+      "kind": "final_synthetic_test_doubles",
+      "manifest": "artifacts/smoke/retrieval_runs/stage2-1798321541606766271-e86f3b68/run_manifest.json",
+      "manifest_sha256": "c5a5257e8ecbc8f866cd07a03723473830fa4c55e5944991b8937223fd16245e",
+      "status": "passed",
+      "chunk_count": 10,
+      "ranking_cells": 20,
+      "latency_ms": {
+        "bm25": {
+          "p50": 0.028985999999999998,
+          "p95": 0.055443099999999974,
+          "sample_count": 10
+        },
+        "dense": {
+          "p50": 0.045365,
+          "p95": 0.05204919999999999,
+          "sample_count": 10
+        },
+        "hybrid_rrf": {
+          "p50": 0.09397649999999999,
+          "p95": 0.11876149999999999,
+          "sample_count": 10
+        },
+        "hybrid_rerank": {
+          "p50": 0.13983,
+          "p95": 0.15287365,
+          "sample_count": 10
+        }
+      },
+      "errors": [],
+      "quality_or_oracle_metrics_computed": false,
+      "test_access": false,
+      "indexing": {
+        "cache": {
+          "bm25": {
+            "reused": false,
+            "key": "21c02a7d0aab03fc59f644932d0e67a46d72a194e920af29d7b88c261d4bf215"
+          },
+          "dense": {
+            "reused": false,
+            "key": "a9cf4c8554e7370770644339f8c51e1ad5edf3f70f61c74547f0546fdd2206e9"
+          }
+        },
+        "index_load_or_build_ms": 2.010633000281814,
+        "model_initialization_ms": 0.005238000085228123,
+        "runtime": {
+          "device": "cpu",
+          "dtype": "float32"
+        },
+        "model_test_doubles": true
+      },
+      "truncation_diagnostics": {
+        "embedding_input_calls_truncated": 0,
+        "reranker_pair_calls_truncated": 0
+      }
+    },
+    {
+      "kind": "final_real_bm25",
+      "manifest": "artifacts/runs/stage2_bm25/stage2-1798321541788575551-c045a1f9/run_manifest.json",
+      "manifest_sha256": "b7d49f3152db9879e252455c1ce6dedf87d068c7fdbd23d659e6d0de8a2dde02",
+      "status": "passed",
+      "chunk_count": 7908,
+      "ranking_cells": 5,
+      "latency_ms": {
+        "bm25": {
+          "p50": 14.7237835,
+          "p95": 42.926351999999966,
+          "sample_count": 10
+        }
+      },
+      "errors": [],
+      "quality_or_oracle_metrics_computed": false,
+      "test_access": false,
+      "indexing": {
+        "cache": {
+          "bm25": {
+            "reused": false,
+            "key": "1e8eb9b41ae3e016f2788705dd30f04c759aaa9e0424e13d4c9fc3f4081b4a6a"
+          }
+        },
+        "index_load_or_build_ms": 1705.740551999952,
+        "model_initialization_ms": 0.0061470000218832865,
+        "runtime": {
+          "device": "cpu",
+          "dtype": "float32"
+        },
+        "model_test_doubles": false
+      },
+      "truncation_diagnostics": {
+        "embedding_input_calls_truncated": 0,
+        "reranker_pair_calls_truncated": 0
+      }
+    },
+    {
+      "kind": "final_real_four_strategies",
+      "manifest": "artifacts/runs/stage2_neural/stage2-1798321544109486631-12c1d063/run_manifest.json",
+      "manifest_sha256": "9f519cb84d662b0674b6829a90c192ec0364ae7ffbf85c4d36b366a96c55cdff",
+      "status": "passed",
+      "chunk_count": 7908,
+      "ranking_cells": 20,
+      "latency_ms": {
+        "bm25": {
+          "p50": 12.388741,
+          "p95": 120.7058835499998,
+          "sample_count": 10
+        },
+        "dense": {
+          "p50": 29.255388500000002,
+          "p95": 77.28552434999997,
+          "sample_count": 10
+        },
+        "hybrid_rrf": {
+          "p50": 52.6704315,
+          "p95": 161.6570042499998,
+          "sample_count": 10
+        },
+        "hybrid_rerank": {
+          "p50": 922.512669,
+          "p95": 1070.4412132,
+          "sample_count": 10
+        }
+      },
+      "errors": [],
+      "quality_or_oracle_metrics_computed": false,
+      "test_access": false,
+      "indexing": {
+        "cache": {
+          "bm25": {
+            "reused": true,
+            "key": "bf08f420c2f548c7038488aacca90fa9015cbaca5e5bbcbaee664e6f41ecb30f"
+          },
+          "dense": {
+            "reused": true,
+            "key": "f78970355b888deaed60763dc8998a032ff4a46b81d755f04204272bc5c76769"
+          }
+        },
+        "index_load_or_build_ms": 393.50047199968685,
+        "model_initialization_ms": 8666.403361000448,
+        "runtime": {
+          "device": "cuda",
+          "dtype": "float16",
+          "cpu_fallback": false,
+          "cuda_build": "13.2",
+          "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU"
+        },
+        "model_test_doubles": false
+      },
+      "truncation_diagnostics": {
+        "embedding_input_calls_truncated": 0,
+        "reranker_pair_calls_truncated": 0
+      }
+    }
+  ],
+  "download_budget": {
+    "model_file_bytes": 4586557909,
+    "estimated_additional_wheel_download_bytes": 3165763857,
+    "total_estimated_download_bytes": 7752321766,
+    "approval": "user_approved_2026-12-27"
+  },
+  "resource_plan_sha256": "dac9e7cf03971c7d42afc33886259785eacf882b3b6a36580745c7ed10e14203",
+  "not_performed": [
+    "200_query_pilot",
+    "quality_or_oracle_scoring",
+    "router_training",
+    "test_access",
+    "llm_annotation",
+    "generator_execution"
+  ],
+  "next_action": "Stage 3 remains outside scope; run only after a separate user request.",
+  "initial_implementation_sha256": {
+    "src/adaptive_rag/retrieval/__main__.py": "d0a71f39d68327a0654a87df8560d85f96a99bb2115fafba9eb458cf127e9d0f",
+    "src/adaptive_rag/retrieval/core.py": "503588a45ed75573e4486b3cdfc811867a62d96bfdb685bae8a44581104528f8",
+    "src/adaptive_rag/retrieval/models.py": "ecf45e69630a9234bf6071ec626d7f9e1d4342a7f8886e939b2f64a740416bbc",
+    "src/adaptive_rag/retrieval/cache.py": "60496e242c5dd0ddd4e8a539fa36a8d3d97d8d7cd0772026600525a6d716ba37",
+    "src/adaptive_rag/retrieval/__init__.py": "dfe9b05f588187f9cbdb4ea43b7f5c273a819354773387132709c6209f38781b",
+    "src/adaptive_rag/retrieval/adapters.py": "db0a5aacf1e84f90ba21d8271fc2f87e4d1b6121389cabc2e212f673773a5ce9",
+    "src/adaptive_rag/retrieval/run.py": "eb718bbc6c4b8c6a109813aceb4018282cb050a932ec545efc9b8ac6fd9b2c76",
+    "configs/retrieval/models.json": "0a771155a2a7fb2e583873561c2bee3d0e154bd49cac014ef63f4158be47227f",
+    "configs/retrieval/bge_m3.json": "920b357d49f7d12d897c773f436b738b35aa0e64b5a1ac19930010ab8f59cec5",
+    "configs/retrieval/synthetic_smoke.json": "ada8e46c321d5facd824191ad74a7bac03d483fb78ced3d0fd4dd6a715416ccd",
+    "uv.lock": "67d2d5d927659f7cd2eb8d714a1e3998887c7762f32a4faa2d917cd333cdf679",
+    "pyproject.toml": "b4a5d79235bf4a2b9d998b86b12d9785934a34c991ac2a32fb63f54e1b6cdded",
+    "Makefile": "ca561a39ae1d753a2083eae34f447ba19dc3d074c2b2c5c6c86b9d467bc41a41"
+  },
+  "updated_at": "2026-12-26T21:46:34.362517+00:00",
+  "commands": {
+    "make prepare-models APPROVED_MODEL_BYTES=4586557909": "passed",
+    "make prepare-models": "expected rejection before build/install/network",
+    "make stage2": "passed_exit_0",
+    "make prepare-models APPROVED_MODEL_BYTES=4586557909 (repeat)": "passed_exit_0_verified_existing_weights_reused"
+  },
+  "download": {
+    "manifest": "artifacts/models/download_manifest.json",
+    "manifest_sha256": "e6822c98dca2b8d4d72be7de12e56bced2404b132274eee75830e98c901ee030",
+    "files": 16,
+    "verified_model_file_bytes": 4586557909,
+    "partial_files": 0
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "torch": "2.16.0",
+    "transformers": "4.57.6",
+    "pytest": "9.2.0",
+    "ruff": "0.17.8"
+  },
+  "implementation_sha256": {
+    "src/adaptive_rag/retrieval/__main__.py": "d0a71f39d68327a0654a87df8560d85f96a99bb2115fafba9eb458cf127e9d0f",
+    "src/adaptive_rag/retrieval/core.py": "503588a45ed75573e4486b3cdfc811867a62d96bfdb685bae8a44581104528f8",
+    "src/adaptive_rag/retrieval/models.py": "ecf45e69630a9234bf6071ec626d7f9e1d4342a7f8886e939b2f64a740416bbc",
+    "src/adaptive_rag/retrieval/cache.py": "60496e242c5dd0ddd4e8a539fa36a8d3d97d8d7cd0772026600525a6d716ba37",
+    "src/adaptive_rag/retrieval/__init__.py": "dfe9b05f588187f9cbdb4ea43b7f5c273a819354773387132709c6209f38781b",
+    "src/adaptive_rag/retrieval/adapters.py": "db0a5aacf1e84f90ba21d8271fc2f87e4d1b6121389cabc2e212f673773a5ce9",
+    "src/adaptive_rag/retrieval/run.py": "eb718bbc6c4b8c6a109813aceb4018282cb050a932ec545efc9b8ac6fd9b2c76",
+    "configs/retrieval/models.json": "b99b6b9dfea499ef204475687b526e44d1970d9bd6856640029197d0d5b10e83",
+    "configs/retrieval/bge_m3.json": "920b357d49f7d12d897c773f436b738b35aa0e64b5a1ac19930010ab8f59cec5",
+    "configs/retrieval/synthetic_smoke.json": "ada8e46c321d5facd824191ad74a7bac03d483fb78ced3d0fd4dd6a715416ccd",
+    "uv.lock": "67d2d5d927659f7cd2eb8d714a1e3998887c7762f32a4faa2d917cd333cdf679",
+    "pyproject.toml": "b4a5d79235bf4a2b9d998b86b12d9785934a34c991ac2a32fb63f54e1b6cdded",
+    "Makefile": "86d4d11b8cd3392e9469b6912a5217d8253b169715fd864a2e478286cee59e77",
+    "tests/unit/test_retrieval_cache_and_models.py": "8bc84a95efb9bdda0c0ddbc7c82ddfadbf0b48c3a3e8aa4ed8ab900e6da54c51"
+  },
+  "build_artifacts": {
+    "dist/adaptive_rag_research-0.1.0-py3-none-any.whl": {
+      "bytes": 36452,
+      "sha256": "6b4959e7755c45608810d0e0f8a3d9d817a9b4024ea0f24b9651ebe026e7d5e2"
+    },
+    "dist/adaptive_rag_research-0.1.0.tar.gz": {
+      "bytes": 2086503,
+      "sha256": "370d6dee3a63d64fa3dcbb6130b001b1330206ff6834d72e4767893963cc8686"
+    },
+    "dist/.gitignore": {
+      "bytes": 1,
+      "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1"
+    }
+  },
+  "preparation_reuse_log": {
+    "path": "artifacts/reports/model_preparation_reuse.log",
+    "sha256": "31d8961d8637b7b9e9cb03610136b46214cc42c3e1ca6273624f5a19c7ff4329"
+  }
+}

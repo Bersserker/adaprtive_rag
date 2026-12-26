@@ -52,12 +52,12 @@ Improve the manuscript to a coherent Master's-level Introduction and Chapter 1. 
 ## Execution order
 
 1. Inspect the repository; do not overwrite unknown work.
-2. Review `bibliography_verification.md` and fully inspect the closest 2026 related work.
-3. Expand `literature_matrix.md` with experimental details and exact evidence locations.
-4. Update `research_gaps.md` to reflect any newly discovered overlap.
-5. Edit `introduction.md` and `chapter_1.md` for clarity, accuracy, and academic depth.
-6. Check citation keys against `references.bib` and ensure bibliographic entries are correct.
-7. Check terminology, section numbering, equations, and consistency with `research_plan.md`.
+2. Review `research/bibliography_verification.md` and fully inspect the closest 2026 related work.
+3. Expand `research/literature_matrix.md` with experimental details and exact evidence locations.
+4. Update `research/research_gaps.md` to reflect any newly discovered overlap.
+5. Edit `thesis/introduction.md` and `thesis/chapter_1.md` for clarity, accuracy, and academic depth.
+6. Check citation keys against `thesis/references.bib` and ensure bibliographic entries are correct.
+7. Check terminology, section numbering, equations, and consistency with `research/research_plan.md`.
 8. Produce a final report with changed files, word counts, verified sources, remaining risks, and supervisor questions.
 
 ## Acceptance criteria

@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-12-26T23:25:18.638410+03:00",
+  "repository": "evgenypal/k8s-docs-rag-bench",
+  "revision": "f8194207544316e1db44ce1f0e81e5cf34a8055b",
+  "license": "cc-by-4.0",
+  "scope": "development_only",
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 19047,
+      "git_blob_sha1": "a298c013646ebd01fe488c8f6b4a38599fb62d57",
+      "role": "license",
+      "url": "https://huggingface.co/datasets/evgenypal/k8s-docs-rag-bench/resolve/f8194207544316e1db44ce1f0e81e5cf34a8055b/LICENSE",
+      "sha256": "f84fd0e27a619fa5ad1e40665af6700b8c75fd46758b942abdd8f806bc2d0b91"
+    },
+    {
+      "path": "corpus.jsonl",
+      "size": 11036442,
+      "sha256": "f4f460ef95fcc2e910736b2e9b37d76def04cac55d998669189f0106ed4417d2",
+      "role": "shared_corpus",
+      "url": "https://huggingface.co/datasets/evgenypal/k8s-docs-rag-bench/resolve/f8194207544316e1db44ce1f0e81e5cf34a8055b/corpus.jsonl"
+    },
+    {
+      "path": "qa_train.jsonl",
+      "size": 1615871,
+      "git_blob_sha1": "abbdbd397fcf4466e182e3e5c60fe5d19f89a780",
+      "role": "train_queries",
+      "url": "https://huggingface.co/datasets/evgenypal/k8s-docs-rag-bench/resolve/f8194207544316e1db44ce1f0e81e5cf34a8055b/qa_train.jsonl",
+      "sha256": "c9485a800842f244ac6f2e7fd725c051230c9b33814b5f228afcf7b0e39ad9f2"
+    },
+    {
+      "path": "qa_eval.jsonl",
+      "size": 347308,
+      "git_blob_sha1": "ac80215bb7a7f600069cecc1ad48f6d2ae85c0e1",
+      "role": "validation_queries",
+      "url": "https://huggingface.co/datasets/evgenypal/k8s-docs-rag-bench/resolve/f8194207544316e1db44ce1f0e81e5cf34a8055b/qa_eval.jsonl",
+      "sha256": "bb5de2d9c46e51ce5fddc003e9dacf8a42f7b521af20b1e1b6a182e8f318c650"
+    }
+  ]
+}

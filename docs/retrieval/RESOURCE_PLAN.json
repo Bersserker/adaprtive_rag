@@ -1,0 +1,232 @@
+{
+  "platform": {
+    "implementation_name": "cpython",
+    "implementation_version": "3.12.3",
+    "os_name": "posix",
+    "platform_machine": "x86_64",
+    "platform_release": "7.0.0-44-generic",
+    "platform_system": "Linux",
+    "platform_version": "#44~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 10 20:33:11 UTC 2",
+    "python_full_version": "3.12.3",
+    "platform_python_implementation": "CPython",
+    "python_version": "3.12",
+    "sys_platform": "linux"
+  },
+  "optional_runtime_packages_not_installed": [
+    {
+      "package": "certifi",
+      "version": "2026.11.20",
+      "wheel_bytes": 127913
+    },
+    {
+      "package": "charset-normalizer",
+      "version": "3.5.3",
+      "wheel_bytes": 257134
+    },
+    {
+      "package": "cuda-bindings",
+      "version": "13.5.1",
+      "wheel_bytes": 8371525
+    },
+    {
+      "package": "cuda-pathfinder",
+      "version": "1.10.2",
+      "wheel_bytes": 65121
+    },
+    {
+      "package": "cuda-toolkit",
+      "version": "13.2.2",
+      "wheel_bytes": 2607
+    },
+    {
+      "package": "filelock",
+      "version": "4.7.0",
+      "wheel_bytes": 250968
+    },
+    {
+      "package": "fsspec",
+      "version": "2026.9.0",
+      "wheel_bytes": 221738
+    },
+    {
+      "package": "hf-xet",
+      "version": "1.8.2",
+      "wheel_bytes": 4416444
+    },
+    {
+      "package": "huggingface-hub",
+      "version": "0.36.2",
+      "wheel_bytes": 566395
+    },
+    {
+      "package": "idna",
+      "version": "3.22",
+      "wheel_bytes": 70668
+    },
+    {
+      "package": "jinja2",
+      "version": "3.1.6",
+      "wheel_bytes": 134899
+    },
+    {
+      "package": "markupsafe",
+      "version": "3.0.4",
+      "wheel_bytes": 22985
+    },
+    {
+      "package": "mpmath",
+      "version": "1.3.0",
+      "wheel_bytes": 536198
+    },
+    {
+      "package": "networkx",
+      "version": "3.7",
+      "wheel_bytes": 2142205
+    },
+    {
+      "package": "nvidia-cublas",
+      "version": "13.4.3.11",
+      "wheel_bytes": 404880902
+    },
+    {
+      "package": "nvidia-cuda-cccl",
+      "version": "13.3.5.0.6",
+      "wheel_bytes": 4113651
+    },
+    {
+      "package": "nvidia-cuda-cupti",
+      "version": "13.2.86",
+      "wheel_bytes": 11988600
+    },
+    {
+      "package": "nvidia-cuda-nvrtc",
+      "version": "13.2.86",
+      "wheel_bytes": 47018468
+    },
+    {
+      "package": "nvidia-cuda-runtime",
+      "version": "13.2.86",
+      "wheel_bytes": 2323576
+    },
+    {
+      "package": "nvidia-cudnn-cu13",
+      "version": "9.28.1.4",
+      "wheel_bytes": 516817937
+    },
+    {
+      "package": "nvidia-cufft",
+      "version": "12.2.0.57",
+      "wheel_bytes": 218258101
+    },
+    {
+      "package": "nvidia-cufile",
+      "version": "1.17.1.22",
+      "wheel_bytes": 1387670
+    },
+    {
+      "package": "nvidia-cusolver",
+      "version": "12.2.0.11",
+      "wheel_bytes": 227913465
+    },
+    {
+      "package": "nvidia-cusparse",
+      "version": "12.7.10.12",
+      "wheel_bytes": 150999307
+    },
+    {
+      "package": "nvidia-cusparselt-cu13",
+      "version": "0.8.1.post1",
+      "wheel_bytes": 170148641
+    },
+    {
+      "package": "nvidia-nccl-cu13",
+      "version": "2.32.3",
+      "wheel_bytes": 305100071
+    },
+    {
+      "package": "nvidia-nvjitlink",
+      "version": "13.5.79",
+      "wheel_bytes": 47296552
+    },
+    {
+      "package": "nvidia-nvshmem-cu13",
+      "version": "3.8.0",
+      "wheel_bytes": 182092449
+    },
+    {
+      "package": "nvidia-nvtx",
+      "version": "13.2.86",
+      "wheel_bytes": 153463
+    },
+    {
+      "package": "pyyaml",
+      "version": "6.0.5",
+      "wheel_bytes": 848765
+    },
+    {
+      "package": "regex",
+      "version": "2026.12.26",
+      "wheel_bytes": 1069387
+    },
+    {
+      "package": "requests",
+      "version": "2.34.2",
+      "wheel_bytes": 73075
+    },
+    {
+      "package": "safetensors",
+      "version": "0.8.0",
+      "wheel_bytes": 516040
+    },
+    {
+      "package": "setuptools",
+      "version": "84.2.1",
+      "wheel_bytes": 876263
+    },
+    {
+      "package": "sympy",
+      "version": "1.14.0",
+      "wheel_bytes": 6299353
+    },
+    {
+      "package": "tokenizers",
+      "version": "0.22.2",
+      "wheel_bytes": 3274982
+    },
+    {
+      "package": "torch",
+      "version": "2.16.0",
+      "wheel_bytes": 547194962
+    },
+    {
+      "package": "tqdm",
+      "version": "4.70.2",
+      "wheel_bytes": 80326
+    },
+    {
+      "package": "transformers",
+      "version": "4.57.6",
+      "wheel_bytes": 11993498
+    },
+    {
+      "package": "triton",
+      "version": "3.9.0",
+      "wheel_bytes": 285674620
+    },
+    {
+      "package": "typing-extensions",
+      "version": "4.16.0",
+      "wheel_bytes": 45571
+    },
+    {
+      "package": "urllib3",
+      "version": "2.8.1",
+      "wheel_bytes": 137362
+    }
+  ],
+  "estimated_additional_wheel_download_bytes": 3165763857,
+  "model_file_bytes": 4586557909,
+  "total_estimated_download_bytes": 7752321766,
+  "note": "Estimate from compatible wheels in uv.lock; excludes HTTP overhead and installed/unpacked/cache footprint; no optional packages downloaded.",
+  "uv_lock_sha256": "67d2d5d927659f7cd2eb8d714a1e3998887c7762f32a4faa2d917cd333cdf679"
+}

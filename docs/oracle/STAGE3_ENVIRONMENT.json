@@ -1,0 +1,16 @@
+{
+  "measured_at": "2026-12-27T01:01:04.539168+03:00",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "cpu": "x86_64",
+  "logical_cpus": 16,
+  "disk_free_bytes": 51925696512,
+  "environment": {
+    "OMP_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null,
+    "CUBLAS_WORKSPACE_CONFIG": null,
+    "CUDA_VISIBLE_DEVICES": null
+  },
+  "measurement_scope": "parent shell; TorchRuntime sets CUBLAS_WORKSPACE_CONFIG and torch threads within experiment",
+  "gpu_snapshot_during_run": "name, driver_version, memory.total [MiB], memory.used [MiB], memory.free [MiB], utilization.gpu [%]\nNVIDIA GeForce RTX 3060 Laptop GPU, 620.73.04, 6144 MiB, 3662 MiB, 2139 MiB, 89 %"
+}
