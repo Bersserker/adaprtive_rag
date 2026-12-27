@@ -1,0 +1,21 @@
+{
+  "python": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "sqlite": "3.45.1",
+  "timezone": "Europe/Moscow",
+  "packages": {
+    "streamlit": "1.52.2",
+    "jsonschema": "4.25.1",
+    "numpy": "2.5.5",
+    "pytest": "9.2.0"
+  },
+  "artifacts": {
+    "stage3_plan_sha256": "01a21978d27ef5237d62007a7a00929dcc47524536c481aac90d54fd242e1e86",
+    "stage31_manifest_sha256": "c0a9c3f5640c8f05092441754d3946d08d0178a21643646abe5ce5be34d8b78e",
+    "source_revision": "f8194207544316e1db44ce1f0e81e5cf34a8055b",
+    "raw_files": 4,
+    "prepared_outputs": 25,
+    "stage3_outputs": 16,
+    "stage31_pairs": 2027
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": "3.2-proposed-v1",
+  "status": "proposed_requires_explicit_acceptance_before_audit",
+  "minimum_quadratic_weighted_kappa": 0.70,
+  "minimum_kappa_ci_lower": 0.60,
+  "minimum_binary_accuracy": 0.90,
+  "maximum_severe_difference_rate": 0.05,
+  "require_full_paired_coverage": true,
+  "require_exact_valid_evidence": true,
+  "note": "Operational proposal, not a validated universal standard. Accept or revise using calibration only; lock before opening audit. No automatic promotion of LLM qrels."
+}

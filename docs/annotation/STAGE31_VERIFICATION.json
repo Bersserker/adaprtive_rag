@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "stage3_original_verification": {
+    "status": "passed",
+    "method": "independent_standard_library_rank_arithmetic",
+    "verified_at": "2026-12-27T12:32:27.824042+03:00",
+    "selection_cells": 2980,
+    "pilot_cells": 800,
+    "raw_files_unchanged": 4,
+    "prepared_outputs_unchanged": 25,
+    "bootstrap_replicates": 2000,
+    "blank_pool_rows": 2027
+  },
+  "stage3_plan_sha256": "01a21978d27ef5237d62007a7a00929dcc47524536c481aac90d54fd242e1e86",
+  "original_curated_outputs_unchanged": 9,
+  "package_manifest_sha256": "a9662c6896bb9aee08a94006b001a7bc80e1d84f1df6fd9720cc6b52ef9b71ba",
+  "extended_analysis_reproduced": true,
+  "independent_winner_counts_passed": true,
+  "annotation_fields_and_blinding_passed": true,
+  "query_subsets_disjoint": true,
+  "llm_calls": 0,
+  "retrieval_calls": 0,
+  "router_training": false,
+  "test_access": false,
+  "graded_oracle_calculated": false
+}

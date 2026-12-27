@@ -1,0 +1,16 @@
+{
+  "archive": "artifacts/migration/stage32-artifacts.zip",
+  "archive_sha256": "ca4b310fca1808bf13e9ab1a6addd7ab5c8818094f251e92d5607a6770895e87",
+  "archive_bytes": 12050842,
+  "uncompressed_bytes": 66168861,
+  "files": 90,
+  "provenance": {
+    "stage3_plan_sha256": "01a21978d27ef5237d62007a7a00929dcc47524536c481aac90d54fd242e1e86",
+    "stage31_manifest_sha256": "c0a9c3f5640c8f05092441754d3946d08d0178a21643646abe5ce5be34d8b78e",
+    "source_revision": "f8194207544316e1db44ce1f0e81e5cf34a8055b",
+    "raw_files": 4,
+    "prepared_outputs": 25,
+    "stage3_outputs": 16,
+    "stage31_pairs": 2027
+  }
+}

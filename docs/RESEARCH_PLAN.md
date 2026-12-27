@@ -216,3 +216,16 @@ validation data is reserved for Best Fixed. The selection, relevance-mode
 boundaries, pooling preparation and remaining limitations are in
 `data/DEV_V1_REPORT.md`. Stage 3 subsequently computed the exploratory binary Oracle and online latency;
 see `oracle/STAGE3_REPORT.md`. These do not constitute graded confirmatory evidence.
+
+## Stage 3.1 completed — 27 December 2026
+
+User accepted stage 3 as exploratory and authorized independent graded annotation
+preparation. Extended analysis uses saved Pilot artifacts; original plan/methods,
+rankings, source qrels and curated reports remain unchanged. Prepared a blinded
+2027-pair package, 25 calibration + 25 disjoint audit + 150 production queries,
+manual Streamlit app, separate local LLM draft module and QA tooling. No real
+LLM/human judgments or graded scoring yet. See `annotation/STAGE31_REPORT.md`.
+The future `oracle/GRADED_ORACLE_PROTOCOL.md` fixes hybrid_rerank as stage-3
+comparator, pooled nDCG@5 and complete-human-group reporting; it does not authorize
+router training or test. Stop after stage 3.1 as requested. Remaining research
+requires independent evidence review and a separate user decision.

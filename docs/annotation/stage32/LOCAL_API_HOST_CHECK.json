@@ -1,0 +1,9 @@
+{
+  "status": "unavailable",
+  "config_sha256": "48324d02899e4f2381c985e39f9d6dbb64c7966f9da2c12b0cbffbf224c50560",
+  "endpoint_mode": "local",
+  "subset": "calibration",
+  "examples": [],
+  "error_type": "ApiError",
+  "http_status": null
+}

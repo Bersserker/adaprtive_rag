@@ -52,3 +52,30 @@ pairs). Do not train a router or open test based solely on these surrogate label
 Registered method/code/config files remain immutable; only execution metadata
 in the development section of `oracl/PROTOCOL.yaml` was updated. Confirmatory
 fields and draft/null-freeze settings are unchanged.
+
+Stage 3.1 is complete under the subsequent explicit user request. See
+`docs/annotation/STAGE31_REPORT.md` and `docs/annotation/README.md`: offline
+extended Pilot analysis, blinded 2027-pair package, disjoint 25-query calibration
+and 25-query human audit subsets, local Streamlit app, local-only LLM draft
+module, QA tools and separate `docs/oracle/GRADED_ORACLE_PROTOCOL.md`.
+All original stage-3 registered files/artifacts remain unchanged; optional
+annotation dependencies have a separate lock and environment. 96 tests and
+original-artifact verification passed. No actual human/LLM judgments or graded
+Oracle have been created. Do not treat pending disagreement data or synthetic
+tests as independent annotation evidence. The user required stopping after 3.1:
+no stage 4, test access, router training, bulk LLM annotation or new retrieval.
+
+The user accepted stage 3.1 and authorized stage 3.2 infrastructure, calibration
+workflow and Windows migration preparation. Read `docs/PROJECT_STATE.md`,
+`docs/NEXT_STEPS.md`, `docs/SETUP_WINDOWS.md`, `docs/MIGRATION.md` and
+`docs/annotation/stage32/WORKFLOW.md`. Use additive `adaptive_rag.annotation32`
+entrypoints; original stage-3.1 code/results are retained. The exact prior 32
+curated files are snapshotted under `artifacts/annotation/stage32/prior_stage31`.
+Do not confuse synthetic technical judgments with real annotation evidence.
+Current real human/LLM judgments are absent, local LM Studio is unavailable and
+no model was downloaded. Audit is locked until full independent calibration and
+an immutable method/criteria freeze. Current iteration permits infrastructure
+and technical checks only, no production/Graded Oracle/stage 4/router/test.
+Remote support is optional and explicit; no external LLM requests were made or
+authorized for this iteration. Secrets belong only in the local ignored .env.
+No automatic git push; preserve original registered uv.lock and stage-3 plan.

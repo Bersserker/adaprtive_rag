@@ -1,0 +1,46 @@
+{
+  "status": "passed_infrastructure_only",
+  "checked_at": "2026-12-27T13:10:02.927150+03:00",
+  "original_experiment": {
+    "stage3_plan_sha256": "01a21978d27ef5237d62007a7a00929dcc47524536c481aac90d54fd242e1e86",
+    "stage31_manifest_sha256": "c0a9c3f5640c8f05092441754d3946d08d0178a21643646abe5ce5be34d8b78e",
+    "source_revision": "f8194207544316e1db44ce1f0e81e5cf34a8055b",
+    "raw_files": 4,
+    "prepared_outputs": 25,
+    "stage3_outputs": 16,
+    "stage31_pairs": 2027
+  },
+  "stage31_snapshot_files_verified": 32,
+  "original_results_edited": false,
+  "original_uv_lock_sha256": "67d2d5d927659f7cd2eb8d714a1e3998887c7762f32a4faa2d917cd333cdf679",
+  "calibration": {
+    "queries": 25,
+    "pairs": 252,
+    "real_human_judgments": 0,
+    "real_llm_judgments": 0
+  },
+  "audit": {
+    "queries": 25,
+    "pairs": 264,
+    "locked": true
+  },
+  "production": {
+    "queries": 150,
+    "pairs": 1511,
+    "authorized": false
+  },
+  "local_api": "unavailable_at_127.0.0.1:1234",
+  "model_downloaded": false,
+  "graded_oracle_calculated": false,
+  "router_trained": false,
+  "test_split_access": false,
+  "windows_runtime_executed": false,
+  "powershell_executed": false,
+  "windows_dependency_resolution": {
+    "packages": 42,
+    "extra_vs_linux": [
+      "colorama==0.4.6"
+    ],
+    "runtime_gpu_compatibility_proven": false
+  }
+}

@@ -60,3 +60,6 @@ Thumbs.db
 .idea/
 .vscode/
 *~
+
+# Isolated optional annotation runtime
+.venv-annotation/

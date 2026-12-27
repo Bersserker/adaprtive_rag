@@ -56,6 +56,8 @@ help:
 	@echo "stage3-plan         Register immutable binary Pilot Oracle protocol before scoring"
 	@echo "stage3              Run registered dev-only Oracle: 745 selection + 200 pilot queries"
 	@echo "stage3-report       Independently verify/curate a passed run (STAGE3_RUN=path)"
+	@echo "annotation-setup/app  Isolated Streamlit environment / local manual annotation"
+	@echo "stage31-check       Offline extended analysis/package verification and tests"
 	@echo "Test queries/qrels/judge_labels are excluded from all targets."
 
 setup:
@@ -160,3 +162,29 @@ stage3:
 stage3-report:
 	@test -n "$(STAGE3_RUN)" || (echo "Set STAGE3_RUN to a completed stage3 run directory" >&2; exit 1)
 	$(PYTHON) scripts/report_stage3.py --run "$(STAGE3_RUN)"
+
+# Stage 3.1 has an isolated lock/environment: the registered stage-3 lock stays immutable.
+ANNOTATION_PYTHON ?= .venv-annotation/bin/python
+STAGE31_RUN ?= artifacts/runs/stage3/stage3-1798322390567674881-a0862018
+STAGE31_PACKAGE ?= artifacts/annotation/stage31
+STAGE31_ANALYSIS ?= docs/annotation/pilot_extended
+
+.PHONY: annotation-setup annotation-app stage31-prepare stage31-analysis stage31-check
+annotation-setup:
+	$(UV) venv --allow-existing .venv-annotation
+	$(UV) pip sync --python "$(ANNOTATION_PYTHON)" requirements/annotation.lock.txt
+
+annotation-app:
+	$(ANNOTATION_PYTHON) -m streamlit run src/adaptive_rag/annotation/app.py --server.address 127.0.0.1 --browser.gatherUsageStats false
+
+stage31-prepare:
+	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation prepare --run "$(STAGE31_RUN)" --data "$(DEV_DIR)" --output "$(STAGE31_PACKAGE)"
+
+stage31-analysis:
+	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation analyze --run "$(STAGE31_RUN)" --output "$(STAGE31_ANALYSIS)"
+
+stage31-check:
+	$(ANNOTATION_PYTHON) -m ruff check src tests scripts
+	$(ANNOTATION_PYTHON) -m ruff format --check src tests scripts
+	$(ANNOTATION_PYTHON) -m pytest -q
+	$(ANNOTATION_PYTHON) scripts/check_stage31.py --run "$(STAGE31_RUN)" --package "$(STAGE31_PACKAGE)" --analysis "$(STAGE31_ANALYSIS)" --output docs/annotation/STAGE31_VERIFICATION.json

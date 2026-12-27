@@ -574,3 +574,139 @@ was updated; the confirmatory mapping and draft/null-freeze fields are unchanged
 verified in `docs/oracle/PROTOCOL_UPDATE.json`. The registered stage3 protocol,
 code/config/input hashes remain unchanged. The immutable preparation-mode config
 is retained as historical provenance rather than rewritten after execution.
+
+## 27 December 2026 — stage 3.1 complete, independent annotation prepared
+
+The user accepted stage 3 as preliminary exploratory results and authorized
+additional offline analysis, graded annotation preparation, local manual UI,
+local-only LLM draft module, QA tooling and a separate graded scoring protocol.
+Explicit stop after 3.1; stage 4/router/test remain unauthorized. Read repository
+and oracl methodology; unavailable Adaptive RAG skills handled by its fallback.
+No thesis, registered stage-3 method/config/code/plan, original run or qrels edits.
+
+Extended Pilot analysis: unique wins BM25/Dense/RRF/Rerank = 9/8/2/28;
+all-optimal-ties-inclusive = 135/118/130/164; strict wins over hybrid_rerank =
+24/21/23/0. Optimal sets: 47 unique, 39 two-way, 34 three-way, 80 four-way;
+10 all-zero. Full pairwise matrix, type means/all-zero/contribution, regret
+quantiles/bins/per-query CSV and cheaper-quality comparisons saved separately
+under `docs/annotation/pilot_extended/`. A cheaper strategy equals baseline on
+152 queries, reaches/exceeds it on 172. Ideal structural selection avoids
+172/200 rerank calls. Hindsight fastest-optimum timing replay saves 84.16% of
+historical summed cell means; this is explicitly theoretical/offline and not
+measured online policy latency. Original online pipeline p50/p95 reported apart.
+
+Verified existing pool: 2027 unique pairs / 200 train queries, blank judgments,
+canonical query/chunk texts and section context. New blinded pseudonyms/order,
+section paths/revision and adjacent 400-character excerpts in
+`artifacts/annotation/stage31/reviewer/`. Coordinator mapping kept separate.
+Deterministic seed31042: calibration 25 queries/252 pairs, audit 25/264,
+production 150/1511; calibration/audit disjoint by query/source-group, 5 queries
+per heuristic type each. Disagreement sample is pending actual independent
+judgments; later CLI deterministically selects all disagreement/disputed items.
+No fabricated grades, reviewer agreement or semantic review claimed.
+
+Implemented `adaptive_rag.annotation`: Streamlit manual app, exact evidence +
+rationale validation for every 0–3 grade, disputed, SQLite revisions/transactions,
+resume/counter/navigation/exports/multiple reviewers; human UI does not load
+LLM/Oracle judgments. Separate human/llm/adjudicated stores; original binary
+qrels unchanged. Local draft module supports loopback-only OpenAI-compatible
+JSON Schema, model/revision/temperature, retries/backoff, checkpoint/resume,
+logging and prompt/model provenance. External API/proxies/redirects blocked;
+no real LLM requests. QA computes quadratic Weighted Cohen Kappa, Accuracy,
+4-class Macro F1, confusion matrix, type/subset agreement and disagreements.
+
+Added `docs/data/ANNOTATION_GUIDELINES.md`,
+`docs/oracle/GRADED_ORACLE_PROTOCOL.md`, `docs/annotation/README.md` and report.
+Future graded protocol uses existing rankings, pooled graded nDCG@5 gain2^rel−1,
+threshold>=2, paired group-bootstrap95% CI, binary/graded winner comparisons,
+pooling limitations and separate complete human-group analysis. hybrid_rerank
+remains the stage-3 comparator, not a newly selected graded Best Fixed.
+No full graded Recall@10/MRR@10 from incomplete Top-5 judgments.
+
+Actual checks:
+
+- Module CLI prepare/analyze exited0; 2027 pairs and extended analytics created.
+- Isolated Streamlit1.52.2/JSONSchema4.25.1 environment installed (roughly100–120MB
+  wheels), dependency freeze in `requirements/annotation.lock.txt`. Original
+  pyproject/uv.lock and primary runtime unchanged. Initial sandbox cache/DNS
+  restrictions resolved with project cache and permitted host installation.
+- New tests:21 passed (synthetic Store/QA/LLM/API guards, actual-package double
+  reproduction, headless Streamlit save/restart/navigation/reviewer isolation).
+  First UI test selected sidebar button accidentally; corrected selection by
+  button label and reran successfully.
+- `make stage31-check` exited0: **96 tests passed**, Ruff lint/format passed.
+- `scripts/check_stage31.py` reused original standard-library verification
+  read-only:2980 selection+800 pilot cells,2000 bootstrap replicates, all original
+  run hashes,4 raw and25 prepared outputs, registered code/config/lock/protocol,
+  original STAGE3_PLAN hash and9 curated outputs unchanged. Extended result
+  reproduces; independent winner counting and blinded/subset checks pass.
+- Real temporary Streamlit server:loopback health200/body ok, then stopped;
+  sandbox socket prohibition required permitted host execution. No judgment
+  created by the server check. Evidence in STREAMLIT_SMOKE.json.
+
+Updated README, repository map, research plan and root guidance. Confirmatory
+oracl protocol untouched; null freeze and exploratory HOLD remain. No retrieval,
+router training, generator, test, real LLM annotation or graded scoring occurred.
+Human evidence/QA remains pending; stop after stage3.1 as requested.
+
+## 27 December 2026 — stage3.2 infrastructure and Windows migration prepared
+
+User accepted3.1 and authorized calibration/audit infrastructure plus the attached
+migration plan. Read all repository/oracl methodology and the attachment. Actual
+calibration/scientific QA is pending independent human labels and a configured
+model. This iteration stops after infrastructure/transfer; no production, Graded
+Oracle, router/stage4 or test split access.
+
+Preserved original3/3.1 outputs and original annotation source. Snapshotted all32
+prior3.1 curated files under artifacts/annotation/stage32/prior_stage31 before
+changing living AGENTS/progress entrypoints. Original registered stage3 code,
+configs, protocols and uv.lock remain unchanged. New additive annotation32
+modules reuse existing Store, evidence checks, prompt/schema and agreement.
+
+Prepared Russian calibration UI with task selector, only-unjudged default,
+explicit revision editing, pair/query progress, navigation/save/resume/export;
+human-only storage, no LLM output display. New task manifests refer to unchanged
+calibration252/audit264/production1511 with original hashes/IDs. Audit locked
+until complete real calibration and immutable candidate/criteria freeze;
+production unavailable. Criteria operational proposal, not accepted evidence.
+
+Added environment/.env compatible API configuration with local default
+127.0.0.1:1234/v1, provider-neutral /models discovery and model/revision pinning,
+strict JSON/evidence/UTF-8 checks, explicit schema fallback, retries/timeouts,
+concurrency<=2, checkpoint/resume, usage across invalid-response retries,
+end-to-end token rate/pair timing and252/2027 forecasts with unknown tariffs null.
+Optional remote requires explicit HTTPS/auth/transfer-terms flags and CLI flag;
+no external LLM requests performed. API keys excluded from logs/manifests/args.
+
+QA adds grade/type diagnostics, directional errors2/3, binary>=2 agreement and
+2000 paired query-cluster bootstrap CI. No real human judgments: report explicitly
+awaiting_human_judgments, metrics/CI null. Local /models unavailable both sandbox
+and host checks; no LLM-generated examples or speed/cost claims made.
+
+Migration: allowlisted ZIP exporter/importer with relative paths, per-file hashes,
+registered-experiment checks, conflict-before-write, traversal rejection and
+SQLite backup snapshots. Prepared source overlay for uncommitted changes because
+remote was not pushed. Artifacts exclude weights/env/caches/secrets/test. Added
+Windows setup/verify PowerShell, portable runtime check, .gitattributesLF and
+Windows annotation lock (42 pinned packages; colorama extra). Existing Ubuntu
+annotation env reused; no model/runtime downloads. Windows dependency resolution
+passed; actual Windows/PowerShell/RTX5070 execution still pending. Main uv.lock
+contains Windows torch wheel/Linux-only CUDA markers but GPU compatibility is
+not assumed or tested for the target. Stage3.2 requires no PyTorch.
+
+Actual checks:123 tests passed (96 previous+27new), Ruff lint/format passed;
+Streamlit AppTest save/skip/restart/reviewer progress; native loopback server
+health200 then stopped; mocked API retry/schema/evidence/config/resume/concurrency;
+synthetic complete freeze/unlock/invalidation; real full-size artifact roundtrip
+and integrity/security tests. First expanded regression found simulation clone
+fixture omissions and a new test import error, corrected before final pass.
+All4 raw,25 prepared,16 run outputs, original registered hashes and9curated
+stage3 results unchanged. All32 prior3.1 snapshots verified. No actual judgments
+created in project. Logs/proofs under docs/annotation/stage32/.
+
+Created docs/{SETUP_WINDOWS,MIGRATION,PROJECT_STATE,NEXT_STEPS}.md and detailed
+annotation/stage32 workflow/API/report. Project skill packages absent; tracked
+fallback instructions are self-contained in oracl, AGENTS and .agents/skills/README.
+Artifact/source packages under ignored artifacts/migration; exact sizes/hashes
+in sidecars and TRANSFER_SUMMARY.json. No automatic commit/push. Stop here as
+requested; resume only stage3.2 after transfer, real human labels and API readiness.

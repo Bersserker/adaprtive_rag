@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "bound_address": "127.0.0.1",
+  "health_status": 200,
+  "health_body": "ok",
+  "server_stopped_after_check": true,
+  "manual_or_llm_judgments_created": false
+}

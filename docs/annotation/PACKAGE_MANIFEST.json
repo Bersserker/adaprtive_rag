@@ -1,0 +1,33 @@
+{
+  "stage": "3.1",
+  "seed": 31042,
+  "pairs": 2027,
+  "queries": 200,
+  "source_pool_sha256": "be6c7650f994a25001657d54b0c1802b23d345f2b3a5110a9437723f8a933880",
+  "inputs": {
+    "data/processed/dev_v1/pilot/queries.jsonl": "d60957d45b9acf8a473ff12cad9c4cf5f775c0c8a07c797fb28558a6bd04cb83",
+    "data/processed/dev_v1/chunks.jsonl": "aa1f66f130a612a34bf0a42661d390041252fc4aff99509548878efbc56a415d",
+    "data/processed/dev_v1/documents.jsonl": "85af3c86dbba74b38d8151ccf4ba983af79ace7464eb2b65c3f28f5e9186362e"
+  },
+  "subset_pairs": {
+    "production": 1511,
+    "calibration": 252,
+    "audit": 264
+  },
+  "subset_queries": {
+    "calibration": 25,
+    "audit": 25,
+    "production": 150
+  },
+  "subsets_disjoint_by_query": true,
+  "disagreement_status": "pending_independent_judgments_not_selected_from_pilot_scores",
+  "context": "Frozen section path and adjacent 400-character excerpts; not graded evidence",
+  "files_sha256": {
+    "coordinator/disagreement_review.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "coordinator/mapping.jsonl": "291e30a22d7cb01a2f21ccde870d3b9b73eb56a7894886dd0eb4ffbd729c77dd",
+    "reviewer/audit.jsonl": "fe9079fe261d7b668d2417110338e05c1da7eaeeced224818b65a7659ad02f97",
+    "reviewer/calibration.jsonl": "0e812bbc4be2f1d868b3f0d3fa5e7f5e5052ebd0f352c34550d90ddbcafdb4c9",
+    "reviewer/items.jsonl": "76ed6e22b7fe2fa03ddf49e5885a9c6d6f29f2dfeb206a1e150c6111f7d7920f",
+    "reviewer/production.jsonl": "b734047ab6601dca3e263f9ddd863405da94f5c6cd18bf5668b2a2ed9ca3f21e"
+  }
+}

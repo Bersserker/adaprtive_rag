@@ -149,3 +149,26 @@ embedding revision, normalization/dtype, backend parameters and code version.
 Record batch/device settings as applicable. Never reuse an incompatible cache
 just because its path exists. Large artifacts stay local; share selected reports
 only after checking provenance and licensing. A run must exit nonzero on errors.
+
+## Stage 3.1 addition (27 December 2026)
+
+- `src/adaptive_rag/annotation/`: offline Pilot analysis, blinded preparation,
+  revisioned separate judgment stores, Streamlit app, loopback-only LLM drafts,
+  agreement/disagreement tools and explicit CLI. No retrieval/training invocation.
+- `requirements/annotation{,.lock}.txt`, `.venv-annotation/` (ignored): independent
+  optional runtime; registered stage-3 `uv.lock` remains unchanged.
+- `configs/annotation/local_llm.example.json`: local server configuration template;
+  no real LLM annotation run performed.
+- `docs/annotation/`: stage 3.1 report, commands, extended Pilot tables/JSON/CSV,
+  package manifest, verification and loopback server smoke.
+- `docs/data/ANNOTATION_GUIDELINES.md`: evidence-based 0–3 human rubric.
+- `docs/oracle/GRADED_ORACLE_PROTOCOL.md`: separate future scoring protocol;
+  no graded metrics computed and hybrid_rerank comparator remains frozen.
+- `artifacts/annotation/stage31/` (ignored): `reviewer/` blinded records and
+  calibration/audit/production assignments; `coordinator/` private ID mapping
+  and pending disagreement manifest. Future `judgments/{human,llm,adjudicated}/`
+  are physically separate; binary qrels remain at the immutable original path.
+- `scripts/check_stage31.py`: read-only original-stage-3 and package verification.
+
+Stage 3.1 preparation complete; actual independent judgments are pending.
+Research HOLD, sealed test and router-training prohibition remain in force.

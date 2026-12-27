@@ -301,3 +301,24 @@ pooled pairs have blank grades; do not train a router or open test from this
 result alone. See [the stage 3 report](docs/oracle/STAGE3_REPORT.md). Final research
 still requires verified evidence, semantic/version audit and explicit freeze/test
 approval.
+
+## Stage 3.1: independent graded annotation preparation
+
+Stage 3.1 is complete: extended offline Pilot analysis, a blinded 2027-pair
+annotation package, disjoint calibration/audit subsets, local Streamlit app,
+local-only LLM draft module, agreement tools and a separate Graded Oracle
+protocol. **96 tests pass**; original stage-3 registered files and artifacts
+are unchanged. Human grades and Graded Oracle results do not yet exist; research
+HOLD remains. No stage 4, test or bulk LLM annotation was run.
+
+```bash
+make annotation-setup  # separate optional environment; stage-3 uv.lock unchanged
+make annotation-app    # local manual annotation, http://127.0.0.1:8501
+make stage31-check     # offline tests and original-artifact verification
+```
+
+See [the stage 3.1 report](docs/annotation/STAGE31_REPORT.md),
+[launch and annotation workflow](docs/annotation/README.md),
+[annotator guidelines](docs/data/ANNOTATION_GUIDELINES.md),
+[extended Pilot analysis](docs/annotation/pilot_extended/PILOT_EXTENDED_REPORT.md),
+and [the future Graded Oracle protocol](docs/oracle/GRADED_ORACLE_PROTOCOL.md).
