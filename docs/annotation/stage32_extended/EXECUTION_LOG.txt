@@ -1,0 +1,387 @@
+1/50 item-0255 valid
+2/50 item-2005 valid
+3/50 item-0438 valid
+4/50 item-0094 valid
+5/50 item-1000 valid
+6/50 item-0935 valid
+7/50 item-0914 valid
+8/50 item-0444 valid
+9/50 item-0248 valid
+10/50 item-0239 valid
+11/50 item-1303 valid
+12/50 item-0986 valid
+13/50 item-0058 valid
+14/50 item-0049 valid
+15/50 item-0131 valid
+16/50 item-0357 valid
+17/50 item-0372 valid
+18/50 item-1140 valid
+19/50 item-1309 valid
+20/50 item-1960 valid
+21/50 item-1390 valid
+22/50 item-0572 valid
+23/50 item-1905 valid
+24/50 item-1583 valid
+25/50 item-1237 valid
+26/50 item-1052 valid
+27/50 item-0744 valid
+28/50 item-1090 valid
+29/50 item-1424 valid
+30/50 item-0801 valid
+31/50 item-0017 valid
+32/50 item-0426 valid
+33/50 item-1806 valid
+34/50 item-0921 valid
+35/50 item-0822 valid
+36/50 item-0687 valid
+37/50 item-0354 valid
+38/50 item-0555 valid
+39/50 item-1522 valid
+40/50 item-0275 valid
+41/50 item-0168 valid
+42/50 item-1210 valid
+43/50 item-0280 valid
+44/50 item-1078 valid
+45/50 item-1882 valid
+46/50 item-1875 valid
+47/50 item-0559 valid
+48/50 item-0077 valid
+49/50 item-1495 valid
+50/50 item-1641 valid
+{
+  "run_directory": "artifacts/annotation/stage32_extended/runs/extended-17c8d554a5eb",
+  "run_id": "extended-17c8d554a5eb",
+  "started_at": "2026-12-27T15:07:04.024083+03:00",
+  "scientific_judgments": false,
+  "human_storage_used": false,
+  "model_id": "google/gemma-4-e4b",
+  "model_revision": "unknown",
+  "quantization": "unknown",
+  "lm_studio_version": "unknown",
+  "prompt_version": "annotation_v2",
+  "output_mode": "schema",
+  "status": "completed",
+  "finished_at": "2026-12-27T15:08:05.975267+03:00",
+  "actual_model_id": "google/gemma-4-e4b",
+  "server_model_metadata": {
+    "id": "google/gemma-4-e4b",
+    "object": "model",
+    "owned_by": "organization_owner"
+  },
+  "engineering_criteria": {
+    "schema_100_percent": true,
+    "final_acceptance_at_least_98_percent": true,
+    "no_network_errors": true,
+    "all_50_attempted": true
+  },
+  "engineering_target_met": true,
+  "summary": {
+    "regression": {
+      "planned_pairs": 1,
+      "attempted_pairs": 1,
+      "accepted_pairs": 1,
+      "requires_human_review": 0,
+      "not_attempted_pairs": 0,
+      "completion_requests": 1,
+      "json_validity": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "wilson_95_ci": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      "schema_validity": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "wilson_95_ci": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      "exact_evidence_validity": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "wilson_95_ci": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      "evidence_given_valid_schema": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "wilson_95_ci": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      "first_attempt_success": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "wilson_95_ci": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      "final_acceptance": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "wilson_95_ci": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      "retry_rate_pairs": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "wilson_95_ci": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      "retry_requests": 0,
+      "rejection_rate": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "wilson_95_ci": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      "mean_latency_seconds": 0.9521964310006297,
+      "median_latency_seconds": 0.9521964310006297,
+      "p95_latency_seconds": 0.9521964310006297,
+      "error_counts": {},
+      "network_errors": 0,
+      "http_errors": 0,
+      "predicted_relevance_accepted_only": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 1
+      },
+      "disputed_accepted_only": 0,
+      "semantic_accuracy": null,
+      "total_input_tokens": 942,
+      "missing_input_usage_attempts": 0,
+      "total_output_tokens": 84,
+      "missing_output_usage_attempts": 0
+    },
+    "new_49": {
+      "planned_pairs": 49,
+      "attempted_pairs": 49,
+      "accepted_pairs": 49,
+      "requires_human_review": 0,
+      "not_attempted_pairs": 0,
+      "completion_requests": 53,
+      "json_validity": {
+        "numerator": 53,
+        "denominator": 53,
+        "value": 1.0,
+        "wilson_95_ci": [
+          0.932418011423458,
+          0.9999999999999999
+        ]
+      },
+      "schema_validity": {
+        "numerator": 53,
+        "denominator": 53,
+        "value": 1.0,
+        "wilson_95_ci": [
+          0.932418011423458,
+          0.9999999999999999
+        ]
+      },
+      "exact_evidence_validity": {
+        "numerator": 49,
+        "denominator": 53,
+        "value": 0.9245283018867925,
+        "wilson_95_ci": [
+          0.8214152251634678,
+          0.9702604449130533
+        ]
+      },
+      "evidence_given_valid_schema": {
+        "numerator": 49,
+        "denominator": 53,
+        "value": 0.9245283018867925,
+        "wilson_95_ci": [
+          0.8214152251634678,
+          0.9702604449130533
+        ]
+      },
+      "first_attempt_success": {
+        "numerator": 46,
+        "denominator": 49,
+        "value": 0.9387755102040817,
+        "wilson_95_ci": [
+          0.834795121642736,
+          0.9789598533270324
+        ]
+      },
+      "final_acceptance": {
+        "numerator": 49,
+        "denominator": 49,
+        "value": 1.0,
+        "wilson_95_ci": [
+          0.9273021807795035,
+          0.9999999999999999
+        ]
+      },
+      "retry_rate_pairs": {
+        "numerator": 3,
+        "denominator": 49,
+        "value": 0.061224489795918366,
+        "wilson_95_ci": [
+          0.02104014667296747,
+          0.16520487835726402
+        ]
+      },
+      "retry_requests": 4,
+      "rejection_rate": {
+        "numerator": 0,
+        "denominator": 49,
+        "value": 0.0,
+        "wilson_95_ci": [
+          6.938893903907228e-18,
+          0.07269781922049637
+        ]
+      },
+      "mean_latency_seconds": 1.2222326357959343,
+      "median_latency_seconds": 1.0384998179997638,
+      "p95_latency_seconds": 2.453528272800755,
+      "error_counts": {
+        "invalid_evidence": 4
+      },
+      "network_errors": 0,
+      "http_errors": 0,
+      "predicted_relevance_accepted_only": {
+        "0": 8,
+        "1": 17,
+        "2": 17,
+        "3": 7
+      },
+      "disputed_accepted_only": 0,
+      "semantic_accuracy": null,
+      "total_input_tokens": 50490,
+      "missing_input_usage_attempts": 0,
+      "total_output_tokens": 5256,
+      "missing_output_usage_attempts": 0
+    },
+    "all_50": {
+      "planned_pairs": 50,
+      "attempted_pairs": 50,
+      "accepted_pairs": 50,
+      "requires_human_review": 0,
+      "not_attempted_pairs": 0,
+      "completion_requests": 54,
+      "json_validity": {
+        "numerator": 54,
+        "denominator": 54,
+        "value": 1.0,
+        "wilson_95_ci": [
+          0.9335864119091037,
+          1.0
+        ]
+      },
+      "schema_validity": {
+        "numerator": 54,
+        "denominator": 54,
+        "value": 1.0,
+        "wilson_95_ci": [
+          0.9335864119091037,
+          1.0
+        ]
+      },
+      "exact_evidence_validity": {
+        "numerator": 50,
+        "denominator": 54,
+        "value": 0.9259259259259259,
+        "wilson_95_ci": [
+          0.8244588416140005,
+          0.9708184722344951
+        ]
+      },
+      "evidence_given_valid_schema": {
+        "numerator": 50,
+        "denominator": 54,
+        "value": 0.9259259259259259,
+        "wilson_95_ci": [
+          0.8244588416140005,
+          0.9708184722344951
+        ]
+      },
+      "first_attempt_success": {
+        "numerator": 47,
+        "denominator": 50,
+        "value": 0.94,
+        "wilson_95_ci": [
+          0.8378290831116182,
+          0.979385029651026
+        ]
+      },
+      "final_acceptance": {
+        "numerator": 50,
+        "denominator": 50,
+        "value": 1.0,
+        "wilson_95_ci": [
+          0.9286524008666414,
+          1.0
+        ]
+      },
+      "retry_rate_pairs": {
+        "numerator": 3,
+        "denominator": 50,
+        "value": 0.06,
+        "wilson_95_ci": [
+          0.02061497034897397,
+          0.16217091688838173
+        ]
+      },
+      "retry_requests": 4,
+      "rejection_rate": {
+        "numerator": 0,
+        "denominator": 50,
+        "value": 0.0,
+        "wilson_95_ci": [
+          6.938893903907228e-18,
+          0.07134759913335872
+        ]
+      },
+      "mean_latency_seconds": 1.2168319117000284,
+      "median_latency_seconds": 1.023734223500469,
+      "p95_latency_seconds": 2.419627264650715,
+      "error_counts": {
+        "invalid_evidence": 4
+      },
+      "network_errors": 0,
+      "http_errors": 0,
+      "predicted_relevance_accepted_only": {
+        "0": 8,
+        "1": 17,
+        "2": 17,
+        "3": 8
+      },
+      "disputed_accepted_only": 0,
+      "semantic_accuracy": null,
+      "total_input_tokens": 51432,
+      "missing_input_usage_attempts": 0,
+      "total_output_tokens": 5340,
+      "missing_output_usage_attempts": 0
+    },
+    "notes": [
+      "All completion attempts form JSON/schema/evidence denominators; API errors count as invalid.",
+      "Wilson CI is descriptive binomial pair-level; it does not account for within-query dependence.",
+      "Technical validity does not measure semantic accuracy. Samples differ; no significance claim.",
+      "Latency includes retries/backoff and validation; excludes disk writes and resume idle time."
+    ]
+  }
+}

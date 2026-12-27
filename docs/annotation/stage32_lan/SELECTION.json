@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "source_sha256": "0e812bbc4be2f1d868b3f0d3fa5e7f5e5052ebd0f352c34550d90ddbcafdb4c9",
+  "item_ids": [
+    "item-1854",
+    "item-0255",
+    "item-0078",
+    "item-1154",
+    "item-0681",
+    "item-0645",
+    "item-0317",
+    "item-1988",
+    "item-0267",
+    "item-1927"
+  ],
+  "query_type_by_item": {
+    "item-1854": "exact_technical_identifier",
+    "item-0255": "exact_technical_identifier",
+    "item-0078": "conceptual",
+    "item-1154": "conceptual",
+    "item-0681": "procedure_or_configuration",
+    "item-0645": "procedure_or_configuration",
+    "item-0317": "troubleshooting",
+    "item-1988": "troubleshooting",
+    "item-0267": "comparison_or_multi_section",
+    "item-1927": "comparison_or_multi_section"
+  }
+}

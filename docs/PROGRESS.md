@@ -710,3 +710,167 @@ fallback instructions are self-contained in oracl, AGENTS and .agents/skills/REA
 Artifact/source packages under ignored artifacts/migration; exact sizes/hashes
 in sidecars and TRANSFER_SUMMARY.json. No automatic commit/push. Stop here as
 requested; resume only stage3.2 after transfer, real human labels and API readiness.
+
+
+## Stage 3.2 LAN client — infrastructure ready, actual address pending
+
+Latest user instruction keeps Ubuntu as the client and Windows/RTX5070/LM Studio
+as the LAN server, expected model google/gemma-4-e4b; no project migration needed.
+Extended existing annotation32 API/config with explicit RFC1918 IPv4+port
+allowlisting and local default, no redirects/proxies/cloud, optional Bearer and
+safe diagnostics. Added ten-pair calibration-only smoke (2 per query type,
+seed42), separate atomic checkpoints/provenance/performance reports, CLI/Make
+aliases and docs/annotation/LM_STUDIO_LAN.md. Existing rubric/schema/evidence
+validator/manual UI/agreement code reused. Mass calibration CLI is blocked.
+
+164 tests passed in6.01s; Ruff lint/format passed. Command and integrity evidence
+is saved under docs/annotation/stage32_lan/. Stage3 and3.1 originals preserved;
+main uv.lock/models/retrieval untouched. No generative model downloads/install.
+
+Actual server address is masked xx.x.x.2; .env and relevant endpoint settings
+absent. Requested actual private IPv4. Check/smoke fail safely before network;
+zero real TCP/GET/POST, no real model judgments/performance/forecasts. Status is
+blocked_missing_actual_ipv4, not server unavailable. Audit/production/test,
+retrieval/Graded Oracle/router/stage4 not run. Resume only authorized smoke10
+when actual endpoint is provided. See docs/annotation/stage32_lan/REPORT.md.
+
+
+## Stage3.2 actual endpoint check — TCP timeout
+
+User supplied10.0.85.2:1235. Created previously absent ignored .env with exact
+LAN allowlist and empty key, mode0600. Initial sandbox-limited check returned
+connection_unavailable; repeated outside sandbox network limits: TCP timeout
+10.010s. No GET/models or POST, no generation/retries/smoke. Actual model ID and
+all model-quality/performance/forecasts remain unknown. Server/firewall/network
+configuration requires operator attention; client did not change firewall or
+probe other addresses/ports. Report:docs/annotation/stage32_lan/REPORT.md and
+CONNECTION_CHECK.json. Existing164 passing tests remain applicable; code unchanged.
+
+
+### Stage3.2 corrected env, port1234 still times out
+
+User requested continuation after .env edit. Configuration initially rejected
+endpoint1234 versus allowlist1235 before network. Synchronized only
+LLM_ALLOWED_PORT to1234, preserving other .env settings/key. Repeated check
+outside sandbox:10.0.85.2:1234 TCP timeout10.006s; zero GET/POST/generation.
+Latest proof:docs/annotation/stage32_lan/CONNECTION_CHECK.json. No code change,
+scientific outputs or protected artifacts changed. Awaiting network availability.
+
+
+### Stage3.2 route diagnosis after server log
+
+LM Studio log confirms expected API endpoints. Read-only inspection: Ubuntu
+Wi-Fi192.168.1.91/24, Outline10.0.85.5/32; route to10.0.85.2 uses Wi-Fi gateway
+192.168.1.254. Rule28957 sends10/8 to main instead of Outline7113. Additional
+5s TCP probe timed out before HTTP. No routes/firewall/VPN changes or generation.
+Requested Windows physical-adapter IPv4; actual cause remains unconfirmed.
+Evidence:docs/annotation/stage32_lan/NETWORK_DIAGNOSIS.json.
+
+
+### Stage3.2 VPN clarification and explicit interface transport
+
+User confirmed LLM in VPN. Read-only route output plus bound socket test showed
+forced outline-tun1 can open TCP, but GET/models closes without HTTP response.
+Added optional LLM_NETWORK_INTERFACE to existing config and .env.example; .env
+appended only this field. Existing client TCP and HTTP use allowlisted explicit
+SO_BINDTODEVICE connector; no route/firewall/VPN changes or interface fallback.
+Make llm-check:TCP passed; GET failed remote_disconnected after3 retries. One
+prior diagnostic GET also closed (5 GET attempts total, no confirmed delivery
+to LM Studio). Zero POST/generation/smoke. Requested Windows VPN/address role.
+173 tests passed6.11s; final Ruff lint/format passed. First lint found unused
+import removed before final pass. Stage3/3.1 source hashes verified unchanged.
+Evidence:docs/annotation/stage32_lan/{REPORT,VPN_TEST_RESULTS,VPN_LINT_RESULTS}.
+
+
+### Stage3.2 real smoke completed via physical Ethernet
+
+Windows adapter output:Ethernet192.168.1.85/24; Outline10.0.85.2/32. Direct
+LAN models check succeeded and confirmed google/gemma-4-e4b. Persisted only
+endpoint/allowlisted host/empty interface in.env, preserving key/generation.
+Real run-f1ae0bdd0504 completed all10 fixed calibration pairs, seed42,2/type:
+9 valid,1 rejected(item-0255);13 POST,3 retries,4 invalid-evidence responses.
+Failure:removed source space before punctuation, so quotation not exact. No
+accepted grade for failed pair, no prompt/schema/criteria normalization/rerun.
+JSON13/13; evidence9/13responses,9/10pairs. Wall29.884s; mean/median/p95pair
+2.965/1.094/10.448s. Technical validity not relevance accuracy. Full results,
+real JSON examples and conditional forecasts in docs/annotation/stage32_lan.
+173 tests passed; source integrity verified. No human/scientific writes, audit/
+production/test/retrieval/Graded Oracle/router/stage4. STOP after authorized smoke;
+no retries/resume/new generation without new instruction.
+
+
+## Stage3.2 annotation_v2 and extended smoke completed
+
+User accepted run-f1ae0bdd0504 and authorized extraction/retry refinement plus
+one50-pair smoke. Added annotation_v2 retaining previous rubric/disputed/schema/
+exact validator, all requested extraction rules, bounded retries with accumulating
+validation feedback and unique request hashes. Exhausted invalid response now
+requires_human_review with no grade; this path tested, not needed in real run.
+Old prompt bytes/hash and initial run/source provenance preserved under new
+baseline; no Stage3/3.1 changes and no.env/network edits.
+
+Actual extended-17c8d554a5eb,27Dec2026 15:07:04-15:08:05MSK:50 unique calibration
+pairs,seed42,10/type; item-0255 regression plus49 unused initial-smoke pairs.
+All50 accepted; regression first attempt accepted with exact source space.
+New49 first46/49,final49/49; all first47/50,final50/50.54 POST,4 retries on3pairs;
+JSON/Schema54/54,evidence50/54responses; no network/HTTP errors,0disputed.
+Four intermediate invalid_evidence:0426/1 and0168/1 copied preceding context;
+1424/1-2 omitted inline comment, joining noncontiguous fragments. No automatic
+normalization or prompt changes after run. Candidate semantic issues persist
+(neighbor-driven rationale/direction-of-operation); not human accuracy findings.
+
+All50 latency mean/median/p95=1.217/1.024/2.420s; run wall61.951s; tokens51432/5340.
+Final Wilson95%CI[92.87%,100%], not proof long-run acceptance>=98% and not
+semantic accuracy. Samples differ from initial, no significance/causality claim.
+Forecast252/264/1511/2027=5.11/5.35/30.64/41.11min excluding human work, no
+bulk-run authorization. Full metrics/groups/failures/provenance under
+ docs/annotation/stage32_extended/REPORT.md and JSONs.
+
+180 tests passed7.16s; final Ruff lint/format passed. Streamlit AppTest existing
+save/resume/reviewer/navigation passed; isolated native loopback health/root200,
+server stopped, no real human judgments. Detailed reviewer-only Russian guide
+created with synthetic examples, evidence/rationale/save/export instructions.
+Scientific guidelines unchanged; LLM judgments never loaded by human UI.
+STOP after extended smoke. No full Calibration/Audit/Production/Test,retrieval,
+Graded Oracle,router or stage4. Await independent human work and further decision.
+
+
+## Stage3.2 full LLM Calibration completed; awaiting independent human version
+
+User accepted extended smoke and explicitly authorized full252-pair calibration
+fresh, frozen annotation_v2/JSON schema/exact validator/guidelines/retry feedback,
+model google/gemma-4-e4b,temp0,max_tokens512,concurrency1,timeout120,retries3.
+Network/.env unchanged. Added separate annotation32/calibration.py and Make alias;
+original generation/validation code untouched. Before POST saved full membership,
+dataset/prompt/schema/guideline/config/model/code/timestamp manifest.
+
+Actual run calibration-c9f6cd63feec:252 processed,249 accepted,3 requires_human_review,278 POST,26 retries,0 network errors.
+JSON valid:278/278;
+exact evidence:249/278;
+first attempt:233/252;
+final acceptance:0.988095;
+wall1.291s mean pair,active wall336.028s,
+median/p951.028/3.071s;
+tokens267924/27310,
+disputed0 (accepted only).
+All item-level model judgments/evidence/rationale/semantic candidates withheld.
+Accepted LLM export validated for later human comparison; null cases explicit
+and preserved separately, not artificial zero. No smoke judgments reused or
+human Store writes. Existing raw/binary qrels remain distinct.
+
+183 tests passed27.62s,Ruff lint/format passed. Tests include252fresh/export,
+resume after interruption/no duplicate accepted generations/Store repair,
+bounded null-review failure and continued processing,systemic stop,separate
+human storage and aggregate-only stdout. Native UI checked concurrently with
+real LLM job:loopback18502 health/root200,temporary server stopped. Existing
+AppTest save/resume/navigation/reviewer isolation also passed. Manual command
+and human export instructions:docs/annotation/stage32_calibration/README.md.
+
+Preservation verified:original Stage3/3.1,prompt/schema/validator/guidelines/retry
+sources,initial and extended smoke outputs/reports. Prior living docs/Makefile
+snapshotted. Report contains aggregates only at
+ docs/annotation/stage32_calibration/REPORT.md. Accuracy/kappa/Macro F1 not run.
+STOP after completed LLM Calibration; await independent human completion.
+No Audit/Production/Test,Graded Oracle,router or stage4. Production forecast only,
+not execution/authorization. Previously exposed model outputs limit blinding
+for any reviewer who saw them; preserve independent reviewer workflow.

@@ -1,0 +1,8 @@
+{
+  "purpose": "manual UI readiness during full LLM calibration",
+  "real_human_store_written": false,
+  "health_status": 200,
+  "root_status": 200,
+  "status": "passed",
+  "temporary_server_stopped": true
+}

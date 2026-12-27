@@ -49,17 +49,27 @@ def models(config: Config, transport=http_json, sleep=time.sleep) -> dict:
     }
 
 
-def complete(config: Config, item: dict, mode: str, transport=http_json, sleep=time.sleep) -> dict:
+def complete(
+    config: Config,
+    item: dict,
+    mode: str,
+    transport=http_json,
+    sleep=time.sleep,
+    *,
+    prompt=PROMPT,
+    feedback_messages=(),
+) -> dict:
     start = time.perf_counter()
     payload = {
         "model": config.model,
         "temperature": config.temperature,
         "max_tokens": config.max_tokens,
         "messages": [
-            {"role": "system", "content": PROMPT + "\nJSON Schema: " + json.dumps(SCHEMA)},
+            {"role": "system", "content": prompt + "\nJSON Schema: " + json.dumps(SCHEMA)},
             {"role": "user", "content": json.dumps(item, ensure_ascii=False)},
         ],
     }
+    payload["messages"].extend({"role": "user", "content": text} for text in feedback_messages)
     if mode == "schema":
         payload["response_format"] = {
             "type": "json_schema",

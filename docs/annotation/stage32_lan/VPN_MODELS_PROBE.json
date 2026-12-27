@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-12-27T14:47:04.615649+03:00",
+  "interface": "outline-tun1",
+  "base_url": "http://10.0.85.2:1234/v1",
+  "requested_model": "google/gemma-4-e4b",
+  "generation_calls": 0,
+  "status": "failed",
+  "exception_type": "RemoteDisconnected",
+  "seconds": 0.19198002600023756
+}

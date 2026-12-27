@@ -1,0 +1,256 @@
+{
+  "timestamp": "2026-12-27T14:56:01.548507+03:00",
+  "status": "smoke_completed_with_one_rejected_pair",
+  "infrastructure": "ready",
+  "env_exists": true,
+  "env_ignored_by_git": true,
+  "expected_model_id": "google/gemma-4-e4b",
+  "actual_model_id": "google/gemma-4-e4b",
+  "model_revision": "unknown",
+  "quantization": "unknown",
+  "lm_studio_version": "unknown",
+  "real_server_tcp_probes": 7,
+  "real_server_get_requests": 7,
+  "real_server_post_requests": 13,
+  "real_retry_requests": 3,
+  "real_smoke_pairs_attempted": 10,
+  "actual_server_availability": "models_and_generation_confirmed_via_ethernet",
+  "model_response_examples": [
+    {
+      "item_id": "item-0681",
+      "judgment": {
+        "relevance": 3,
+        "evidence": "To roll back the deployment to your last working version, use the rollout undo subcommand: kubectl rollout undo deployments/kubernetes-bootcamp",
+        "rationale": "The chunk provides the exact command and explanation for rolling back a deployment to its previous known state using `kubectl rollout undo`, which directly answers how to roll back a Deployment.",
+        "disputed": false
+      }
+    }
+  ],
+  "performance": {
+    "expected_pairs": 10,
+    "attempted_pairs": 10,
+    "successful_pairs": 9,
+    "failed_pairs": 1,
+    "not_attempted_pairs": 0,
+    "http_requests": 13,
+    "http_request_scope": "chat/completions POST attempts; GET diagnostics stored separately",
+    "latency_scope": "HTTP, validation and retry/backoff; excludes disk writes and idle time between resumes",
+    "retry_requests": 3,
+    "failed_completion_attempts": 4,
+    "json_valid_fraction_per_response": 1.0,
+    "json_response_denominator": 13,
+    "evidence_valid_fraction_per_schema_valid_response": 0.6923076923076923,
+    "evidence_response_denominator": 13,
+    "mean_latency_seconds_all_attempted": 2.9651469295000425,
+    "median_latency_seconds_all_attempted": 1.0940677665003022,
+    "p95_latency_seconds_all_attempted": 10.448140062200219,
+    "p95_limit": "At most ten pairs: descriptive engineering percentile; not a reliable online tail estimate",
+    "input_tokens_successful_pairs": {
+      "mean": 771.0,
+      "reported_pairs": 9
+    },
+    "output_tokens_successful_pairs": {
+      "mean": 110.66666666666667,
+      "reported_pairs": 9
+    },
+    "performance_valid_pairs": {
+      "measured_pairs": 9,
+      "mean_pair_seconds": 2.1186782728889537,
+      "mean_output_tokens_per_wall_second": 92.54696694284661,
+      "decoder_tokens_per_second": null,
+      "forecasts": {
+        "252": {
+          "serial_seconds": 533.9069247680163,
+          "ideal_parallel_seconds_lower_bound": 533.9069247680163,
+          "input_tokens": 194292.0,
+          "output_tokens": 27888.0,
+          "cost": null
+        },
+        "2027": {
+          "serial_seconds": 4294.5608591459095,
+          "ideal_parallel_seconds_lower_bound": 4294.5608591459095,
+          "input_tokens": 1562817.0,
+          "output_tokens": 224321.33333333334,
+          "cost": null
+        },
+        "264": {
+          "serial_seconds": 559.3310640426838,
+          "ideal_parallel_seconds_lower_bound": 559.3310640426838,
+          "input_tokens": 203544.0,
+          "output_tokens": 29216.0,
+          "cost": null
+        },
+        "1511": {
+          "serial_seconds": 3201.3228703352092,
+          "ideal_parallel_seconds_lower_bound": 3201.3228703352092,
+          "input_tokens": 1164981.0,
+          "output_tokens": 167217.33333333334,
+          "cost": null
+        }
+      },
+      "limitation": "Small engineering sample, variable lengths/warmup/retries; not a measured full-run time or an instruction to run production; prices unknown => null"
+    },
+    "error_counts": {
+      "invalid_evidence": 4
+    },
+    "scientific_relevance_accuracy": null,
+    "warning": "JSON/evidence validity is not semantic relevance correctness; forecasts from successful pairs are optimistic if failures occurred"
+  },
+  "time_forecasts": {
+    "252": 747.2170262340107,
+    "264": 782.7987893880112,
+    "1511": 4480.3370104745645,
+    "2027": 6010.352826096586
+  },
+  "semantic_relevance_accuracy": null,
+  "selection": {
+    "seed": 42,
+    "source_sha256": "0e812bbc4be2f1d868b3f0d3fa5e7f5e5052ebd0f352c34550d90ddbcafdb4c9",
+    "item_ids": [
+      "item-1854",
+      "item-0255",
+      "item-0078",
+      "item-1154",
+      "item-0681",
+      "item-0645",
+      "item-0317",
+      "item-1988",
+      "item-0267",
+      "item-1927"
+    ],
+    "query_type_by_item": {
+      "item-1854": "exact_technical_identifier",
+      "item-0255": "exact_technical_identifier",
+      "item-0078": "conceptual",
+      "item-1154": "conceptual",
+      "item-0681": "procedure_or_configuration",
+      "item-0645": "procedure_or_configuration",
+      "item-0317": "troubleshooting",
+      "item-1988": "troubleshooting",
+      "item-0267": "comparison_or_multi_section",
+      "item-1927": "comparison_or_multi_section"
+    }
+  },
+  "tests": {
+    "passed": 173,
+    "seconds": 6.11,
+    "lint": "passed",
+    "format": "passed"
+  },
+  "original_source_verification": {
+    "stage3_plan_sha256": "01a21978d27ef5237d62007a7a00929dcc47524536c481aac90d54fd242e1e86",
+    "stage31_manifest_sha256": "c0a9c3f5640c8f05092441754d3946d08d0178a21643646abe5ce5be34d8b78e",
+    "source_revision": "f8194207544316e1db44ce1f0e81e5cf34a8055b",
+    "raw_files": 4,
+    "prepared_outputs": 25,
+    "stage3_outputs": 16,
+    "stage31_pairs": 2027
+  },
+  "baseline_snapshot_verification": "passed",
+  "mass_calibration_authorized": false,
+  "files_sha256": {
+    ".env.example": "e1db6fc6b9d285e40f2a8e750162ccb5785d3846d1e0d9f981eca7e64f60bbea",
+    "AGENTS.md": "6106048c0f1c7ee52df8b0668a223337b4b431a2023b1029f9ae90ac312654c5",
+    "Makefile": "533e03731c17a0ec5bbfa823ce617061cc696ee9333ed6151f82c8f056f4f0df",
+    "docs/PROGRESS.md": "e3a1d5fd77e7cb947bc8458365ef5d79bfcf126b0dae9595b4b336d8b0d199f6",
+    "docs/PROJECT_STATE.md": "9f00e3e801b3e7ea90dd58ba987c9f1da1c87350d4ef4d0099dadb1eeb8ad76a",
+    "scripts/check_llm_api.py": "514ac5b291b3abc62ab8de99cb36297cfa2e174070795e924798b34d7c23261c",
+    "src/adaptive_rag/annotation32/__main__.py": "63875a9d35e98a8da42cc5ed33378bf67045a28a60fa1fc37866804f869e087d",
+    "src/adaptive_rag/annotation32/config.py": "17b6d8709295c326d4aec7aa5dd9aa9bdbed85e8d09db4bbf3296b9db2e56ad5",
+    "src/adaptive_rag/annotation32/api.py": "ef3cee25aefa9a629dfe4c48daadf912d03fd75a0319605e4673c53f1c147676",
+    "src/adaptive_rag/annotation32/lan.py": "fdc42805d559818bc41028c1327f74b675eb1d57f0b0835fbba4c0508e42da1e",
+    "src/adaptive_rag/annotation32/migration.py": "de8be71e4a633373b09d21c1b9527a6781211e869de9935e7cdf0954c9c16848",
+    "tests/unit/test_annotation32.py": "dfce55aea0063d2b0b478dbf4cb0e4086043a057b1f1c77e5a5d560459ae6eac",
+    "tests/unit/test_annotation_lan.py": "d76c832b82f94ac1e2e58177038b1deef3e53cc18c73bb17b4bbc4729cf70c89",
+    "docs/annotation/LM_STUDIO_LAN.md": "548c6460413f8dcf4225ea826818eac417913346986f681033044c14f633e110",
+    "docs/annotation/stage32_lan/REPORT.md": "be145e5f52b41bc56741dda0d82fca62e4a69ef4f302b8014ed3ceffaf663b91",
+    "docs/annotation/stage32_lan/SELECTION.json": "db49f4faec88833732bcbcb647bc7eca8127a5fe81abe0e328b20e8e4252344e",
+    "docs/annotation/stage32_lan/COMMAND_CHECKS.json": "fd4963d652da0c31ab067884766b1f372a12eb887b12af147a938ebbc110a507",
+    "docs/annotation/stage32_lan/TEST_RESULTS.txt": "b8ac7d1d2dede59bb82bd8758242175980a88b810091c6a28857f6babf3d744f",
+    "docs/annotation/stage32_lan/LINT_RESULTS.txt": "9db9b7d82bdf19591948ad5b127f5b8d6c7af98cb50cb9f843ee15daa7a611c8",
+    "docs/annotation/stage32_lan/CONNECTION_CHECK.json": "c0f1e818701155682ac66a9e7f4c2b0b8e01f705c249d7d3715def7373caca1f",
+    "docs/annotation/stage32_lan/NETWORK_DIAGNOSIS.json": "4a4f486966eca28b0da89121dcc8c064af551c286d454522beaa91a9c92a905f",
+    "docs/annotation/stage32_lan/VPN_TEST_RESULTS.txt": "82dc14827ace8ef1d7bb5905cfce57ac8380d2ef2043a487a7a8ce2b478ff6f7",
+    "docs/annotation/stage32_lan/VPN_LINT_RESULTS.txt": "9db9b7d82bdf19591948ad5b127f5b8d6c7af98cb50cb9f843ee15daa7a611c8",
+    "docs/annotation/stage32_lan/VPN_MODELS_PROBE.json": "049870ae9c9e643d5128b5f58aff98cb47b27e93dc6c0ad380b4dd8b2a9c5edf",
+    "docs/annotation/stage32_lan/SMOKE_RUN.json": "b3e7e0b7ffbe4322fdeb6cb98458ec4c9e716021f83d356f1bf4f85a7b7eff62",
+    "docs/annotation/stage32_lan/SMOKE_PLAN.json": "cc9f0adfa327833d2a5c0a12261b9ee0263a32f92c32378fdc77142acc21a1b1",
+    "docs/annotation/stage32_lan/SMOKE_SUMMARY.json": "4da0d570a9699c642d16a35383742f5897a48954805c874cb672ec545625520f",
+    "docs/annotation/stage32_lan/SMOKE_EXTENDED_METRICS.json": "0a4ab2473602d967b68945f7f4fa67505f90e1019675c3cd1f18c29413f03076",
+    "docs/annotation/stage32_lan/PRE_SMOKE_REPORT.md": "e9a92ad8fa0cd938895d5ef52f3dd68b7aff4be56686f12f4f4c3ea7031eb6b3"
+  },
+  "actual_base_url": "http://192.168.1.85:1234/v1",
+  "connection_check": {
+    "timestamp": "2026-12-27T14:53:09.897317+03:00",
+    "requested_model": "google/gemma-4-e4b",
+    "base_url": "http://192.168.1.85:1234/v1",
+    "connection_mode": "lan",
+    "network_interface": "",
+    "tcp": {
+      "status": "passed",
+      "seconds": 0.0019608440015872475
+    },
+    "status": "passed",
+    "generation_calls": 0,
+    "available_models": [
+      "google/gemma-4-e4b",
+      "qwen/qwen3.8-27b",
+      "google_gemma-4-26b-a4b-it",
+      "text-embedding-nomic-embed-text-v1.5"
+    ],
+    "selected_model": {
+      "id": "google/gemma-4-e4b",
+      "object": "model",
+      "owned_by": "organization_owner"
+    },
+    "diagnostic": "tcp_and_models_passed_post_checked_by_smoke",
+    "models_wall_seconds": 0.018482192999726976
+  },
+  "sandbox_limited_tcp_attempts": 1,
+  "network_diagnosis": {
+    "timestamp": "2026-12-27T14:46:03.106752+03:00",
+    "server_log": "User confirms server started and supports /v1/models and /v1/chat/completions",
+    "wifi_ipv4": "192.168.1.91/24",
+    "outline_ipv4": "10.0.85.5/32",
+    "route": "10.0.85.2 via 192.168.1.254 dev wlp4s0 src 192.168.1.91",
+    "route_from_tunnel_source": "10.0.85.2 from 10.0.85.5 via 192.168.1.254 dev wlp4s0",
+    "rule": "28957: from all to 10.0.0.0/8 lookup main proto static",
+    "outline_table": "7113",
+    "tcp_probe": {
+      "endpoint": "10.0.85.2:1234",
+      "timeout_seconds": 5,
+      "result": "TimeoutError: timed out"
+    },
+    "inference": "API paths confirmed by log. TCP fails before HTTP. Verify physical Windows adapter IPv4; endpoint adapter type and failure cause unconfirmed.",
+    "network_changes_made": false,
+    "api_or_generation_calls": 0
+  },
+  "network_interface": "",
+  "http_get_attempts": 7,
+  "get_delivery_to_lmstudio_confirmed": true,
+  "diagnostic_get_retries": 3,
+  "run_id": "run-f1ae0bdd0504",
+  "raw_run_status": "incomplete",
+  "generation_stopped": true,
+  "smoke_artifact_sha256": {
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/REPORT.md": "dc568a34a8b0d992ba2fc97650d1dd33af3d5bc6999358e97a740bb39df56522",
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/connection.json": "c0f1e818701155682ac66a9e7f4c2b0b8e01f705c249d7d3715def7373caca1f",
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/inputs.json": "78122b99f999616aec09681bd83725f8f065ae0ef501b316c16d6632d3381240",
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/plan.json": "cc9f0adfa327833d2a5c0a12261b9ee0263a32f92c32378fdc77142acc21a1b1",
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/records/item-0078.json": "4e5e077c989871c34d5713b0dd8b5535490c35b30bcbb8f7e6ac7945e742e637",
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/records/item-0255.json": "3b49282b7d16c6939b15c8d24ee427852f85cf4270b0ba14a46a0b6248b17c96",
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/records/item-0267.json": "82d59ee720306a965fd5e1e7abc2b7d05e0f67cda35079196156a18a19d83035",
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/records/item-0317.json": "fc9dac911f85d55f5e690b407c12df702acf0f6f15a304f5fe19825bc6f55f30",
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/records/item-0645.json": "61c7e913339d2ede8cb9c4438ed0d7b9c5f5407a15283606dcec14b182b57bcd",
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/records/item-0681.json": "7886c0ada614b5b8e0379b1f636e7c3bdd36b1cefc6fe9efbe06e007069dff37",
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/records/item-1154.json": "4519cec2b14e0cf556a5e546810fa976cd2916add87ec60a85f94687caf0229a",
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/records/item-1854.json": "a0362849b1b94adffa7ce7ad81a0b5b1317154ae28ab38596500269e9af48b8d",
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/records/item-1927.json": "a0ac8a35b609951dd4e40e1719801b6b87c28b2c2737eec0bd4b406699dadf6f",
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/records/item-1988.json": "ecf32ffcdf3c7f50d3e8b64af60434d0aa56faaef734aa8781193b94032945df",
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/run.json": "b3e7e0b7ffbe4322fdeb6cb98458ec4c9e716021f83d356f1bf4f85a7b7eff62",
+    "artifacts/annotation/stage32_lan/smoke/run-f1ae0bdd0504/summary.json": "4da0d570a9699c642d16a35383742f5897a48954805c874cb672ec545625520f"
+  },
+  "request_count_note": "Cumulative diagnostics:5 GET attempts through VPN without confirmed server delivery, plus2 successful GETs through Ethernet. TCP probe count includes proxy-acknowledged VPN and failed probes; not7 confirmed LM Studio connections. Smoke alone:1 GET and13 POST.",
+  "generation_attempts_after_smoke_completion": 0,
+  "smoke_summary_scope": "All10 selected pairs attempted;9 accepted,1 rejected after bounded retries. No resume/new generation authorized."
+}

@@ -100,7 +100,7 @@ def verify_source(root: Path) -> dict:
     for name, digest in previous["files_sha256"].items():
         # Living entrypoints (AGENTS/progress) may evolve; retain their exact prior bytes.
         mismatch = not (root / name).is_file() or file_hash(root / name) != digest
-        if mismatch and name not in {"AGENTS.md", "docs/PROGRESS.md"}:
+        if mismatch and name not in {"AGENTS.md", "docs/PROGRESS.md", "Makefile"}:
             raise ValueError(f"Original stage-3.1 result or code changed: {name}")
         if mismatch and (not (snap / name).is_file() or file_hash(snap / name) != digest):
             raise ValueError(f"Stage-3.1 file neither unchanged nor preserved: {name}")

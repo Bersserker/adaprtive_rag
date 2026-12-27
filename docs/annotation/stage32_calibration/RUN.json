@@ -1,0 +1,135 @@
+{
+  "run_id": "calibration-c9f6cd63feec",
+  "started_at": "2026-12-27T15:28:13.703877+03:00",
+  "active_wall_seconds": 336.02811165300045,
+  "sessions": [
+    {
+      "started_at": "2026-12-27T15:28:13.703934+03:00",
+      "post_attempts_this_session": 278,
+      "wall_seconds": 336.02811165300045,
+      "status": "finished",
+      "finished_at": "2026-12-27T15:33:49.732029+03:00"
+    }
+  ],
+  "status": "completed",
+  "human_storage_used": false,
+  "scientific_qrels_created": false,
+  "smoke_judgments_reused": false,
+  "model_id": "google/gemma-4-e4b",
+  "model_revision": "unknown",
+  "quantization": "unknown",
+  "lm_studio_version": "unknown",
+  "actual_model_id": "google/gemma-4-e4b",
+  "server_model_metadata": {
+    "id": "google/gemma-4-e4b",
+    "object": "model",
+    "owned_by": "organization_owner"
+  },
+  "finished_at": "2026-12-27T15:33:49.732048+03:00",
+  "connection_status": "passed",
+  "summary": {
+    "planned_pairs": 252,
+    "attempted_pairs": 252,
+    "accepted_pairs": 249,
+    "requires_human_review": 3,
+    "not_attempted_pairs": 0,
+    "completion_requests": 278,
+    "json_validity": {
+      "numerator": 278,
+      "denominator": 278,
+      "value": 1.0,
+      "wilson_95_ci": [
+        0.9863701428570234,
+        0.9999999999999999
+      ]
+    },
+    "schema_validity": {
+      "numerator": 278,
+      "denominator": 278,
+      "value": 1.0,
+      "wilson_95_ci": [
+        0.9863701428570234,
+        0.9999999999999999
+      ]
+    },
+    "exact_evidence_validity": {
+      "numerator": 249,
+      "denominator": 278,
+      "value": 0.89568345323741,
+      "wilson_95_ci": [
+        0.8541989888191271,
+        0.926381699772762
+      ]
+    },
+    "evidence_given_valid_schema": {
+      "numerator": 249,
+      "denominator": 278,
+      "value": 0.89568345323741,
+      "wilson_95_ci": [
+        0.8541989888191271,
+        0.926381699772762
+      ]
+    },
+    "first_attempt_success": {
+      "numerator": 233,
+      "denominator": 252,
+      "value": 0.9246031746031746,
+      "wilson_95_ci": [
+        0.8852524109925811,
+        0.9512031071491499
+      ]
+    },
+    "final_acceptance": {
+      "numerator": 249,
+      "denominator": 252,
+      "value": 0.9880952380952381,
+      "wilson_95_ci": [
+        0.9655897786280035,
+        0.9959432001704348
+      ]
+    },
+    "retry_rate_pairs": {
+      "numerator": 19,
+      "denominator": 252,
+      "value": 0.07539682539682539,
+      "wilson_95_ci": [
+        0.04879689285085013,
+        0.11474758900741902
+      ]
+    },
+    "retry_requests": 26,
+    "rejection_rate": {
+      "numerator": 3,
+      "denominator": 252,
+      "value": 0.011904761904761904,
+      "wilson_95_ci": [
+        0.004056799829565253,
+        0.03441022137199648
+      ]
+    },
+    "mean_latency_seconds": 1.2906847705475921,
+    "median_latency_seconds": 1.0281525350001175,
+    "p95_latency_seconds": 3.070924776099855,
+    "error_counts": {
+      "invalid_evidence": 29
+    },
+    "network_errors": 0,
+    "http_errors": 0,
+    "predicted_relevance_accepted_only": {
+      "0": 56,
+      "1": 64,
+      "2": 66,
+      "3": 63
+    },
+    "disputed_accepted_only": 0,
+    "semantic_accuracy": null,
+    "total_input_tokens": 267924,
+    "missing_input_usage_attempts": 0,
+    "total_output_tokens": 27310,
+    "missing_output_usage_attempts": 0,
+    "production_forecast_seconds": 1950.2246882974116,
+    "forecast_note": "Serial engineering extrapolation with observed retries; excludes human review and does not authorize production"
+  },
+  "llm_export": "artifacts/annotation/stage32_calibration/runs/calibration-c9f6cd63feec/exports/llm-calibration.jsonl",
+  "awaiting_independent_human_annotation": true
+}

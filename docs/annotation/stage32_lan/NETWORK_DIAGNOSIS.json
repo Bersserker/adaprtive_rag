@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-27T14:46:03.106752+03:00",
+  "server_log": "User confirms server started and supports /v1/models and /v1/chat/completions",
+  "wifi_ipv4": "192.168.1.91/24",
+  "outline_ipv4": "10.0.85.5/32",
+  "route": "10.0.85.2 via 192.168.1.254 dev wlp4s0 src 192.168.1.91",
+  "route_from_tunnel_source": "10.0.85.2 from 10.0.85.5 via 192.168.1.254 dev wlp4s0",
+  "rule": "28957: from all to 10.0.0.0/8 lookup main proto static",
+  "outline_table": "7113",
+  "tcp_probe": {
+    "endpoint": "10.0.85.2:1234",
+    "timeout_seconds": 5,
+    "result": "TimeoutError: timed out"
+  },
+  "inference": "API paths confirmed by log. TCP fails before HTTP. Verify physical Windows adapter IPv4; endpoint adapter type and failure cause unconfirmed.",
+  "network_changes_made": false,
+  "api_or_generation_calls": 0
+}

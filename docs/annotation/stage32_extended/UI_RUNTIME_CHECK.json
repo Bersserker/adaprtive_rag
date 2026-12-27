@@ -1,0 +1,9 @@
+{
+  "purpose": "isolated local Streamlit runtime health; AppTest covers manual save/resume/navigation",
+  "production_human_storage_used": false,
+  "health_status": 200,
+  "health_body": "ok",
+  "root_status": 200,
+  "status": "passed",
+  "temporary_server_stopped": true
+}

@@ -79,3 +79,63 @@ and technical checks only, no production/Graded Oracle/stage 4/router/test.
 Remote support is optional and explicit; no external LLM requests were made or
 authorized for this iteration. Secrets belong only in the local ignored .env.
 No automatic git push; preserve original registered uv.lock and stage-3 plan.
+
+Latest stage3.2 instruction supersedes Windows migration and remote-cloud setup:
+keep the project on Ubuntu; use the existing .venv-annotation as a LAN client of
+LM Studio on Windows/RTX5070, expected model google/gemma-4-e4b. Read
+`docs/annotation/LM_STUDIO_LAN.md`. Only local loopback/localhost or an explicitly
+allowlisted RFC1918 IPv4+port are permitted; cloud mode is disabled. Preserve
+.env and never print credentials. The pasted server IP is masked as xx.x.x.2 and
+no .env exists; actual IP is required before network diagnostics/real smoke.
+Authorized generation is only ten calibration pairs, two per query type, seed42,
+saved under artifacts/annotation/stage32_lan/smoke separately from all judgments.
+No generative model/server installation/download on the Ubuntu client. No mass
+calibration/audit/production/test/retrieval/Graded Oracle/router. After the ten-pair
+smoke stop. Until an actual host is supplied report blocked, not fabricated results.
+
+The actual user-provided LAN endpoint is now 10.0.85.2:1235. A new ignored .env
+was created without a key. The permitted check outside sandbox network limits
+returned TCP timeout after10s, before GET/models; no POST/smoke executed.
+Current blocker is TCP reachability, superseding the earlier missing-IP status.
+
+Latest user .env correction uses10.0.85.2:1234; only stale allowlist port1235
+was synchronized to1234, preserving other fields. New outside-sandbox TCP check
+timed out10.006s before /models; no smoke/generation. Current endpoint port1234.
+
+User clarified LLM is in VPN. Optional LLM_NETWORK_INTERFACE=outline-tun1 now
+binds only client TCP/HTTP sockets (no global route changes/fallback); same
+RFC1918 host/port allowlist and no redirects/proxy/cloud. Actual VPN TCP passes
+but GET/models closes before HTTP status (remote_disconnected).173 tests passed.
+No POST/smoke; need Windows VPN topology/address ownership to resolve access.
+
+Latest Windows adapter output exposed physical Ethernet192.168.1.85/24. Direct
+LAN /models passed; .env now uses192.168.1.85:1234 and empty interface, preserving
+key/generation settings. Real authorized10-pair smoke completed(run-f1ae0bdd0504):
+9 valid,1 rejected exact-evidence whitespace;13 POST including3 retries. All10
+were attempted; do not resume/repeat generation or run calibration without new
+authorization. Model google/gemma-4-e4b confirmed; metadata unknown.173 tests
+passed. Stop here; see docs/annotation/stage32_lan/REPORT.md.
+
+Latest request accepted initial smoke and authorized annotation_v2+feedback and
+one extended50-pair calibration smoke. Completed extended-17c8d554a5eb:
+regression item-0255 plus49 new pairs,seed42,10/type.50/50 accepted,47/50 first
+attempt;54 POST,4 retries on3pairs;4 intermediate invalid_evidence,0network
+errors. Initial run/prompt/output hashes and Stage3/3.1 originals preserved.
+Exact evidence, scale0-3, disputed rules and .env/network unchanged.180 tests
+passed. Read docs/annotation/stage32_extended/REPORT.md and reviewer-only
+CALIBRATION_REVIEWER_GUIDE_RU.md. STOP after this extended smoke; no full
+calibration/audit/production/test/Graded Oracle/router/stage4 or new generation
+without further authorization. Technical acceptance is not semantic accuracy.
+
+Latest authorization accepted extended smoke and permitted one full252-pair LLM
+Calibration with unchanged annotation_v2/schema/exact validator/guidelines/retry
+feedback and.env/LAN. Completed run calibration-c9f6cd63feec:252 processed,249 accepted,3 requires_human_review,278 POST,26 retries,0 network errors.
+All252 pairs processed fresh; no smoke reuse. Separate calibration run/LLM Store
+and accepted export, null-grade review cases separate.183 tests passed; UI ready
+for independent manual calibration in parallel with separate human Store.
+DO NOT disclose individual calibration grades/evidence/rationale or semantic
+hypotheses until independent human completion. Only aggregate technical metrics
+may be shown. Do not compare accuracy/kappa/F1 yet. See coordinator-safe aggregate
+report docs/annotation/stage32_calibration/REPORT.md and reviewer instructions.
+STOP:await independent human annotation. No further generation, Audit,Production,
+Test,Graded Oracle,router or stage4 without further authorization.

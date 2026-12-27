@@ -1,0 +1,68 @@
+[
+  {
+    "item_id": "item-1424",
+    "attempt": 1,
+    "diagnostic": "invalid_evidence",
+    "raw_judgment_not_accepted": {
+      "relevance": 3,
+      "evidence": "Then run the following command to force decryption of all Secrets: kubectl get secrets --all-namespaces -o json | kubectl replace -f -",
+      "rationale": "The chunk provides a specific command (`kubectl get secrets --all-namespaces -o json | kubectl replace -f -`) designed to 'force decryption of all Secrets,' which directly addresses the user's goal of making encryption at rest apply to existing Secrets.",
+      "disputed": false
+    },
+    "evidence_in_target": false,
+    "evidence_in_preceding": false,
+    "feedback_messages": [],
+    "final_accepted_relevance": 3,
+    "final_evidence": "Then run the following command to force decryption of all Secrets: # If you are decrypting a different kind of object, change \"secrets\" to match. kubectl get secrets --all-namespaces -o json | kubectl replace -f -"
+  },
+  {
+    "item_id": "item-1424",
+    "attempt": 2,
+    "diagnostic": "invalid_evidence",
+    "raw_judgment_not_accepted": {
+      "relevance": 3,
+      "evidence": "Then run the following command to force decryption of all Secrets: kubectl get secrets --all-namespaces -o json | kubectl replace -f -",
+      "rationale": "The chunk provides a specific command (`kubectl get secrets --all-namespaces -o json | kubectl replace -f -`) designed to 'force decryption of all Secrets,' which directly addresses the user's goal of making existing Secrets subject to encryption at rest.",
+      "disputed": false
+    },
+    "evidence_in_target": false,
+    "evidence_in_preceding": false,
+    "feedback_messages": [
+      "Previous attempt 1 failed validation (invalid_evidence). The previous evidence was not an exact substring of the target chunk. Select a shorter verbatim quotation and preserve the original characters. Copy only from TARGET, keeping whitespace and punctuation exactly; verify literal occurrence before returning JSON."
+    ],
+    "final_accepted_relevance": 3,
+    "final_evidence": "Then run the following command to force decryption of all Secrets: # If you are decrypting a different kind of object, change \"secrets\" to match. kubectl get secrets --all-namespaces -o json | kubectl replace -f -"
+  },
+  {
+    "item_id": "item-0426",
+    "attempt": 1,
+    "diagnostic": "invalid_evidence",
+    "raw_judgment_not_accepted": {
+      "relevance": 3,
+      "evidence": "If the recent DaemonSet template update is broken, for example, the container is crash looping, or the container image doesn't exist (often due to a typo), DaemonSet rollout won't progress.",
+      "rationale": "The chunk directly states that if the DaemonSet template update is broken (e.g., due to a typo or crash loop), the rollout will not progress, which answers the question about why it can get stuck.",
+      "disputed": false
+    },
+    "evidence_in_target": false,
+    "evidence_in_preceding": true,
+    "feedback_messages": [],
+    "final_accepted_relevance": 2,
+    "final_evidence": "If .spec.minReadySeconds is specified in the DaemonSet, clock skew between master and nodes will make DaemonSet unable to detect the right rollout progress."
+  },
+  {
+    "item_id": "item-0168",
+    "attempt": 1,
+    "diagnostic": "invalid_evidence",
+    "raw_judgment_not_accepted": {
+      "relevance": 3,
+      "evidence": "In this case, the --token flag can be used instead of specifying each token individually.",
+      "rationale": "The preceding context directly addresses the scenario where a single token can replace separate discovery and TLS bootstrap tokens, which is what the query asks about.",
+      "disputed": false
+    },
+    "evidence_in_target": false,
+    "evidence_in_preceding": true,
+    "feedback_messages": [],
+    "final_accepted_relevance": 2,
+    "final_evidence": "kubeadm join [api-server-endpoint] [flags]"
+  }
+]

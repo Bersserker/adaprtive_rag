@@ -53,7 +53,9 @@ def package(tmp_path):
 
 @pytest.fixture
 def config():
-    return Config(model="local-model", model_revision="sha256:fixed", max_retries=1)
+    return Config(
+        model="local-model", model_revision="sha256:fixed", max_retries=1, max_concurrency=2
+    )
 
 
 class FakeAPI:
@@ -116,7 +118,6 @@ def test_env_precedence_and_no_secret_repr_or_manifest(tmp_path):
 @pytest.mark.parametrize(
     "url",
     [
-        "http://localhost:1234/v1",
         "http://example.org/v1",
         "http://user:secret@127.0.0.1/v1",
         "http://127.0.0.1/v1?x=secret",
@@ -128,19 +129,15 @@ def test_local_guard(url):
         Config(base_url=url).validate()
 
 
-def test_remote_explicit_https_and_license_terms():
+def test_external_cloud_mode_is_forbidden_even_with_legacy_flags():
     with pytest.raises(ValueError):
-        Config(mode="remote", base_url="https://provider.invalid/v1", api_key="secret").validate()
-    c = Config(
-        mode="remote",
-        base_url="https://provider.invalid/v1",
-        api_key="secret",
-        remote_data_approved=True,
-        remote_terms_reviewed=True,
-    ).validate()
-    assert c.mode == "remote"
-    with pytest.raises(ValueError):
-        replace(c, base_url="http://provider.invalid/v1").validate()
+        Config(
+            mode="remote",
+            base_url="https://provider.invalid/v1",
+            api_key="secret",
+            remote_data_approved=True,
+            remote_terms_reviewed=True,
+        ).validate()
 
 
 def test_retry_429_and_no_retry_auth(config):

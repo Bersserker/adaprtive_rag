@@ -52,13 +52,9 @@ def main():
             args.output.write_bytes(store.export(args.reviewer).encode("utf-8"))
             result = {"pairs": len(store.latest(args.reviewer)), "output": args.output.as_posix()}
         elif args.command == "calibrate":
-            from adaptive_rag.annotation32.config import load_config
-            from adaptive_rag.annotation32.llm import annotate
-
-            config = load_config()
-            if config.mode == "remote" and not args.allow_remote:
-                raise ValueError("Explicit --allow-remote required")
-            result = annotate(config, args.preflight, args.limit, args.subset)
+            p.exit(
+                2, "Mass calibration is paused; use make llm-smoke for the authorized ten pairs\n"
+            )
         elif args.command == "compare":
             from adaptive_rag.annotation32.quality import compare
 

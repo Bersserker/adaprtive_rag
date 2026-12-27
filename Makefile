@@ -188,3 +188,28 @@ stage31-check:
 	$(ANNOTATION_PYTHON) -m ruff format --check src tests scripts
 	$(ANNOTATION_PYTHON) -m pytest -q
 	$(ANNOTATION_PYTHON) scripts/check_stage31.py --run "$(STAGE31_RUN)" --package "$(STAGE31_PACKAGE)" --analysis "$(STAGE31_ANALYSIS)" --output docs/annotation/STAGE31_VERIFICATION.json
+
+# Current authorization: LAN diagnostics and ten calibration smoke pairs only.
+LLM_SMOKE_RESUME ?=
+HUMAN_EXPORT ?=
+LLM_EXPORT ?=
+AGREEMENT_OUTPUT ?= artifacts/annotation/stage32_lan/agreement
+
+.PHONY: llm-check llm-smoke llm-calibration annotation-ui annotation-agreement
+llm-check:
+	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation32.lan check
+
+llm-smoke:
+	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation32.lan smoke $(if $(LLM_SMOKE_RESUME),--resume "$(LLM_SMOKE_RESUME)",)
+
+LLM_CALIBRATION_RESUME ?=
+
+llm-calibration:
+	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation32.calibration $(if $(LLM_CALIBRATION_RESUME),--resume "$(LLM_CALIBRATION_RESUME)",)
+
+annotation-ui:
+	$(ANNOTATION_PYTHON) -m streamlit run src/adaptive_rag/annotation32/app.py --server.address 127.0.0.1 --browser.gatherUsageStats false
+
+annotation-agreement:
+	@test -n "$(HUMAN_EXPORT)" -a -n "$(LLM_EXPORT)" || (echo "Set HUMAN_EXPORT and LLM_EXPORT to independent real exports" >&2; exit 2)
+	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation32 compare --human "$(HUMAN_EXPORT)" --llm "$(LLM_EXPORT)" --output "$(AGREEMENT_OUTPUT)"

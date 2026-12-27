@@ -1,0 +1,15 @@
+{
+  "run_elapsed_seconds": 29.883717,
+  "all_13_response_input_tokens": 10139,
+  "all_13_response_output_tokens": 1370,
+  "all_response_input_tokens_mean": 779.9230769230769,
+  "all_response_output_tokens_mean": 105.38461538461539,
+  "all_13_output_tokens_per_run_wall_second": 45.844364005990286,
+  "forecast_including_failed_pair_seconds": {
+    "252": 747.2170262340107,
+    "264": 782.7987893880112,
+    "1511": 4480.3370104745645,
+    "2027": 6010.352826096586
+  },
+  "limitations": "n=10; no guarantee of valid judgments for all pairs; exact evidence is not semantic correctness; forecast not authorization to run"
+}

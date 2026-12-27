@@ -1,0 +1,27 @@
+{
+  "run_id": "extended-17c8d554a5eb",
+  "started_at": "2026-12-27T15:07:04.024083+03:00",
+  "scientific_judgments": false,
+  "human_storage_used": false,
+  "model_id": "google/gemma-4-e4b",
+  "model_revision": "unknown",
+  "quantization": "unknown",
+  "lm_studio_version": "unknown",
+  "prompt_version": "annotation_v2",
+  "output_mode": "schema",
+  "status": "completed",
+  "finished_at": "2026-12-27T15:08:05.975267+03:00",
+  "actual_model_id": "google/gemma-4-e4b",
+  "server_model_metadata": {
+    "id": "google/gemma-4-e4b",
+    "object": "model",
+    "owned_by": "organization_owner"
+  },
+  "engineering_criteria": {
+    "schema_100_percent": true,
+    "final_acceptance_at_least_98_percent": true,
+    "no_network_errors": true,
+    "all_50_attempted": true
+  },
+  "engineering_target_met": true
+}

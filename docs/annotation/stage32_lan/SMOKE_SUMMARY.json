@@ -1,0 +1,70 @@
+{
+  "expected_pairs": 10,
+  "attempted_pairs": 10,
+  "successful_pairs": 9,
+  "failed_pairs": 1,
+  "not_attempted_pairs": 0,
+  "http_requests": 13,
+  "http_request_scope": "chat/completions POST attempts; GET diagnostics stored separately",
+  "latency_scope": "HTTP, validation and retry/backoff; excludes disk writes and idle time between resumes",
+  "retry_requests": 3,
+  "failed_completion_attempts": 4,
+  "json_valid_fraction_per_response": 1.0,
+  "json_response_denominator": 13,
+  "evidence_valid_fraction_per_schema_valid_response": 0.6923076923076923,
+  "evidence_response_denominator": 13,
+  "mean_latency_seconds_all_attempted": 2.9651469295000425,
+  "median_latency_seconds_all_attempted": 1.0940677665003022,
+  "p95_latency_seconds_all_attempted": 10.448140062200219,
+  "p95_limit": "At most ten pairs: descriptive engineering percentile; not a reliable online tail estimate",
+  "input_tokens_successful_pairs": {
+    "mean": 771.0,
+    "reported_pairs": 9
+  },
+  "output_tokens_successful_pairs": {
+    "mean": 110.66666666666667,
+    "reported_pairs": 9
+  },
+  "performance_valid_pairs": {
+    "measured_pairs": 9,
+    "mean_pair_seconds": 2.1186782728889537,
+    "mean_output_tokens_per_wall_second": 92.54696694284661,
+    "decoder_tokens_per_second": null,
+    "forecasts": {
+      "252": {
+        "serial_seconds": 533.9069247680163,
+        "ideal_parallel_seconds_lower_bound": 533.9069247680163,
+        "input_tokens": 194292.0,
+        "output_tokens": 27888.0,
+        "cost": null
+      },
+      "2027": {
+        "serial_seconds": 4294.5608591459095,
+        "ideal_parallel_seconds_lower_bound": 4294.5608591459095,
+        "input_tokens": 1562817.0,
+        "output_tokens": 224321.33333333334,
+        "cost": null
+      },
+      "264": {
+        "serial_seconds": 559.3310640426838,
+        "ideal_parallel_seconds_lower_bound": 559.3310640426838,
+        "input_tokens": 203544.0,
+        "output_tokens": 29216.0,
+        "cost": null
+      },
+      "1511": {
+        "serial_seconds": 3201.3228703352092,
+        "ideal_parallel_seconds_lower_bound": 3201.3228703352092,
+        "input_tokens": 1164981.0,
+        "output_tokens": 167217.33333333334,
+        "cost": null
+      }
+    },
+    "limitation": "Small engineering sample, variable lengths/warmup/retries; not a measured full-run time or an instruction to run production; prices unknown => null"
+  },
+  "error_counts": {
+    "invalid_evidence": 4
+  },
+  "scientific_relevance_accuracy": null,
+  "warning": "JSON/evidence validity is not semantic relevance correctness; forecasts from successful pairs are optimistic if failures occurred"
+}

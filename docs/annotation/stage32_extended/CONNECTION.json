@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-12-27T15:07:04.030009+03:00",
+  "requested_model": "google/gemma-4-e4b",
+  "base_url": "http://192.168.1.85:1234/v1",
+  "connection_mode": "lan",
+  "network_interface": "",
+  "tcp": {
+    "status": "passed",
+    "seconds": 0.042938765000144485
+  },
+  "status": "passed",
+  "generation_calls": 0,
+  "available_models": [
+    "google/gemma-4-e4b",
+    "qwen/qwen3.8-27b",
+    "google_gemma-4-26b-a4b-it",
+    "text-embedding-nomic-embed-text-v1.5"
+  ],
+  "selected_model": {
+    "id": "google/gemma-4-e4b",
+    "object": "model",
+    "owned_by": "organization_owner"
+  },
+  "diagnostic": "tcp_and_models_passed_post_checked_by_smoke",
+  "models_wall_seconds": 0.01855046800119453
+}

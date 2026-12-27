@@ -1,0 +1,53 @@
+{
+  "commands": [
+    {
+      "command": [
+        "make",
+        "llm-check"
+      ],
+      "exit_code": 2,
+      "stdout": ".venv-annotation/bin/python -m adaptive_rag.annotation32.lan check\n{\"status\": \"not_configured_or_invalid\", \"diagnostic\": \"Set an explicit private IPv4, matching allowlist/port and model in .env; no key is printed\"}\n",
+      "stderr": "make: *** [Makefile:200: llm-check] Error 2\n"
+    },
+    {
+      "command": [
+        "make",
+        "llm-smoke"
+      ],
+      "exit_code": 2,
+      "stdout": ".venv-annotation/bin/python -m adaptive_rag.annotation32.lan smoke \n{\"status\": \"not_configured_or_invalid\", \"diagnostic\": \"Set an explicit private IPv4, matching allowlist/port and model in .env; no key is printed\"}\n",
+      "stderr": "make: *** [Makefile:203: llm-smoke] Error 2\n"
+    },
+    {
+      "command": [
+        "make",
+        "llm-calibration"
+      ],
+      "exit_code": 2,
+      "stdout": ".venv-annotation/bin/python -m adaptive_rag.annotation32.lan calibration\n",
+      "stderr": "Mass calibration is not authorized in this iteration; use llm-smoke\nmake: *** [Makefile:206: llm-calibration] Error 2\n"
+    },
+    {
+      "command": [
+        "make",
+        "-n",
+        "annotation-ui"
+      ],
+      "exit_code": 0,
+      "stdout": ".venv-annotation/bin/python -m streamlit run src/adaptive_rag/annotation32/app.py --server.address 127.0.0.1 --browser.gatherUsageStats false\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "make",
+        "-n",
+        "annotation-agreement",
+        "HUMAN_EXPORT=human.jsonl",
+        "LLM_EXPORT=llm.jsonl"
+      ],
+      "exit_code": 0,
+      "stdout": "test -n \"human.jsonl\" -a -n \"llm.jsonl\" || (echo \"Set HUMAN_EXPORT and LLM_EXPORT to independent real exports\" >&2; exit 2)\n.venv-annotation/bin/python -m adaptive_rag.annotation32 compare --human \"human.jsonl\" --llm \"llm.jsonl\" --output \"artifacts/annotation/stage32_lan/agreement\"\n",
+      "stderr": ""
+    }
+  ]
+}
