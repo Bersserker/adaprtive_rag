@@ -1,0 +1,26 @@
+{
+  "completed_at": "2026-12-28T21:53:47.910971+03:00",
+  "status": "completed_calibration_v2",
+  "generation_stopped": true,
+  "calibration_run": "calibration-78258c3deec0",
+  "human_export_unchanged": true,
+  "human_sqlite_unchanged": true,
+  "prior_files_unchanged": 2592,
+  "tests_passed": 225,
+  "offline_replay_exact_match": true,
+  "independent_verification": "108 checks,18 matrices",
+  "reports": 11,
+  "png300dpi": 48,
+  "svg": 48,
+  "research_decision": "HOLD automatic Production; Audit closed",
+  "stage3_stage31_verification": {
+    "stage3_plan_sha256": "01a21978d27ef5237d62007a7a00929dcc47524536c481aac90d54fd242e1e86",
+    "stage31_manifest_sha256": "c0a9c3f5640c8f05092441754d3946d08d0178a21643646abe5ce5be34d8b78e",
+    "source_revision": "f8194207544316e1db44ce1f0e81e5cf34a8055b",
+    "raw_files": 4,
+    "prepared_outputs": 25,
+    "stage3_outputs": 16,
+    "stage31_pairs": 2027
+  },
+  "new_generation_allowed": false
+}

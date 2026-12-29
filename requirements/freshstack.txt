@@ -1,0 +1,4 @@
+# Additional native-metric libraries for the existing .venv-router only.
+# PyArrow is already supplied by .venv-annotation; exact versions: environment.json.
+pyndeval==0.0.8
+pytrec-eval-terrier==0.5.11

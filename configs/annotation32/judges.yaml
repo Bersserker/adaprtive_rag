@@ -1,0 +1,39 @@
+{
+  "config_version": "multijudge-1",
+  "judges": [
+    {
+      "judge_id": "gemma",
+      "provider": "lmstudio",
+      "model_id": "google/gemma-4-e4b",
+      "model_revision": "unknown",
+      "quantization": "unknown",
+      "base_url_env": "OPENAI_BASE_URL",
+      "api_key_env": "OPENAI_API_KEY",
+      "temperature": 0,
+      "max_tokens": 512,
+      "concurrency": 1,
+      "timeout": 120,
+      "max_retries": 3,
+      "prompt_version": "annotation_v2",
+      "schema_version": "graded-evidence-3.1-v1"
+    },
+    {
+      "judge_id": "qwen",
+      "provider": "lmstudio",
+      "model_id": "qwen3.5-9b",
+      "model_id_verified": true,
+      "model_revision": "unknown",
+      "quantization": "unknown",
+      "expected_quantization": "Q6_K",
+      "base_url_env": "OPENAI_BASE_URL",
+      "api_key_env": "OPENAI_API_KEY",
+      "temperature": 0,
+      "max_tokens": 512,
+      "concurrency": 1,
+      "timeout": 120,
+      "max_retries": 3,
+      "prompt_version": "annotation_v2",
+      "schema_version": "graded-evidence-3.1-v1"
+    }
+  ]
+}

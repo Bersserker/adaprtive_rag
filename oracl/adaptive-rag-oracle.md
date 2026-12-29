@@ -1,0 +1,43 @@
+Quality and cost-aware oracle experiments
+Authorization and statistical integrity
+Read AGENTS.md, the dataset/retrieval contracts, registered metrics, active protocol and prior oracle artifacts. Require immutable IDs, qrels, split manifest, full ranking/quality matrix and fixed strategy configs. Reuse verified artifacts; run missing retrieval only within explicitly authorized scope.
+
+For the current study, use the authorized Dataset A Train-only development data. Validation and FreshStack LangChain are already exposed exploratory cohorts, not tuning or independent final test data. Keep Test/Audit/Calibration, reserved FreshStack domains and Production graded qrels on HOLD until explicit approval under a frozen protocol. Preserve the FreshStack duplicate-ID provenance blocker and all earlier artifacts. No additional judgments, model changes, test optimization or project push without authorization.
+
+Keep H1 (quality superiority: +0.02 absolute nDCG@5, positive lower paired CI, p95 <= 1.2x Fixed under the registered protocol) separate from H2 (quality-efficiency). Do not weaken H1 retrospectively. Cost-aware feasibility is exploratory, not a non-inferiority test. A future H2 requires a justified fixed quality-loss margin, actual latency/resource target, comparator and independent evaluation before opening held-out labels.
+Quality matrix and metrics
+- Verify exactly one row per (query_id, strategy_id), expected pool S1..S4, identical query universe, unique ranked corpus IDs, config/run hashes and explicit failures. Do not silently drop difficult queries or treat simulated runs as scientific evidence. If missing data prevent a comparison, state the blocker and coverage.
+- Apply the registered primary nDCG@5 convention. DCG@k=sum((2^rel-1)/log2(rank+1)); normalize by ideal DCG over judged relevant items up to k. Distinguish zero-IDCG from zero score at top-k; preserve the preregistered cohort. Report missing judgments as unknown; assigning numerical zero when scoring is only an explicit incomplete-qrel convention. Keep weak Source Anchor, verified graded, binary-derived FreshStack and native nugget-level qrels separate. Do not promote weak/LLM-derived labels into expert judgments.
+- Use the registered relevance threshold for Recall@k (distinct retrieved known positives / known positives) and MRR@k (reciprocal first relevant rank). Report unknown coverage and incomplete pooling. If evaluating FreshStack native alpha-nDCG/coverage/recall, follow its actual nugget-level definitions/cutoffs; do not relabel ordinary nDCG or evaluate unavailable depths as complete.
+- Test hand-computed metrics, missing ranks, duplicate IDs, zero-IDCG, tie tolerance, and cohort alignment. Preserve old scores and qrels; diagnose discrepancies without editing prior stages.
+Standard quality oracle and routing diagnostics
+For query q and strategy s let Q_s(q) be registered quality; define O(q)=max_s Q_s(q), F(q)=Q_fixed(q), R(q)=Q_policy(q). Report mean Oracle, Fixed, Adaptive, Gap=mean(O-F), Delta=mean(R-F), Regret=mean(O-R), and RecoveredGap=Delta/Gap only if Gap>0 (do not clamp negative values).
+
+Use the preregistered Fixed hybrid_rerank comparator for the current study. If studying an alternative best-fixed baseline, select using allowed training folds only and evaluate on corresponding outer folds; designate same-cohort observed best fixed as posthoc descriptive, never replace the primary comparator or select on test. Preserve all tied optimal strategies; deterministic first-index labels are not objective strategy prevalence.
+
+Report positive-headroom count, fixed-optimal count, all-zero, ties/near-ties, strategy use, beneficial/harmful/neutral switches, no-switch and missed opportunities (positive headroom not attained). Decompose summed Gap=Delta+Regret; distinguish sums from means, gross gain/loss and loss fraction. Oracle is retrospective, conditional on pool and judged sample, not a deployable policy or an attainable query-only ceiling. Never use oracle scores/answers/labels as inference features.
+
+Run paired group bootstrap CIs (default 2000, seed 42, active protocol precedence) on common query/source groups; retain matching observations across methods and reruns. Prespecify comparison families and Holm adjustment where testing multiple comparisons. For OOF predictions disclose that intervals condition on fitted crossfit outcomes and do not refit dependent training folds. Do not infer equivalence from non-significance. Gate further experimentation by an explicitly registered practical criterion; negative or inconclusive results are acceptable.
+Binary adaptive-reranking oracle
+Restrict actions to S3=hybrid_rrf and S4=hybrid_rerank; preserve the four-strategy oracle separately. Let G(q)=Q_S4(q)-Q_S3(q). Compute binary oracle max(Q_S3,Q_S4), binary gap relative to Fixed S4, distributions of positive/neutral/negative G, magnitude and query-type breakdown. Report number of queries where skipping reranking causes no observed loss or improves quality. Label all such decisions hindsight-only.
+Exact reranker-call-budget oracle
+Use full authorized quality cohort of N queries and budget b in [0,1] limiting the fraction of queries on which reranking may be performed.
+1. Initialize every route to S3. Compute G(q) using the existing judged matrix.
+2. Sort positive G descending, use deterministic query-ID tie-breaking for reproducibility only, and select at most floor(b*N) positive-gain queries for S4. Do not spend budget on negative gains.
+3. Compute Q_budget=mean(Q_S3)+sum(selected G)/N, actual call count, used budget, skip fraction, Delta vs Fixed S4 and retention (state denominator/undefined cases).
+This solves the hindsight maximum-quality problem for equal cost per reranker invocation; varying sequence lengths/pair counts/GPU time invalidate equal-cost assumptions. At b=1 the oracle may exceed always-S4 by avoiding harmful calls. Include Always S4 separately. Verify budget compliance, monotonic optimal quality, and exactness on tiny synthetic cases. Use registered budgets (Stage 4.4A: 0, 10, 25, 50, 75, 90, 100 percent). For a hypothetical quality-loss tolerance epsilon, find the minimum calls whose oracle meets Q_budget >= Q_fixed-epsilon; mark infeasible if needed. A sensitivity grid (e.g. 0/0.005/0.01/0.02) is exploratory, not a chosen non-inferiority margin.
+
+Compare Always S3/S4 and seeded label-blind Random Skipping at matched requested or actual call budgets. Report the exact uniform random expectation (1-b)mean(Q_S3)+bmean(Q_S4), using realized rounded fraction if applicable; report stochastic outcomes separately. Do not select random seeds by quality.
+Quality-efficiency frontiers
+Construct and label separate analyses:
+- Measured fixed-strategy quality/latency Pareto points from compatible identical query cohorts and hardware/cache conditions. Include p95, mean, measured calls and dominated points.
+- Full Train call-budget oracle quality frontier and random/constant baselines. This measures a retrospective quality/call-count ceiling, not wall-clock savings.
+- If compatible real per-query latency exists, compute offline estimated/replay policy cost on the same measurement cohort; include required probe, features, router and executed branches or disclose unknown overhead. Do not present hypothetical p95, call-count savings or cached replay as measured online adaptive cost.
+- Optionally register a four-strategy constrained cost-quality optimization with per-action cost. State objective, feasibility, cost units, approximation and optimality limitations; a Lagrangian/Pareto approximation is not an exact solution of every constrained budget. Keep theoretical and deployed results separate.
+Deliverables and decision gate
+Return reproducible per-query quality/route and budget tables, confidence intervals, manifests, diagnostic distributions, fixed/quality/call-budget/estimated-cost plots, do-or-do-not-proceed conclusion, tests and actual reproduction commands. If no meaningful reserve exists, report it and stop; do not invent gains or tune on reserved data.
+
+For generation, only when authorized, keep identical generator, prompt, context budget and sample, report correctness/faithfulness separately and do not equate retrieval oracle with answer quality.
+
+Acceptance: validated common cohorts and metrics; oracle bounds and budget invariants hold; quality, call counts, estimates and measured latency are explicitly distinct; HOLD preserved; no independent quality-efficiency claim without the registered evidence.
+РедактироватьПопробовать в чате

@@ -1,0 +1,100 @@
+{
+  "recorded_at": "2026-12-27T18:37:09.483974+03:00",
+  "scope": "stage3.2 multi-LLM calibration amendment",
+  "status": "qwen_smoke_failed_full_calibration_blocked",
+  "request_sha256": "cfc8c65fe90fae6752aa44fdefe547fa90d73e37ebec8d8a8c91423facecbd38",
+  "code_revision": "43f95fc1bff7b23d4d3526c22c68e94bafa2868a",
+  "working_tree_code_sha256": {
+    "configs/annotation32/judges.yaml": "7df0445cf74f60f060cd808ba0302f193e53835f0b81a460c12ba7837a58db55",
+    "tests/unit/test_annotation_judges.py": "433e4233de51ffa628e36ec6ea671608744f060af5451d7c9674ed7de689d97e",
+    "src/adaptive_rag/annotation32/judge_analysis.py": "287da4fd13b7c87a09265a09f2f5ef203877d2754b1204847475321722afd4a2",
+    "src/adaptive_rag/annotation32/judges.py": "1dddb8e44fda7261a6194bdd639dc374e46733640ab4b32376e83ea11cccd4ff",
+    "src/adaptive_rag/annotation32/judge_config.py": "4b8bb9d47d9e86b5f3f488e1970811fc908dcf662b13b2e2d5fe158640caa0af",
+    "src/adaptive_rag/annotation32/judge_review.py": "8a048ce7d117ae2d05fdbf93a93bf4663a9a18018a0eb82f3e4ca34b975c7c71"
+  },
+  "pre_generation_smoke_plan": "artifacts/annotation/stage32_multijudge/judges/qwen/smoke/run-9967b593c9ba/plan.json",
+  "pre_generation_smoke_plan_sha256": "548004b6ffce13a25ec3906d5aa75e4ff228049bb20af14f9f6a56cb7c0ef8ac",
+  "common_frozen_specification": {
+    "items_sha256": "0e812bbc4be2f1d868b3f0d3fa5e7f5e5052ebd0f352c34550d90ddbcafdb4c9",
+    "prompt_version": "annotation_v2",
+    "prompt_sha256": "0129e11d51db048da21eb19811d74604ce38bdff0a008d97c0b69424bae162d8",
+    "schema_sha256": "ac6916513c4e8e63326dfbb90417498fc393c96db20a932c68e98f24f52ec1a6",
+    "guidelines_version": "3.1-v1",
+    "guidelines_sha256": "d3ac8c78fab1c4e28d205e7704e992f04da0bb8771637e8d5190af89f1e91379"
+  },
+  "judges": [
+    {
+      "judge_id": "gemma",
+      "provider": "lmstudio",
+      "model_id": "google/gemma-4-e4b",
+      "model_revision": "unknown",
+      "quantization": "unknown",
+      "base_url_env": "OPENAI_BASE_URL",
+      "api_key_env": "OPENAI_API_KEY",
+      "temperature": 0,
+      "max_tokens": 512,
+      "concurrency": 1,
+      "timeout": 120,
+      "max_retries": 3,
+      "prompt_version": "annotation_v2",
+      "schema_version": "graded-evidence-3.1-v1"
+    },
+    {
+      "judge_id": "qwen",
+      "provider": "lmstudio",
+      "model_id": "qwen3.5-9b",
+      "model_id_verified": true,
+      "model_revision": "unknown",
+      "quantization": "unknown",
+      "expected_quantization": "Q6_K",
+      "base_url_env": "OPENAI_BASE_URL",
+      "api_key_env": "OPENAI_API_KEY",
+      "temperature": 0,
+      "max_tokens": 512,
+      "concurrency": 1,
+      "timeout": 120,
+      "max_retries": 3,
+      "prompt_version": "annotation_v2",
+      "schema_version": "graded-evidence-3.1-v1"
+    }
+  ],
+  "calibration_expected_pairs": 252,
+  "smoke_expected_pairs": 10,
+  "smoke_acceptance_fixed_before_post": {
+    "accepted_pairs": 10,
+    "schema_validity": 1,
+    "network_errors": 0,
+    "http_errors": 0,
+    "implementation_sha256": "1dddb8e44fda7261a6194bdd639dc374e46733640ab4b32376e83ea11cccd4ff"
+  },
+  "generation_parameters": {
+    "temperature": 0,
+    "max_tokens": 512,
+    "max_concurrency": 1,
+    "timeout": 120,
+    "max_retries": 3
+  },
+  "gemma_source": "artifacts/annotation/stage32_calibration/runs/calibration-c9f6cd63feec",
+  "gemma_reused_without_generation": true,
+  "qwen_source": "artifacts/annotation/stage32_multijudge/judges/qwen/smoke/run-9967b593c9ba",
+  "qwen_full_calibration_started": false,
+  "audit_opened": false,
+  "production_started": false,
+  "test_used": false,
+  "oracle_calculated": false,
+  "model_version_attestation": "exact model identifiers verified; revisions and GGUF quantization unknown",
+  "blinding": "no individual model grades, evidence or rationale in coordinator-safe report; human Store untouched",
+  "bootstrap": {
+    "unit": "query_id",
+    "seed": 42,
+    "iterations": 2000,
+    "confidence": 0.95,
+    "status": "not_computed_real_comparison_absent"
+  },
+  "selection": {
+    "seed": 42,
+    "random_50_ready": true,
+    "agreement_random_up_to_25_pending": true,
+    "targeted_up_to_25_pending": true
+  }
+}

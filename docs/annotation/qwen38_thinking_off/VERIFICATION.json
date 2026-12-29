@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-27T19:16:02.590162+03:00",
+  "status": "passed",
+  "run_directory": "artifacts/annotation/stage32_qwen38_off_one/runs/one-72942da85a1c",
+  "run_plan_sha256": "84b8f56cc1a6ee2d05776ff049d189c7b29ca8578e3ad1001cab4f8d0fcd759b",
+  "runner_sha256": "dba0ed8c62ff6cfcad431f2173a28c575a21b05ae18c22fe42ee61b4c7444e1c",
+  "summary_sha256": "c80e7690c52dd4a13ae136f8a1192a506a56c464c9f84df6c03db27aac9f1c14",
+  "protected_files_verified": 28,
+  "original_sources": {
+    "stage3_plan_sha256": "01a21978d27ef5237d62007a7a00929dcc47524536c481aac90d54fd242e1e86",
+    "stage31_manifest_sha256": "c0a9c3f5640c8f05092441754d3946d08d0178a21643646abe5ce5be34d8b78e",
+    "source_revision": "f8194207544316e1db44ce1f0e81e5cf34a8055b",
+    "raw_files": 4,
+    "prepared_outputs": 25,
+    "stage3_outputs": 16,
+    "stage31_pairs": 2027
+  },
+  "observed_reasoning_tokens": 0,
+  "ten_pair_gate_passed": false,
+  "full_calibration_started": false,
+  "human_store_used": false,
+  "test_access": false,
+  "audit_opened": false,
+  "production": false,
+  "runtime_code_changed": false
+}

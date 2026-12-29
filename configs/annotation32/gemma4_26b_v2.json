@@ -1,0 +1,19 @@
+{
+  "judge_id": "gemma4_26b",
+  "provider": "lmstudio",
+  "model_id": "google_gemma-4-26b-a4b-it",
+  "model_revision": "unknown",
+  "quantization": "unknown",
+  "base_url_env": "OPENAI_BASE_URL",
+  "api_key_env": "OPENAI_API_KEY",
+  "temperature": 0,
+  "max_tokens": 512,
+  "concurrency": 1,
+  "timeout": 180,
+  "max_retries": 3,
+  "output_mode": "schema",
+  "prompt_version": "annotation_v2",
+  "schema_version": "graded-evidence-3.1-v1",
+  "selection_seed": 42,
+  "model_seed_sent": false
+}

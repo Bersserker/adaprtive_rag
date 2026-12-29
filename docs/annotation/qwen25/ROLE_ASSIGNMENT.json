@@ -1,0 +1,25 @@
+{
+  "recorded_at": "2026-12-27T19:37:18.099260+03:00",
+  "status": "proposed_roles_pending_calibration",
+  "primary_annotators": [
+    {
+      "judge_id": "gemma",
+      "model_id": "google/gemma-4-e4b",
+      "state": "existing_calibration249of252accepted"
+    },
+    {
+      "judge_id": "qwen25",
+      "model_id": "qwen2.5-7b-instruct",
+      "state": "single_pair_smoke_passed_after_retry"
+    }
+  ],
+  "arbiter_candidate": {
+    "judge_id": "qwen38",
+    "model_id": "qwen/qwen3.8-27b",
+    "state": "only_single_pair_thinking_off_smoke_passed"
+  },
+  "arbitration_executed": false,
+  "automatic_majority_or_average_qrels_created": false,
+  "human_independence_preserved": true,
+  "audit_used": false
+}

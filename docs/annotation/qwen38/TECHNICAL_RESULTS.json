@@ -1,0 +1,122 @@
+{
+  "status": "smoke_failed_calibration_blocked",
+  "run_directory": "artifacts/annotation/stage32_multijudge/judges/qwen38/smoke/run-7ed93d06d278",
+  "run": {
+    "run_id": "run-7ed93d06d278",
+    "judge_id": "qwen38",
+    "phase": "smoke",
+    "started_at": "2026-12-27T19:00:20.491101+03:00",
+    "model_id": "qwen/qwen3.8-27b",
+    "status": "completed",
+    "human_storage_used": false,
+    "other_model_judgments_used": false,
+    "actual_model_id": "qwen/qwen3.8-27b",
+    "finished_at": "2026-12-27T19:10:35.287212+03:00",
+    "active_wall_seconds": 614.7961035069998,
+    "technical_pass": false,
+    "connection_status": "passed"
+  },
+  "summary": {
+    "planned_pairs": 10,
+    "attempted_pairs": 10,
+    "accepted_pairs": 0,
+    "requires_human_review": 10,
+    "not_attempted_pairs": 0,
+    "completion_requests": 40,
+    "json_validity": {
+      "numerator": 0,
+      "denominator": 40,
+      "value": 0.0,
+      "wilson_95_ci": [
+        0.0,
+        0.08762160119728664
+      ]
+    },
+    "schema_validity": {
+      "numerator": 0,
+      "denominator": 40,
+      "value": 0.0,
+      "wilson_95_ci": [
+        0.0,
+        0.08762160119728664
+      ]
+    },
+    "exact_evidence_validity": {
+      "numerator": 0,
+      "denominator": 40,
+      "value": 0.0,
+      "wilson_95_ci": [
+        0.0,
+        0.08762160119728664
+      ]
+    },
+    "evidence_given_valid_schema": {
+      "numerator": 0,
+      "denominator": 0,
+      "value": null,
+      "wilson_95_ci": null
+    },
+    "first_attempt_success": {
+      "numerator": 0,
+      "denominator": 10,
+      "value": 0.0,
+      "wilson_95_ci": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    "final_acceptance": {
+      "numerator": 0,
+      "denominator": 10,
+      "value": 0.0,
+      "wilson_95_ci": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    "retry_rate_pairs": {
+      "numerator": 10,
+      "denominator": 10,
+      "value": 1.0,
+      "wilson_95_ci": [
+        0.7224672001371107,
+        0.9999999999999999
+      ]
+    },
+    "retry_requests": 30,
+    "rejection_rate": {
+      "numerator": 10,
+      "denominator": 10,
+      "value": 1.0,
+      "wilson_95_ci": [
+        0.7224672001371107,
+        0.9999999999999999
+      ]
+    },
+    "mean_latency_seconds": 61.45329379000009,
+    "median_latency_seconds": 54.4544449480004,
+    "p95_latency_seconds": 88.87823997730003,
+    "error_counts": {
+      "invalid_json": 40
+    },
+    "network_errors": 0,
+    "http_errors": 0,
+    "predicted_relevance_accepted_only": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "disputed_accepted_only": 0,
+    "semantic_accuracy": null,
+    "total_input_tokens": 40416,
+    "missing_input_usage_attempts": 0,
+    "total_output_tokens": 4218,
+    "missing_output_usage_attempts": 0
+  },
+  "empty_content_attempts": 40,
+  "human_accuracy": null,
+  "intermodel_metrics": null,
+  "forecast2027_failed_processing_seconds": 124619.17018086885,
+  "forecast2027_usable_judgments_seconds": null
+}

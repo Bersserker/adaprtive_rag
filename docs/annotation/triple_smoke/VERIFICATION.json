@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-27T20:28:56.245345+03:00",
+  "protected_files": 735,
+  "unchanged": true,
+  "original_sources": {
+    "stage3_plan_sha256": "01a21978d27ef5237d62007a7a00929dcc47524536c481aac90d54fd242e1e86",
+    "stage31_manifest_sha256": "c0a9c3f5640c8f05092441754d3946d08d0178a21643646abe5ce5be34d8b78e",
+    "source_revision": "f8194207544316e1db44ce1f0e81e5cf34a8055b",
+    "raw_files": 4,
+    "prepared_outputs": 25,
+    "stage3_outputs": 16,
+    "stage31_pairs": 2027
+  },
+  "full_tests": 214,
+  "updated_integration_tests": 2,
+  "ruff": "passed",
+  "all_three_fresh": true,
+  "thinking_detected": false,
+  "human_store_used": false,
+  "mass_calibration": false,
+  "audit_opened": false,
+  "production": false,
+  "test_access": false,
+  "oracle": false,
+  "report_sha256": "4b361cbb3a3bf51bcee4e885596c9cd7ea6d9b2657ff9b61325793ec881ebc7f"
+}

@@ -1,5 +1,11 @@
 # Adaptive RAG progress log
 
+Latest status (29 December 2026): Stage4.3.1 completed exploratory. Frozen feature
+shift/extrapolation/clipping/OOD diagnostics verified; HOLD preserved. Stage4.3.2
+not started. See the latest entry and docs/routing/STAGE4_3_1.md.
+
+The opening summary below and dated earlier entries are historical snapshots.
+
 Current status: stages 1–3 complete. Binary Pilot Oracle: independent validation
 selection and full 200-query pilot passed; Gap=0.072995, paired 95% CI
 [0.048983, 0.099089]. Numerical signal passes; research gate HOLD for verified
@@ -874,3 +880,674 @@ STOP after completed LLM Calibration; await independent human completion.
 No Audit/Production/Test,Graded Oracle,router or stage4. Production forecast only,
 not execution/authorization. Previously exposed model outputs limit blinding
 for any reviewer who saw them; preserve independent reviewer workflow.
+
+## Stage3.2 Multi-LLM Judge amendment; Qwen technical gate failed
+
+User authorized independent Gemma/Qwen comparison on calibration only; reuse
+completed Gemma, Qwen smoke10 and full252 conditional on a successful smoke.
+Added configs/annotation32/judges.yaml, additive judge_config/judges/judge_analysis/
+judge_review modules and make judge-{check,smoke,calibration,agreement,disagreements}.
+Frozen annotation_v2/schema/guidelines/exact evidence/retry code and.env unchanged.
+Exact Qwen model ID qwen3.5-9b confirmed through LAN /models. Revision/quantization
+unknown, expected Q6_K not attested. No model/dependency download.
+
+Real smoke run-9967b593c9ba:10 processed,0 accepted,10 null-grade review cases,
+40POST30retries,40empty content/invalid_json,0network/HTTP errors,wall120.860s.
+Full Qwen calibration gate rejected before anyGET/POST; no full run created.
+Existing Gemma source reused with0newgeneration. Agreement statusawaiting_judges;
+no Kappa/matrix/coverage/categories or semantic accuracy invented. CSV header only.
+50blinded random human calibration tasks ready (10/type,seed42). Additional25
+agreement-random and25targeted await both full calibrations; selection-bias and
+human-review instructions documented. Oracle sensitivity protocol prepared only.
+
+196tests passed37.94s; Ruff lint/format75files passed. Tests cover known metrics,
+bootstrap query clusters/undefined cases, config/secrets, fresh252synthetic,
+resume/gating/isolation, blind payload/samples, truthful pending state. Prior
+artifact hashes and Stage3/3.1 verification passed; old living files snapshotted.
+Report:docs/annotation/multijudge/REPORT.md, verification/method manifests alongside.
+STOP after failed technical prerequisite; no additional generation/retry/tuning,
+Audit/Production/Test,Graded Oracle,router or stage4. Need separately authorized
+LM Studio response diagnosis/new smoke before full Qwen252. No individual model
+judgments/evidence/rationale disclosed; human Store untouched.
+
+## Qwen3.8-27B alternative: smoke completed, technical gate failed
+
+User requested trying already installed Qwen3.8-27B. API confirmed exact model ID
+qwen/qwen3.8-27b. Added separate configs/annotation32/judges_qwen38.yaml for
+Gemma+qwen38; original config,env,previous results and frozen runtime unchanged.
+Pre-generation docs/annotation/qwen38/METHOD_MANIFEST.json and run plan registered
+input/membership/prompt/schema/guidelines/config/code hashes and git revision.
+Actual smoke run-7ed93d06d278:10processed,0accepted,10null-review,
+40POST30retries,40empty extracted content/invalid_json,0network/HTTP errors.
+Wall614.796s;pairmean61.453/median54.454/p9588.878s;
+input40416/output4218tokens. Full Calibration not started. Actualmodelconfirmed.
+
+13judge tests passed9.92s; no runtime changes, previous196suite not repeated.
+290protected files including.env/oldconfig/Gemma/Qwen3.5/results/reports verified;
+Stage3/3.1 original-source verification passed. Analysis command with newconfig
+returnedawaiting_judges: no fake coverage/Kappa/matrix/categories. Raw response
+envelope absent in frozen trace, so JSON-in-reasoning cause shown for earlier
+Qwen3.5 cannot be asserted for Qwen38 without separately authorized diagnostics.
+Report/commands:docs/annotation/qwen38/REPORT.md and README.md.
+STOP after failed smoke; no more POST,fullcalibration,Audit,Production,Test,
+Graded Oracle,router or stage4. Human labels untouched and model items blinded.
+
+## Qwen38 thinking off: single-pair smoke passed; stop after one pair
+
+User disabled server thinking and explicitly requested one calibration-pair smoke.
+Separate run one-72942da85a1c:1/1accepted,1POST0retry,JSON/schema/exact evidence
+valid. Wall10.421s,input857/output81tokens. Response modelqwen/qwen3.8-27b,
+content_length361,reasoning_content_length0,reportedreasoning_tokens0,finishstop.
+Same frozen runtime/prompt/schema/validator/guidelines/env. Separate diagnostic
+runner saved before request with manifest/code/input/config hashes. First item
+from previous registered smoke membership; no old grades reused. No human Store
+writes; itemgrade/evidence/rationale and n=1class histogram not disclosed.
+Original/previous-result hashes verified. Runner py_compile and realAPI validation
+passed; full tests not rerun because runtime unchanged. Report at
+ docs/annotation/qwen38_thinking_off/REPORT.md. This is not a10-pair pass or
+semantic validation. Registry's earlier failed smoke remains unchanged.
+STOP after this onepair; no additional generation/fullcalibration/Audit/Production/
+Test/Graded Oracle/router/stage4 without a subsequent user request.
+
+## Qwen2.5-7B-Instruct selected as second annotator candidate; onepair passed
+
+User supplied exact IDqwen2.5-7b-instruct,confirmed installed in localAPI.
+Separate Gemma+Qwen25config created;Qwen38 retained as proposed arbiter.
+Run one-659d17033961:1/1accepted,2POST1retry,first invalid_evidence then valid
+exact quote;JSON/schema2/2,evidence1/2,wall2.932s,input1722/output170tokens.
+No reasoning tokens in either response;content populated;finishstop.
+Same annotation_v2/schema/guidelines/validator/feedback/env/runtime;new separate
+runner compiled and executed,protected hashes andStage3/3.1 verified unchanged.
+No itemlevel grade/evidence/rationale or n=1grade histogram exposed to human.
+Roles are provisional,not quality validation. Reportdocs/annotation/qwen25/REPORT.md.
+STOP after onepair. No10-pair gate/fullCalibration/arbitration/Audit/Production/
+Test/Graded Oracle/router/stage4. No bulkgeneration authorized by this result.
+
+## Matched smoke + provisional three-judge consensus completed
+
+User authorized10B/10C smoke,consensus implementation/tests,offline forecasts only.
+Clarified C=Qwen3.8-27B instead of initially unavailableQwen3-8B. Registered common
+10fromExtendedGemma50,seed42,2/type,selectionusesonlymembership/types,notgrades.
+A matching10replayedfrompreservedrecords,noGemmaPOST. Separateconfig/roleamendment.
+B smoke-587aec9bec45:9accepted,7first,15POST5retry,6invalid_evidence attempts,
+6disputedamong9valid,wall207.670s,input14153/output1234,reasoning0.
+First C run interrupted for thinking/emptycontent,2complete records retained.
+User disabledthinking again;oneprobe1/1passed;then agreednew10 C run
+smoke-1c831634c15b:10acceptedfirst,10POST0retry,wall164.491s,input9559/output1117,
+reasoning0throughout. Probe/failed-run outputs not reused in matched final smoke.
+
+Added consensus.py,consensus_smoke.py,consensus_report.py,tests andMakealiases.
+Final versionconsensus-user-rules-v2 follows requestedmajority rule;disputedflags
+remain asrecommendedreview,separate frommandatoryrequires_human_review.
+7provisional,3mandatoryhuman,8recommendedinclflags,priority1,primaryrandomaudit1;
+unanimousall3eligible0,sofullagreementauditmanifestempty,not fabricated.
+A/B exactagreement2/9=22.2%,quadraticKappa0;disagreement7/9,policyarbiter7/10,
+CmatchesA2/B4/neither1of7. Not humanaccuracy;Qwenfamilyerrorsmaycorrelate.
+Forecast252/264/1511/2027d10–50%,observed70%,humanconditionalranges/uncertainty
+preparedonly. NeitherAuditnorProductionwereopened. Labels/history/sourcesstored
+separately,nohuman/adjudicatedStorewrites,originalIDs/pool/prompt/guidelines/schema/
+validator/retryfeedback/.envunchanged. Individualmodeloutputswithheld.
+
+212tests passed40.01s;Rufflint+format79filespassed. Includes knownmetrics,
+policy cases/invalid/disputed/priority/majority/no-average,blindarbitercallback,
+checkpointresume,matchedselection,offline3judgeforecasts/blindreviewerexports.
+505protectedfilesandStage3/3.1hashesverified. Source/configsnapshotsretained.
+Reportdocs/annotation/consensus/REPORT.md,commandsREADME.md,VERIFICATION.json.
+STOPaftercomparativesmoke. No fullCalibration/Audit/Production/Test,GradedOracle,
+router/stage4 or automaticnewPOST. Humanreview/controlledserverpresetfreeze
+recommendedbeforeanyfurthergeneration;B9/10isnot98%engineeringacceptance.
+
+### 2026-12-27 — повторный fresh smoke трех моделей
+
+По отдельному разрешению выполнен `triple-fce7edcdc197`: одинаковые 10 Calibration
+пар заново для Gemma/Qwen2.5/Qwen3.8-27B, без переноса прежних ответов.
+Принято 10/10,9/10,10/10; first-attempt 9/10,7/10,10/10. 36POST,6retries,
+reasoning0,network/HTTP0. Consensus предварительный7/10; обязательная ручная
+проверка3/10, рекомендованная с disputed8/10. 214tests passed и обновленные
+2integrationchecks passed, Ruffpassed.735предыдущих файлов иStage3/3.1 unchanged.
+Отчет: `docs/annotation/triple_smoke/REPORT.md`. Генерация остановлена;
+полная Calibration/Audit/Production/Test/Oracle/router/stage4 не выполнялись.
+
+### 2026-12-27 — запуск полного Multi-LLM Calibration
+
+Пользователь разрешил полный Calibration и отдельно подтвердил исследовательское
+исключение для Qwen2.5 с smoke acceptance90% при обычном пороге98%. Порог не менялся.
+Run `calibration-eab3d2b90e1c` зафиксирован до POST: все252пары заново Gemma и
+Qwen2.5, затем Qwen3.8-27B только на расхождениях валидных A/B. Невалидные оценки
+остаются None и не голосуют. `.env` и frozen method сохранены; preflight840priorfiles,
+Stage3/3.1 verificationpassed.217tests passed83.37s, final3workflowtests passed37.17s.
+Отдельный worker запущен, TCP/models passed, начат Gemma. Это статус запуска,
+не итог полного эксперимента. Автоматический report.json появится по завершении.
+Документация: `docs/annotation/consensus_calibration/README.md`.
+Audit/Production/Test/Oracle/router/stage4 не разрешены.
+
+### 2026-12-27 — типовые обоснования в human UI
+
+По запросу пользователя добавлены 20 заданных им шаблонов R0.1–R3.6 в
+Streamlit annotation32. Список фильтруется по самостоятельно выбранному relevance;
+текст редактируемый, Evidence остается обязательной точной цитатой. В human
+judgment/export записываются код/версия шаблона, факт редактирования и версия UI.
+Старые judgments не переписываются; LLM и frozen Calibration code не менялись.
+2 Streamlit AppTest прошли, Ruffpassed. Документ: docs/annotation/RATIONALE_TEMPLATES.md.
+
+### 2026-12-28 — реальная human–LLM оценка Calibration
+
+Пользователь подтвердил завершение разметки и поручил продолжить анализ.
+Зафиксирован полный независимый human export alex_1:252пар/25query; t1не включён.
+Multi-LLM calibration-eab3d2b90e1c завершён 27.12 22:28MSK: A250/252,B242/252,
+C158/159accepted; consensus150/252,mandatoryreview102,recommended164.
+Новый offline evaluation-alex1-v1: Gemma Accuracy.444/QWK.642; B.182/.301;
+C.608/.776 на отобранных158; consensus.527/.787 на150. На одинаковых150 Gemma
+Accuracy.573 противconsensus.527; binary accuracyconsensus.873 противGemma.780,
+paired delta+9.33pp95%CI[4.08,15.17]. Exact-accuracy/QWK улучшение не установлено.
+Не путать selective coverage59.5% с результатом на всех252. Unflagged consensus88:
+Accuracy.568,binary.875. Production automatic acceptance рекомендованHOLD;
+proposed criteria не утверждались, formalPASS/FAIL и methodfreezeне создавались.
+
+В переписке ранее был rawmodeloutput дляitem-1927: потенциальная экспозиция
+зафиксирована; posthoc исключение этой пары не меняет вывода. Human252 использует
+неизменённые пользовательские rationale templates; это provenance, не подтверждение
+правильности. Подготовлены9кандидатов экспертного разбора, adjudicatedlabels0.
+45релевантныхtests passed1.60s,Ruffpassed,sourcehashes+Stage3/3.1verified.
+Отчет docs/annotation/calibration_evaluation/REPORT.md, frozenexport/metrics/CI/
+errors/queue artifacts/annotation/stage32_calibration_evaluation/evaluation-alex1-v1.
+НовыхLLM/retrievalзапросов,Audit/Production/Test/Oracle/router/stage4нет.
+
+### 2026-12-28 — содержательная проверка девяти спорных примеров
+
+По запросу пользователя прочитаны полные вопросы/targets и все сохраненные оценки
+девяти diagnostic-review кандидатов. Неслепое assistant proposal по guidelines3.1-v1:
+humanпредпочтительна8/9 (item-1044пограничная0/1); item-0072предпочтительно1
+вместоhuman2, совпадаетA/C. Exactmatches сэтимпредложением наотобранных9:
+human8,A3,B0,C5. Это НЕ representativeaccuracy/независимаяexpertvalidation и
+НЕ adjudicatedqrels. Страты были заранее отобраны изошибокhuman1/model0, поэтому
+обобщение на252не допускается. Сохранены отдельные предложения/evidence/rationale/
+sourcehashes, исходныеhuman/LLM/export/статистическийотчетнеизменны.
+См. docs/annotation/calibration_evaluation/ASSISTANT_REVIEW.md и
+artifacts/annotation/stage32_calibration_review/assistant-review-v1/review.json.
+НовыхAPIзапросов/Audit/Production/Test/Oracle/routerнет.
+
+### 2026-12-28 — Calibration v2 Gemma4 26B A4B IT завершена
+
+По отдельному полному заданию пользователя выполнены inventory, LAN/models check,
+smoke и автоматический fresh252 проход, три шкалы, сравнения и querybootstrap,
+PNG300dpi/SVG, диагностика и отчёты. Фактический modelIDgoogle_gemma-4-26b-a4b-it,
+configtemp0,max_tokens512,concurrency1,timeout180,retries3,annotation_v2/schema/
+exactvalidator/feedbackunchanged. Нет навыковadaptive-rag-dataset/oracle в каталогах;
+использованаrepoметодика. Matplotlib3.11.2 установлен только.venv-annotation;
+основнойuv.lock/старыйannotationlockнеизменны.
+
+Smokesmoke-8b36a3f0521a:10accepted,11POST1retry40.31s. Gatepassedбезhumanmetrics.
+Calibrationcalibration-78258c3deec0:252fresh,248accepted4nullreview,285POST33retry,
+Schema100%,exactevidence87.0%attempts,first233/252,reasoning0,truncation0,
+wall998.586s=16.64min. ScaleAAccuracy.5363,MacroF1.4748,QWK.6978,
+binary.8347,severe.0968. ScaleBAccuracy.7782,F1.6440,QWK.7687;ScaleC.8347.
+PairedcommonE4B246:ΔAccuracy+.09350,CI[.04838,.14008];ΔQWK+.05405,
+CI[-.00904,.12151]. Не утверждать преимуществоQWK. Грубые расхождения не уменьшены.
+Qwen3previous actualIDqwen/qwen3.8-27b (НЕ8B),conditionalcommon155;
+consensuscommon147; allmodels104. Cohort/coverage/nullnot-evaluated разделены.
+Одинhuman252 frozenexportSHA2eb760ba... неизменен; никаких исправленийSQLite/
+labels. Sensitivityбезitem-1927.10posthocdiagnosticcasesпрочитаны;item-0077 и
+item-1052кандидатынеоднозначногоhumanreference, безadjudication/reannotation.
+
+225tests passed77.41s+4targeted7.97s,Ruffpassed88files,independent108metricchecks/
+18matrices,exactoffline replay.2592previousfiles иStage3/3.1 verified unchanged.
+11отчётов,48графиков×PNG/SVG=96файлов. OutcomeHOLDautomaticProduction;
+заданныеqualityориентирынедостигнуты,formalPASS/Auditfreezeнет.
+Артефакты artifacts/annotation/stage32_gemma4_26b, документация
+ docs/annotation/gemma4_26b/README.md. STOP послеv2. НетAudit/Production/Test/
+retrieval/GradedOracle/router/Stage4/gitpush. Повторнаяручная252не требуется.
+
+### 2026-12-28 — Stage 3.3 Oracle Sensitivity, exploratory offline
+
+По отдельному заданию проведён анализ 25 Calibration queries / 252 пар без API,
+retrieval или новых judgments. Протокол сохранён до scoring. Проверено 100
+исходных Source Anchor cells по rankings/qrels. Human: 25 полных вопросов;
+Gemma E4B: 23; Gemma 26B: 21; Qwen2.5: 16 полных, 3 с IDCG=0, primary N=13;
+Qwen3.8: 3 селективных; Consensus: 1, недостаточно для агрегата.
+Missing не заменяются нулём. Pooled IDCG включает 2 anchors вне Top-5.
+
+Human A: Oracle=0.894400, hybrid_rerank=0.854354, Gap=0.040046,
+95% CI [0.007141; 0.081707]. Human B Gap=0.045902; C=0.044965.
+На общих Human/Gemma26B 21 вопросах ΔGap=0.000343,
+CI [−0.015885; 0.017810]; это не эквивалентность. Exact optimal sets: 11/21;
+unique winner меняется в 5/16 случаях. Human-evaluated regret=0.030878,
+CI [0.006383; 0.064409]. Selected−fixed=0.016796,
+CI [−0.037733; 0.077128]; преимущество выбора по LLM не установлено.
+
+Дополнены Calibration v2 scale B/C: confusion, P/R/F1, kappas и distributions.
+Все 7 заданных Markdown artifacts, CSV/JSON/replicates, 9 PNG 300 dpi + 9 SVG.
+228 tests passed in 77.96 s; Ruff passed; 1336 независимых числовых проверок;
+3224 прежних файла неизменны; точное воспроизведение 3 JSON + 2 CSV.
+Каталог artifacts/oracle_sensitivity; docs/oracle/sensitivity/README.md.
+HOLD automatic Production сохранён. Нет Audit/Production/Test/API/retrieval/router.
+Это не confirmatory Graded Oracle. Этап 4 требует отдельного решения.
+
+### 2026-12-28 — Stage 4.1 разрешён, начат missing retrieval
+
+Пользователь отдельно разрешил weak Source Anchor router baselines, missing
+Train/Validation retrieval и CPU training. Production graded qrels HOLD сохранён.
+Аудит: исходные Train3606/Validation745; исключены511 запросов reserved50 групп,
+ещё34 Train queries из lexical duplicate components, связанные с Validation.
+Итог Train3061/Validation745, source overlap0, exact overlap0, component overlap0.
+Certified paraphrase-family IDs нет; page/normalized/Jaccard>=.85 — proxy.
+
+План и критерии зарегистрированы до fit. Stage3 rankings/config/source/corpus hashes
+проверены; переиспользованы894 queries (149 Train+745 Validation). CUDA FP16,
+прежние BM25/dense индексы reused. Benchmark20: mean1.0763s, ETA оставшихся~52min;
+gate complete rankings/native-cache equivalence пройден, full missing2912 запущен.
+Текущий status: artifacts/stage4_1/manifests/retrieval_status.json.
+Не запускать дубликат worker. После retrieval нужны обучение/evaluation/reports/QA.
+Отдельная .venv-router, новые CPU зависимости, основной uv.lock неизменен.
+10 targeted tests passed; synthetic end-to-end fixture не является результатом
+реального обучения. Это статус запуска, не итог Stage4.1.
+Документ docs/routing/STAGE4_1.md. Нет LLM/LMStudio/Audit judgments/Test/Production
+annotation/BGE fine-tuning/git push. Human judgments неизменны.
+
+### 2026-12-29 — Stage 4.1 завершён (exploratory)
+
+Завершены все 3806 запросов × 4 стратегии: 894 query rankings проверены и
+переиспользованы, 2912 рассчитаны заново на прежнем CUDA FP16 runtime.
+Retrieval worker wall=3294.34 s; benchmark20 mean=1.0763 s/query.
+Train3061 / Validation745; исключены 511 reserved-group и 34 duplicate-linked
+Train queries. Все найденные page/exact/lexical components разнесены, certified
+paraphrase groups отсутствуют. 225 Train all-zero исключены из classifier fit;
+regression сохраняет их реальные нулевые score vectors. Optimal sets сохранены.
+
+В фиксированном бюджете обучены 9 моделей, оценены 32 политики.
+Validation weak Source Anchor Oracle=0.901743, hybrid_rerank=0.831420.
+Primary Ridge(all)=0.835694, delta=0.004274, paired source-group bootstrap95%CI
+[-0.005051;0.015473], Holm p=1; recovered gap=6.08%. Преимущество не установлено.
+Лучший observed cost-aware Ridge epsilon0.02=0.838001, CI delta
+[-0.004300;0.019746], reranker route rate79.06%; estimated cost saving19.86%.
+Это posthoc exploratory candidate, не новый primary и не online latency result.
+Лучший LR ablation BGE+technical=0.756421; quality regression лучше по point scores.
+Практический comparator hybrid_rerank сохранён; гипотеза ВКР не подтверждена.
+
+239 tests passed80.90s, Ruff lint(line-length120) и default format105files passed.
+Независимо проверены15224cells/76280metric checks, primary CI replay, epsilon
+choices, embedding hashes, 16figure files PNG300dpi/SVG;3276previousfiles unchanged.
+До first fit исправлен parent tokenizer path пятью относительными symlinks на
+pinned revision; веса/registered source не менялись. Исходный .gitignore побайтно
+восстановлен после обнаруженного migration-test сбоя; полный pytest повторён.
+Неудачные технические попытки сохранены отдельно. После обучения повторялись
+только отчёты/QA через finish --resume-after-training; fit timings сохранены.
+
+9отчётов, models/registry, quality predictions, CSV/JSON, 8PNG+8SVG:
+artifacts/stage4_1/. См. docs/routing/STAGE4_1.md и reports/STAGE4_1_SUMMARY.md.
+Production graded qrels HOLD. Нет Test/Audit judgments/Production annotation/
+LLM/LMStudio/fine-tuning/push. Stage4.1 завершён; остановиться, автоматически
+не продолжать обучение, retrieval или следующий этап.
+
+### 2026-12-29 — Stage 4.2 Router Failure Analysis завершён
+
+По отдельному разрешению выполнена только offline диагностика сохранённых
+Primary Ridge(all) predictions и weak Source Anchor scores Validation745.
+Новых fit, retrieval, model/embedding inference, LLM/LMStudio или judgments нет;
+локальный pinned tokenizer использовался только для token count. Train scores
+агрегированы только для контекста targets; Test/Audit/Calibration для подбора
+решений не использованы. Registered pool/Primary Ridge/гиперпараметры неизменны.
+
+До расчётов Stage4.2 зарегистрированы пороги near-ties0/.01/.02/.03/.05/.10,
+определения switch/missed, length bins и small-group N20, fractional ties.
+Правила и prior-file hashes: artifacts/stage4_2/plans/. Validation уже наблюдалась
+раньше; это exploratory регистрация диагностических правил, не новый blind test.
+
+Exact actions:25beneficial,16harmful,70neutral,634no-switch. Возможности133/745;
+missed108, включая104no-switch. Суммы Gap52.390336, gross gain10.973933,
+harmful loss7.789681, net delta3.184251, regret49.206084. Вредные переключения
+поглощают70.98% выигрыша; no-switch misses дают82.00% всего regret.
+Средняя delta0.004274 и исходный CI[-.005051;.015473] не изменены.
+High gap>=.10:130queries/99.60%Gap; near-ties0–.03 не меняют counts,
+при.10 остаются130opportunities/105missed. Это частично дискретность weak metric,
+не устойчивость к semantic-label noise. All-zero26 отдельно, nonzero denominator719.
+
+Ridge absolute predictions сжаты; relative-advantage vsFixed R2=.03187/.03765/.04958,
+recall положительного преимущества7.50%/8.14%/25.81% (отдельно3alternatives).
+Train mean targets ниже Validation на~.04–.05; causal decomposition/irreducibility
+не установлены. Все query types/length/technical flags/source groups сохранены;
+малые и перекрывающиеся страты отмечены. Полные optimal/near-optimal sets,
+fractional mass и incidence отдельно, без объективизации deterministic tie-choice.
+
+250tests passed81.64s; Rufflint120/defaultformat109files passed. Независимая
+проверка15261scalarchecks,14839previousfiles unchanged,byte-exact replay19files.
+5отчётов,17CSV,metrics/per_query JSON,9PNG300dpi+9SVG; final source snapshots,
+verification/completion manifests. См. docs/routing/STAGE4_2.md и
+artifacts/stage4_2/reports/ROUTER_FAILURE_ANALYSIS.md.
+Stage4.3 предложен, но НЕ начат: отдельный grouped Train cross-fitting/utility
+objective после согласования; простая разность targets при том же линейном
+Ridge без clipping алгебраически не создаёт новый method. Никаких обещаний gain.
+Production graded qrels HOLD сохранён. STOP после4.2; следующий этап требует
+отдельного согласования. Прежние Stage3/4.1 результаты и модели не изменены.
+
+### 2026-12-29 — Stage 4.2B — начат FreshStack LangChain
+
+Пользователь разрешил полный внешний exploratory experiment, не только инфраструктуру.
+План зарегистрирован до scoring; pinned LangChain203queries/49514raw corpus rows,
+49505uniqueIDs после official dictionary last-row-wins(2IDcollisions/9extra rows).
+639nuggets/43346nativejudgments;2217query-positive/11575all-nugget-negative,
+203positive-IDCGqueries. Raw паркет71591678bytes, меньше2GiB, толькоLangChain.
+Independent import43346checks passed;7targeted tests passed.
+Запущен один GPUworker с64-document embedding checkpoints, ожидаемый index~1h.
+CPUfinisher ожидает его и продолжит812cells/evaluation/reports/QA. Не дублировать.
+См. artifacts/stage4_2b_freshstack/status.json и docs/routing/STAGE4_2B_FRESHSTACK.md.
+Frozen Ridge/pool/прошлые результаты не меняются, HOLD сохранён. Другие домены
+reserved; originalTest/Audit/Calibration не используются. Это in-progress, не итог.
+
+### 2026-12-29 — Stage 4.2B FreshStack LangChain завершён
+
+Полный exploratory external development pilot завершён:203queries,49514raw
+corpus rows/49505uniqueIDs,639nuggets,43346nativejudgments,2217binary positive pairs.
+Official last-row-wins для2collidedIDs/9extra rows; original parquets/IDs/qrels
+сохранены. Только LangChain,71591678downloaded parquet bytes; другие domains reserved.
+Published LangChain test осознанно раскрыт как development pilot, не итоговый Test.
+
+Получены812/812real CUDA retrieval cells с прежним pool4/pinned models, архив50
+из тех же candidate/rerank50,Top10/context5 unchanged. nDCG5:BM25.198237,
+Dense.159410,RRF.227914,заранее выбранныйFixedrerank.147045. Oracle.340240,
+Gap.193195,95%CI[.163428;.227132],116/203positiveGap. FrozenRidge.192954,
+Δ+.045909,95%CI[.008392;.085914],Holmp.038396,family4,bootstrap2000seed42.
+Recovered23.76%,regret.147286;73beneficial/60harmful/69neutral/1no-switch,70missed.
+Observed best fixedRRF posthoc;Ridge−RRF−.034960,conditional descriptive
+CI[−.063389;−.006871]. DatasetA сохранённыеGap.070323/Δ.004274/recovered6.08%
+не пересчитывались; неодинаковые labels/corpora не допускают причинного сравнения.
+
+Ключевое ограничение переноса:BM25выбран184/203;rawQhat[−17.831;49.931],
+599/812вне0–1,clipping-created maximal ties133/203. Точная линейная декомпозиция
+локализует экстремальный масштаб вtechnicalблоке со frozenStandardScaler:
+max|вклад|49.031 противmax.172дляTFIDF/embedding. Никаких изменений clipping,
+scaler,weights,features,order,argmax/routes или fit. Положительный Δ к прежнему
+Fixed не доказывает выученную адаптивность/подтверждение гипотезы ВКР. RRF/rerank
+имеют одинаковыйTop50set;unknownTop5rerank57.54%,не экспертный semantic gold.
+
+260tests passed89.01s (6oldsklearnFutureWarnings),после уточнений10targeted
+FreshStack tests passed10.31s;Rufflint120/defaultformat passed. Independent
+58733scalarchecks/43346nativejudgments/203queryembeddingprovenance/5official
+Gitblobs;14910priorfiles unchanged. Real2queryGPUreplay:8cells/50IDs+rawscores
+совпали;0newembeddingforwards,100additionalrerankerforwardpairs.
+11reports,9PNG300dpi+9SVG,per-query CSV/qrels/rankings/bootstrap draws/source
+snapshots/verification/completion manifests вartifacts/stage4_2b_freshstack/.
+Команды и ограничения:docs/routing/STAGE4_2B_FRESHSTACK.md.
+
+HOLD сохранён; нет oldTest/Audit/Calibration tuning,Productionannotation/LLM/
+LMStudio/newmodels/routerfit/fine-tuning/newretrievers/gitpush. Stage4.3 — только
+proposal:Train-onlycross-fitting/устойчивостьtechnicalfeatures/utility+safety,
+не запуск. Stage4.4online latency отдельно;cached offline traces не online savings.
+STOP после4.2B; дальнейший эксперимент требует отдельного согласования.
+
+### 2026-12-29 — Stage4.3.1 завершён: frozen feature shift/extrapolation diagnostics
+
+Выполнена отдельная CPU-only диагностика Train3061 и раскрытого FreshStack203,
+без новых fit/encoder/retrieval/LLM calls. Model Ridge alpha10/lsqr,tol1e-4,
+epsilonNone,feature order14233,technical41,bank/scaler/vocab/IDF и коэффициенты
+Stage4.1 воспроизведены. Pipeline mismatch/NaN/Inf/imputation не обнаружены.
+Train maximum23words/142chars/45BGEtokens;Fresh minima43/268/62:все203вышеTrainmax.
+Основной shift:special,tokens,chars,words,dots,numbers; references/bins толькоTrain.
+Mean|individual contribution|:words5.047,special4.776,chars3.789,tokens2.164.
+Полные absolute203×4×14233 и relative-to-Fixed203×3×14233 arrays float64
+восстанавливают raw predictions точно. Большие signed contributions компенсируются;
+это арифметика модели,не causal semantic importance.
+
+Подтверждены raw range[-17.830764;49.930728],195extremequeries/599out-of-range
+values. Max ties до clipping0,после133,all1=52/all0=42. BM25routes184:132при
+tied maximum,52unique. Raw-argmax route-only replay меняет35,24orderreplays —
+до133routes; никакой оценки/выбора по retrieval quality и изменения старых routes.
+Median nearest Train cosine.777477(Train,self-excluded)/.508244(Fresh); structural
+RMS.700/42.895. Все203выше обоихTrainp95,но within-Fresh tie/BM25association
+со structural RMS слаба(.060/.068); OOD flag не обосновывает полезный fallback.
+
+Duplicate audit49514raw/49505unique:8identicalfullcopies+1text-order variant,
+metadata identical;9898chars/same line multiset,перемещён stream-description block.
+Содержательное противоречие не установлено. Exact text-version provenance blocker
+зарегистрирован отдельно;3nativejudgments/1query,0Top50occurrences затронутогоID.
+Корпус/qrels/Stage4.2B не исправлены/не пересчитаны; косвенный ranking effect не
+оценивался. Разрешение версии или rescore требует отдельного решения.
+
+270tests passed101.33s,6oldsklearnFutureWarnings;10targeted final tests passed7.73s.
+Independent16320prediction/tiechecks,full decompositions,Train-only references,
+blocked-fit verification,ASTno-fit,15byte-exact replay files,18043previous SHA
+unchanged. Rufflint120/defaultformat122files passed.9reports+9PNG300dpi/9SVG,
+CSV/NPZ/195extremeJSON,source snapshots,run/verification/completion manifests в
+artifacts/stage4_3_1/. Reproduction:docs/routing/STAGE4_3_1.md.
+
+Stage4.3.2 только проект:A Robust Ridge→D OOD abstention→B nonlinear→C headroom.
+Минимально предложен A2configs+baselines,Train-only5outer×3inner groupCV/≤47fits;
+расширение≤8configs отдельно freeze. Прежние+.02/positiveCI/p95≤1.2×Fixed
+не ослаблены. Никаких кандидатов не реализовано/не обучено. HOLD сохранён.
+STOP после4.3.1; Stage4.3.2 требует отдельной авторизации. Нет Test/Audit/Calibration
+judgments,другихFreshdomains,Productionannotation/LLM/API/LMStudio/retrieval/push.
+
+### 2026-12-29 — Stage4.3.2A: Robust Ridge Train-only nested CV завершён
+
+До fit зарегистрированы протокол, exact transformations, memberships3061/505groups,
+5outer×3inner,alpha1/10,utility1SEselection,D1p95/p99→Fixed,90multioutputfitbudget,
+bootstrap2000/Holm7primary+6rawsecondary. Все scaler/TFIDF/winsor/robust/OOD
+references только соответствующий foldTrain. A0 новый fold-specific контроль;
+старый frozen Primary unchanged. Actual90fits,24textbanks,54technicaltransforms;
+прогнозы fullTrain не использованы как OOF. Оба финальных технических исключения
+сохранены: пустой heldout transform и CLI pickle class path. Additive finish
+не меняет метод/OOF;87checkpointfits повторно не обучались,добавлены3finalfits.
+
+Fixed nDCG5=.780530;A0=.776506;A1=.777180;A2=.778346;D1=.777971.
+Oracle=.855267,Gap=.074737. A2−A0=.001840,CI[-.001024,.004777];A2−Fixed=−.002184.
+Все robust-primary CI кA0/Fixed включают0;+.02не достигнут;отрицательный результат
+по utility,не доказательство абсолютного отсутствия эффекта. A0createdties22,
+A1/A2по2;out-of-range values.923%→.327%/.261%. A2harmful109vs124A0,ноbeneficial
+97vs112,missed440vs425. D1abstention154(5.031%),33changed:6better10worse17neutral;
+fallback vsownbase Δ−.0000228. Raw ablation не улучшает utility.
+Final innerselection:alpha10обеихсемейств,D1A2,p95;внешнейоценкинет.
+
+282tests passed94.25s(6oldsklearnFutureWarnings),14finaltargeted7.70s;
+Rufflint120/defaultformat pass. Independent90models/281612scalarpredictions,
+9183outerpredictions,24Train-onlyIDFbanks,6innerselections,7pairedCI reproduced;
+fit blocked duringverification;18399priorSHA unchanged.9reports,6PNG300dpi+6SVG,
+OOF CSV/NPZ,models/configs/fold/hash/statistics/source snapshots/verification/
+completion вartifacts/stage4_3_2a. Инструкции:docs/routing/STAGE4_3_2A.md.
+HOLD сохранён,duplicateIDprovenanceblockeropen,onlinep95неизмерен. NoValidation/
+FreshStackevaluation/Test/Audit/Calibration/newretrieval/API/LLM/annotation/fine-tune/
+nonlinearresearchfit/gitpush. Следующий этаптолькопроект;STOPпосле4.3.2A.
+
+### 2026-12-29 — Stage4.3.2B завершён: nonlinear advantage / benefit-risk
+
+До fit зарегистрированы два семейства,1065features A2technical41+BGE1024 безTFIDF,
+B1HistGradientBoosting depth3/5,max_iter100,maxbins63;C1logistic alpha1/10,
+foldTrain classconditional gain/loss,missingclasses handled. Threshold0/.01/.02/.05;
+точные4.3.2Afolds3061/505groups,5outer×3inner,1SE/safety innerselection,
+pairedbootstrap2000/Holmfamily6. Сохранены84bundles/252headcheckpoints,12600boosting
+stages,24matchedoldpreprocessors,0newpreprocessfits/0controlrefits. Worker105.634s,
+warnings0. FullTrain innerselectedB1depth3/.05,C1alpha10/.05;внешнейоценкинет.
+
+Fixed.780530,B1.781960(Δ+.001430,CI[-.000840,.003521]),C1.780403(Δ−.000126).
+B1−A0+.005454,unadjustedCI[.000754,.010190],ноHolmp.114589. Нетpractical+.02
+иfamilywise superiority. B160switches:22benefit10harm28neutral;loss53.62%grossgain,
+515/537missed,recoveredGap1.913%. C1только6switches:1benefit2harm3neutral,
+536missed,3055noswitch. Brier.551208vsprior.560517неозначаетполезнуюадаптацию.
+HeadroomAUC.558/.570,AP.231/.236vsbaseprevalence.175. Allzero225 retained;
+12B1/2C1neutral switches. CountsнеизменныприnearTie.005/.01/.02;при.05
+headroom532,missed510/531;qualitymeansнеизменны. Типы/длины/ties/ошибкиmagnitude
+вCSVиотчётах,безposthocretuning;representation отличаетсяотRidgecontrols,
+неприписыватьрезультаттольконелинейности/недоказыватьабсолютныйquery-onlyпотолок.
+
+295tests passed98.48s(6oldsklearnFutureWarnings),13finaltargeted8.52s,Ruffpasses.
+Independent252heads/202026scalarpredictions/C1probabilities,12innerselections,
+6bootstrap/signflip/Holm,180reliabilitybins/24foldpreprocessrefs,22byte-exact
+reports/tables replay;18847previousfilesunchanged.8reports,7PNG300dpi+7SVG,
+NPZ/CSV/models/configs/folds/source/model/outputSHA/verification/completion в
+artifacts/stage4_3_2b. Инструкции:docs/routing/STAGE4_3_2B.md.
+HOLDиFS-TEXT-VERSION-PROVENANCE-001сохранены,onlinep95неизмерен. NoValidation/
+FreshStack/reserved/Test/Audit/Calibrationevaluation/newretrieval/probe/LLM/expert
+annotation/BGEfine-tune/poolchange/gitpush. STOPпосле4.3.2B;query-onlysearchне
+продолжатьавтоматически. Следующиеprobe/cost-aware/expertvalidation/negative-result
+направления — толькоproposal,каждоетребуетотдельногосогласования.
+
+### 2026-12-29 — Stage4.3.3 Retrieval Probe Feasibility завершён
+
+Registered beforefeaturequality/fit: Train3061/505groups,exactoldnestedfolds,
+probe38fromactualarchivedBM25/Dense/RRFTop10, noqrel/anchor/ID/metrics/rerankfeatures.
+Overlap20неимеется/неимитируется,retained10неполноечислокандидатов;poolparent50/
+RRF60сохранён. Одинformat-onlysourceamendmentдоfirstextraction/fit ссохранением
+исходнойрегистрации/кода;метод/searchspaceнетронут. P0B1OOFиз4.3.2B,0refits;
+P1probe38/P2query1065+probe38,depth3/5×threshold0/.01/.02/.05,1SE/safetyinneronly.
+252newheadfits/25200stages,24matchedpreprocessrefs/0newpreprocessfit. Worker94.086s.
+No newretrieval/encoder/reranker/LLM. FullTrainP1/P2depth3,.05,notdeployed/evaluated.
+
+P0.781960,P1.780591,P2.784281. P2−Fixed+.003752,CI[.001577,.006335],Holmp.0040;
+P2−P0+.002322,CI[-.000210,.005153],Holmp.2553. Дополнительнаяutilityкquery-only
+неустановлена,+.02недостигнут;exploratorypositivevsFixedнеconfirmatoryclaim.
+P2:44benefit18harm89neutral,493/537missed,recoveredGap5.02%,loss38.07%gain.
+HeadroomAUC/AP хужеP0,необъявлятьinformationceiling. Secondary2strategyOracleGap
+.048253CI[.042853,.054310],367RRFwins1845ties849losses;theoreticalskip2212
+incl225allzeroнеэкспертнаяэквивалентность/экономия. R2ΔFixed+.002755,secondary
+Holmp.0024,93rerankskips,безотдельногобинарногоподбора/fit. DAGоплачиваетBM25/
+Dense/RRFдажеприисходеBM25,queryembeddingодноспереиспользованием;onlinep95неизмерен.
+
+305tests99.04s(6oldFutureWarnings),8targeted6.33s,Ruffpasses. Independent116318
+probevalues,252models/202026predictions,12innerselections/6pairedtests,20byteexact
+reports/tables replay;19585previousSHAunchanged.10reports,6PNG300dpi+6SVG,
+probe/OOFNPY-NPZ/CSV/folds/models/source/config/outputSHA/verification/completion
+вartifacts/stage4_3_3. Инструкции:docs/routing/STAGE4_3_3.md.
+HOLD/FS-TEXT-VERSION-PROVENANCE-001сохранены. НетValidation/FreshStack/reserved/
+Test/Audit/Calibration/LLM/новойразметки/новогоretrieval/BGEfine-tune/gitpush.
+STOPпосле4.3.3;cost-aware/E2E/expertstudyтолькоproposal,отдельноесогласование.
+
+### 2026-12-29 — Stage 4.4A завершён: quality–efficiency feasibility
+
+До real retrieval зарегистрированы H2 отдельно от неизменной H1, Train300 seed42,
+20 disjoint warm-up, exact3600 schedule, hardware/config/index/source hashes,
+3repeats/single-query/pairbatch1, paired source-component bootstrap2000 и бюджеты.
+Только Train3061 и существующая Source Anchor matrix; нет fit/LLM/external splits.
+RTX3060Laptop6GiB, Ryzen7 5800H, CUDA13.2/PyTorch2.16/FP16, CPUthreads4.
+
+3600/3600 основных выполнений,0retrieval failures. Initial worker остановился на
+1234 из-за strict RRF score mismatch. Пользователь явно разрешил продолжение с
+журналом/карантином; additive continuation выполнил2366, без повторов сохранённых.
+Две сессии =>160warm-up; отдельный diagnostic80; итого3840pipeline executions.
+9deviations/2queries:6RRFscore-only,3Denseorder. Идентичные corpustexts/vectors,
+float32near-ties и RRF propagation; точный низкоуровневый источник старого1ULP
+не доказан. Все300 сохранены для latency; matched quality–latency/replay только
+строгий298subset. Исходные registration/source/worker/logs/observations сохранены.
+Никакие старые rankings/quality не исправлялись; pool/precision/params неизменны.
+
+Mean/p50/p95ms: BM25 19.500/14.203/22.230; Dense26.668/21.655/24.472;
+RRF47.537/35.771/239.689; Rerank972.657/956.531/1205.135. RRF mean20.46x быстрее
+Fixed; paired mean ratio .048874 CI[.045611,.052316]; p95ratio.198890
+CI[.038800,.209297], tail-sensitive. Separate rerank inclusive987.255ms,
+GPUforward914.972ms,tokenization60.120ms. No adaptive online/energy/throughput claim.
+
+FullTrain rerank849better/1845ties/367worse; all225allzero retained.
+BinaryOracle.828782 vsFixed.780530,Gap.048253 CI[.042853,.054310]. Exactunitcall
+Oracle budgets0/.1/.25/.5/.75/.9/1 =>calls0/306/765/849/849/849/849,
+quality.692418/.767257/.825660/.828782/.828782/.828782/.828782.
+Epsilon0/.005/.01/.02 =>mincalls388/357/327/266; theoreticalsaving87.32/88.34/
+89.32/91.31%, not measured policy savings/non-inferiority. Random-at388expected
+quality.703587. Fixed Pareto on matched298: Dense dominated byBM25; other3not.
+Lagrangian fullpool frontier explicitly approximate/estimated; post-probe common
+work must still be paid. Recommend separately scoped adaptive reranking, not fit.
+
+316tests passed99.73s(6existing sklearnFutureWarnings);11targeted pass1.03s;
+Rufflint/defaultformat150files pass. Independent59721qualityscalarchecks,
+44800latencychecks pluspairedCI reconstruction;34byte-exact reports/table replay;
+20279priorfiles andStage3registered hashes unchanged.13reports,9PNG300dpi+9SVG,
+CSV/JSON/NPY-NPZ,hardware/sample/session/source/checks/verification/completion.
+One initial replay caught a report-text update during verification; numerical
+checks passed; reports regenerated and final34file replay passed. No reretrieval.
+See docs/routing/STAGE4_4A.md and artifacts/stage4_4a/STAGE_4_4A_SUMMARY.md.
+H1 unchanged, H2 not confirmed; HOLD/FS-TEXT-VERSION-PROVENANCE-001 preserved.
+STOP after4.4A. No4.4B/newrouter/Validation/FreshStack/Test/Audit/Calibration/LLM/
+annotation/poolchange/fine-tuning/push without separate authorization.
+
+### 2026-12-29 — Stage4.4B завершён с отрицательным gate; научные материалы готовы
+
+Новое явное задание разрешило Train-only RAAR и условный переход4.4C, подготовку
+4.5 и материалы5.1/5.2. Stage4.4A проверен по113outputSHA; не перезапускался.
+До scientific fit зарегистрированы docs/thesis/PROTOCOL_SHORT.md/PROTOCOL_FULL.md,
+конечная schema A1065/B38/C1103, точные прежние5outer×3inner folds3061/505groups,
+бюджет396model fits/72scalers,PrimaryC formal inner selector и gate. Доступных
+архивныхTop10 достаточно:0newretrieval/encoder/reranker/LLM calls. SourceAnchor
+weak labels,225allzero retained.24oldA2transforms reused толькоmatchedfitIDs.
+
+LogisticC.1/1,Ridgealpha1/10/100,Histdepth3/5×100iterations; seveninnerquantile
+operatingpoints,innerδ>=-.01/saving>=.30/worstfoldδ>=-.03,иначеAlwaysRUN.
+Actual396fits/72scalers завершены65.080sCPUwall.108Cdeprecationwarnings сохранены;
+convergencewarnings0. Не расширяли пространство/пороги послеOOF.
+A/B/heuristic—allFixed;C nDCG5=.775218,Fixed=.780530,δ=-.005312,
+paired95%CI[-.009290,-.001454],Holmfamily5p=.064994. C2459calls/602skips,
+saving19.6678%CI[16.6273%,22.6700%],ниже30%;триouterfoldsAlwaysRUN,нетmin15%
+savingнакаждомfold. GateFAIL. FinalinnerнаfullTrainтакжеAlwaysRUN/M2alpha10.
+Новыеonlinepipeline/benchmark4.4Cнеинициированы;adaptive latency/overhead/
+throughput/resource saving NOT_MEASURED. Calls/pairsOOFтолькопрокси,неGPUэкономия.
+FrozenPrimaryhistoricfullTrain.814843explicitin-sample;A0OOF.776506отдельныйконтроль.
+
+330fulltests passed99.31s(6existingwarnings),14targeted1.21s;Rufflint/defaultformat
+156filespassed. Independent396models/330588heldoutpredictions/105888scalerreferences/
+116318probevalues/18innerselections/9183OOFactions/64281operatingactions/
+32000bootstrapvaluesverified;20402previousfilesunchanged. No-fit/no-retrieval
+replay34reports/tablesbyteexact. АналитическаяFPправкаnp.whereубрала1ULPложные
+AlwaysRUNgrossgains;sourcefit/threshold/modelparameters/OOFroutesнеизменны.
+
+Подготовлены13русскихdocs/thesisдокументов,включаядо-fitпротоколы,short/fullresults,
+шестьтекстовдляВКР,FIGURES_INDEX,finalevaluationproposalиeditorialamendment.
+Исходныепротоколыпослеfitнепереписаны.16PNG300dpi+16SVGсCSV/JSONданными;
+историческиеfixedtimings4.4A300отдельноотновогоTrain3061quality. Синтезразделяет
+Pilot200,Calibration25historicalreports,Validation745historicalreports,Fresh203
+historicalreportsиTrain3061;rawreservedjudgmentsнеоткрывались.
+
+Stage4.4B NEGATIVE_RESULT;4.4C BLOCKED_BY_GATE;4.5preparationCOMPLETED,independent
+executionAWAITING_AUTHORIZATION,кандидатREJECTED_BY_DEVELOPMENT_GATE.
+См.docs/routing/STAGE4_4B.md,STAGE4_4C.md,STAGE4_5.md;artifacts/stage4_4b/,
+stage4_4c/,stage4_5/,thesis/. H1unchanged,H2неподтверждена,HOLD/provenanceblocker
+сохранены. STOP:нетновогобюджета/fit/retrieval/LLM/разметки/Validation/FreshStack/
+Test/Audit/Calibration/Production/pushбезновогоявногорешения.
+
+### 2026-12-29 — Stage4.6A/B зарегистрирован и выполняется
+
+Новое задание разрешило depth0/5/10/20/50 на Train3061, раскрытых Validation745
+и FreshStack203, без нового router fit. Frozen protocols находятся в docs/depth/;
+registration и samples — artifacts/stage4_6/plans/. Inventory: Dataset A имеет
+только Top10 => разрешён минимальный full50 replay3806; FreshStack203 имеет полные
+Top50, conflicting duplicateID не встречается, прежний provenance blocker открыт.
+
+Первый worker остановился после87Train+5Validation points на …00105: RRF rank10
+имеет другой ID/text; все8endpointmetrics совпали, rerank50 Top10IDs/scores exact.
+По отдельному явному решению пользователя зарегистрирована additive поправка:
+логировать ID/score deviations при совпадении всех8metrics, без исключений/повторов;
+metric mismatch по-прежнему STOP. depth46_resume выполняется, исходный worker/
+protocol/source SHA сохранены. Проверять status.json и logs/continuation.log;
+не запускать duplicate. Main4500 timing и batchcontrol идут после quality replay.
+
+Первый полный suite344passed100.68s; после additive checker16targeted passed.97s.
+21916previousfiles unchanged; registered inputs19 verified,60actual prefix sample
+checks passed. Это не завершённый научный результат/не GO. Новые labels/LLM/Test/
+Audit/Calibration/Production/newmodels/fine-tuning/push отсутствуют, HOLD сохранён.
+
+### 2026-12-30 — Stage4.6A/B завершён: depth feasibility GO, не обученный controller
+
+См.docs/depth/ORACLE_DEPTH_RESULTS_SHORT.md и docs/routing/STAGE4_6.md.
+3806full50qualityreplays/203archivalFSreconstructions,80actualprefixchecks.
+4500main+100warmup+240batchcontrol,0executionfailure/0OOM; all300owncontracts
+совместимы поcandidateorder/RRF/prefixscores/Top10, безcohortизменений.
+Approvedamendment сохранён отдельно, историческиеoutputs/source/protocolimmutable.
+Batch1retained:4/8/16meancontrol1315/1433/1459ms vs1122ms и60scoredeviations
+каждый; rankdeviations6/3/3. No extra4500same-batch repetitions.
+
+Train nDCG5 depths0/5/10/20/50=.692418/.734183/.764003/.776163/.780530.
+Train-selected Fixed20retention99.4405%,60%pair saving. OwnTrain300mean487.308
+vs1179.660msFixed50,58.6908%savingCI[58.2901%,59.0855%];p95631.360/1440.208.
+DepthOracle.838100,Gap.057570CI[.051765,.063807]; exactperquery8410pairs,
+94.5051%saving,45queriesrequire50. Meanquality0loss2925pairs/98.0889%saving;
+99%target2600pairs/98.3012%saving,38.3012ppadditionalvsFixed20. Meanconstraints
+harm359/420queries respectively while compensatinggains: notperquerysafety.
+Val20retention99.0562%,13require50. FS0=.227914>FS50=.147045;99%costOracle0pairs
+is alreadyachievedbyfixedRRF, not proofadaptiveoptimizationneededthere.
+GOmainregistered feasibilityonly; noNI/learnability/H2confirmation or4.6Cexecution.
+
+348fulltests passed100.41s(6existingwarnings);18targeted2.72s;Rufflint170formatpass.
+Independent160360metricvalues/128288allocations/40069DPstates/4500timingcells;
+200450candidate-text/4009queryhashes,21916previousfilesunchanged.14requested
+reports/protocols+diagnostic;15PNG300dpi+15SVG,DPproof/trace,bootstraparrays,
+rawmeasuredresources/MILPbounds/executionaccounting/completionseal.8646fullpipeline
+executions+80directprefixcalls,282200successfullyscoredpairs. Firstsessionfull
+hardwarecapturecontentnotarchivedbeforestartupoverwrite;SHA/runtimepreserved,
+no timingcellranthere;continuationfullcapturecoversallmeasuredtimings (documented).
+HOLD/H1/provenanceblocker unchanged; nofit/newlabels/LLM/Test/Audit/Calibration/
+Production/newmodels/fine-tuning/gitpush. STOPafter4.6A/B;nextstage separatelyauthorized.

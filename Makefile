@@ -213,3 +213,40 @@ annotation-ui:
 annotation-agreement:
 	@test -n "$(HUMAN_EXPORT)" -a -n "$(LLM_EXPORT)" || (echo "Set HUMAN_EXPORT and LLM_EXPORT to independent real exports" >&2; exit 2)
 	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation32 compare --human "$(HUMAN_EXPORT)" --llm "$(LLM_EXPORT)" --output "$(AGREEMENT_OUTPUT)"
+
+# Sequential Multi-LLM Judge calibration (no model downloads or auto-switching).
+JUDGE ?= gemma
+JUDGE_RESUME ?=
+JUDGES_CONFIG ?= configs/annotation32/judges.yaml
+
+.PHONY: judge-check judge-smoke judge-calibration judge-agreement judge-disagreements judge-review-sample
+judge-check:
+	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation32.judges check --judge "$(JUDGE)" --config "$(JUDGES_CONFIG)"
+
+judge-smoke:
+	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation32.judges smoke --judge "$(JUDGE)" --config "$(JUDGES_CONFIG)" $(if $(JUDGE_RESUME),--resume "$(JUDGE_RESUME)",)
+
+judge-calibration:
+	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation32.judges calibration --judge "$(JUDGE)" --config "$(JUDGES_CONFIG)" $(if $(JUDGE_RESUME),--resume "$(JUDGE_RESUME)",)
+
+judge-agreement:
+	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation32.judges agreement --config "$(JUDGES_CONFIG)"
+
+judge-disagreements:
+	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation32.judges disagreements --config "$(JUDGES_CONFIG)"
+
+judge-review-sample:
+	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation32.judges review-sample --config "$(JUDGES_CONFIG)"
+
+# Matched Extended-Gemma ten-pair smoke and offline provisional consensus only.
+CONSENSUS_JUDGE ?= qwen25
+CONSENSUS_RESUME ?=
+.PHONY: consensus-prepare consensus-smoke consensus-report
+consensus-prepare:
+	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation32.consensus_smoke prepare
+
+consensus-smoke:
+	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation32.consensus_smoke run --judge "$(CONSENSUS_JUDGE)" $(if $(CONSENSUS_RESUME),--resume "$(CONSENSUS_RESUME)",)
+
+consensus-report:
+	$(ANNOTATION_PYTHON) -m adaptive_rag.annotation32.consensus_report

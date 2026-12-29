@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-12-27T19:10:43.577595+03:00",
+  "status": "passed",
+  "protected_files_verified": 290,
+  "original_sources": {
+    "stage3_plan_sha256": "01a21978d27ef5237d62007a7a00929dcc47524536c481aac90d54fd242e1e86",
+    "stage31_manifest_sha256": "c0a9c3f5640c8f05092441754d3946d08d0178a21643646abe5ce5be34d8b78e",
+    "source_revision": "f8194207544316e1db44ce1f0e81e5cf34a8055b",
+    "raw_files": 4,
+    "prepared_outputs": 25,
+    "stage3_outputs": 16,
+    "stage31_pairs": 2027
+  },
+  "registered_smoke_verified": true,
+  "tests_passed": 13,
+  "test_seconds": 9.92,
+  "full_calibration_started": false,
+  "individual_judgments_disclosed": false,
+  "env_unchanged": true,
+  "runtime_code_unchanged": true,
+  "audit_opened": false,
+  "production": false,
+  "test_access": false,
+  "oracle": false,
+  "final_checked_at": "2026-12-27T19:11:25.470101+03:00",
+  "agreement_command_status": "awaiting_judges",
+  "full_calibration_directory_absent": true,
+  "files_sha256": {
+    "docs/annotation/qwen38/TEST_RESULTS.txt": "f3354afa566a3b0cd89bda34d3440840ad290b8bee74d38a2051b717f43ca81f",
+    "docs/annotation/qwen38/TECHNICAL_RESULTS.json": "ddcbebdba304889372cf019b8621edd5d75517df4bda1d8ebfe74e4412f6a4cb",
+    "docs/annotation/qwen38/REPORT.md": "f95eeb2e01aeab57f7a1100380420867eee4a7fd0d1876d9eba0df903f34546e",
+    "docs/annotation/qwen38/PRECHECKS.json": "b5f428b4850c0d0e725a11ed7d2b1d867b59de0e3c728e19435514f7487b1d8c",
+    "docs/annotation/qwen38/README.md": "8f58e78eda1f6caabe49425ba799e3c17abd422a43a1509482572397bf16f839",
+    "docs/annotation/qwen38/METHOD_MANIFEST.json": "598db2435bbd8c90bfa3a37ca410ad78535f835e3b64dc40a51faaffcd6fde0d",
+    "configs/annotation32/judges_qwen38.yaml": "70b2981f9f2a063ffec9560eb041d766b63215e4f6b79e5e6a163bede6123def"
+  }
+}

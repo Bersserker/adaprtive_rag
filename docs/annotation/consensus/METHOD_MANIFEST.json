@@ -1,0 +1,46 @@
+{
+  "recorded_at": "2026-12-27T20:05:22.102787+03:00",
+  "scope": "authorized matched ten-pair smoke + offline provisional consensus",
+  "actual_roles": {
+    "A": "google/gemma-4-e4b",
+    "B": "qwen2.5-7b-instruct",
+    "C": "qwen/qwen3.8-27b"
+  },
+  "arbiter_amendment": {
+    "recorded_at": "2026-12-27T19:53:34.655777+03:00",
+    "user_clarified_model": "qwen/qwen3.8-27b",
+    "previous_draft": "Qwen3-8B unavailable",
+    "internal_judge_id": "qwen3",
+    "thinking": "operator previously disabled for exact model; observe metadata",
+    "B_run_retained_original_config_snapshot": true
+  },
+  "selection_path": "artifacts/annotation/stage32_consensus/selection.json",
+  "selection_sha256": "0fdc829ef48767dc0d43bd4b5aef86cc866524dd343d7a06c897b03dc3f800bd",
+  "final_analysis": "artifacts/annotation/stage32_consensus/analysis/4200fcafc3d5",
+  "policy_version": "consensus-user-rules-v2",
+  "config_sha256": "a80f9583bfc3394089005bd71202d25dfe05d2bb17f2f18d4edac8330a865a76",
+  "code_revision": "43f95fc1bff7b23d4d3526c22c68e94bafa2868a",
+  "working_code_sha256": {
+    "src/adaptive_rag/annotation32/consensus_report.py": "f3b62c9bfdc604b6d49696e47061c68d21cfcfcd8c607ea56cf91108055dbd00",
+    "src/adaptive_rag/annotation32/consensus.py": "4c3fa0919a117b491d16575781f7c5494a9eedd679c4f53f1d674b8710995046",
+    "src/adaptive_rag/annotation32/consensus_smoke.py": "7ad8e7fd66762196e34a41ce4151cc3cacf5e6ec7938b1b108fffdca41df24a4"
+  },
+  "generation_parameters": {
+    "temperature": 0,
+    "max_tokens": 512,
+    "concurrency": 1,
+    "timeout": 120,
+    "max_retries": 3
+  },
+  "source_run_plans": {
+    "artifacts/annotation/stage32_consensus/qwen25/smoke-587aec9bec45/plan.json": "dcf94205abb134a20997b8b89990375a54517a908d8416144850be6da55305b6",
+    "artifacts/annotation/stage32_consensus/qwen3/smoke-6bdfdff737b6/plan.json": "323ad7c1b8016c2bf5fe7d5270730882f34bbef9c0c6dc5cc3a37307f7c83d5b",
+    "artifacts/annotation/stage32_consensus/qwen3/smoke-1c831634c15b/plan.json": "4fe5ad37c984f634c60cc9c12e5cd17390f1c44e4864e80708bc571f97fdee50",
+    "artifacts/annotation/stage32_consensus/arbiter_diagnostic/one-bab93768695c/plan.json": "f40cf9fb51603ca6b5aa8b2da57db5a372d4a6736ee82b391727da685a3af986"
+  },
+  "full_calibration": false,
+  "audit_used": false,
+  "production": false,
+  "test_access": false,
+  "oracle": false
+}

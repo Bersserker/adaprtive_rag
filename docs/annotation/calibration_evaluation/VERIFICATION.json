@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-12-28T20:33:43.428170+03:00",
+  "original_sources": {
+    "stage3_plan_sha256": "01a21978d27ef5237d62007a7a00929dcc47524536c481aac90d54fd242e1e86",
+    "stage31_manifest_sha256": "c0a9c3f5640c8f05092441754d3946d08d0178a21643646abe5ce5be34d8b78e",
+    "source_revision": "f8194207544316e1db44ce1f0e81e5cf34a8055b",
+    "raw_files": 4,
+    "prepared_outputs": 25,
+    "stage3_outputs": 16,
+    "stage31_pairs": 2027
+  },
+  "evaluation": {
+    "source_files_verified": 1726,
+    "originals_unchanged": true,
+    "completed_at": "2026-12-28T20:29:44.673283+03:00",
+    "human_export_sha256": "2eb760ba83dcb1f9b6a0d88f2ca0a12fa5e8ec05a5bac543f18fecb08bff11b1"
+  },
+  "tests_passed": 45,
+  "tests_seconds": 1.6,
+  "full_suite_rerun": false,
+  "ruff": "passed",
+  "audit_opened": false,
+  "generation_calls": 0,
+  "report_sha256": "83bb27fcf052a853840a09aa7c6b3f5ff3532ada53df01c49cc0d088802242bd",
+  "exact_metric_replay": true,
+  "audit_locked": true,
+  "final_artifact_hashes_sha256": "7ef724c0fdfb98543ed477fb9493e05b77d2e6d1568b64b8433c25f44a673c2c"
+}

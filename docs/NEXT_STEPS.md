@@ -40,3 +40,47 @@ human/LLM calibration252 и сравнение, если для этого ес�
 stage4/router и test не разрешены. При отсутствии human/API не выдумывай метрики.
 Сохраняй новый отчёт отдельно от3/3.1. История предыдущего чата не требуется.
 ```
+
+## Latest decision boundary — after completed Stage 4.4A (2026-12-29)
+
+The earlier annotation/migration prompts above are historical, not current
+permission to run them. Stage 4.4A is complete; see docs/routing/STAGE4_4A.md.
+No automatic next experiment. Stage4.4B adaptive-reranking development requires
+separate user authorization and a small frozen Train-only CV/model/threshold
+budget. Before independent H2 evaluation, justify and freeze a quality-loss margin,
+actual latency/call-reduction targets and an independent evidence/split protocol.
+Do not relaunch completed fixed benchmark, fit routers, open Validation/FreshStack/
+Test/Audit/Calibration, call LLM/LMStudio, annotate Production, or git push on the
+basis of the Oracle reserve. H1, HOLD and FreshStack provenance blocker remain.
+
+## Latest boundary — after Stage4.4B / materials5.1–5.2 (2026-12-29)
+
+RAAR development gate failed. The earlier conditional Stage4.4C permission does
+not allow launching its benchmark now; no automatic new model/threshold search.
+FullTrain policy is AlwaysRUN, not an eligible efficiency candidate. See
+RESULTS_SHORT/FULL and FINAL_EVALUATION_PROTOCOL under docs/thesis.
+Independent Test cannot be a routine approval of this rejected policy. A next
+scientific decision must first accept the bounded negative result or authorize
+an independently justified new method/data/protocol. Margin/evidence/power and
+any later Test opening require separate approval. No new retrieval, LLM, reserved
+evaluation, Production annotation or push is authorized by the completed work.
+
+### Текущая авторизованная работа: Stage4.6A/B
+
+Дождаться существующего depth46_resume и depth46_finish, проверить реальные
+completion/verification/logs и отчёты docs/depth. Не запускать duplicate/repeat
+готовых cells. При endpoint metric mismatch нужен отдельный user decision;
+согласованная поправка касается только ID/score differences при равных8metrics.
+По завершении остановиться сGO/NO-GO/INCONCLUSIVE. Controller training/4.6C и
+independent Test не разрешены, H1 неизменна, H2 не подтверждена заранее.
+
+### После завершения Stage4.6A/B (30.12.2026)
+
+ЗарегистрированныйfeasibilityGO означает достаточныйтеоретическийreserve
+наTrain, но неlearnability/NI/H2confirmation. Прочитать
+`docs/depth/STAGE4_6_NEXT_STEP_PROPOSAL.md`. Новый ограниченный controller study
+потребует отдельного решения пользователя, сFixed20 иvalidoptimizedFixed50
+comparators; не запускать4.6Cавтоматически. НаFreshStackFixed0ужеэкономичнее и
+качественнее50, поэтому не считатьего0pairOracleсвидетельствомнеобходимостиадаптации.
+Worker/finisherзавершены,повторыcompletedизмеренийне нужны. IndependentTest/
+Audit/Calibration/Production/HOLD иFSprovenanceblockerсохраняются.

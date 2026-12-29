@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-12-27T20:05:22.195378+03:00",
+  "status": "passed",
+  "original_sources": {
+    "stage3_plan_sha256": "01a21978d27ef5237d62007a7a00929dcc47524536c481aac90d54fd242e1e86",
+    "stage31_manifest_sha256": "c0a9c3f5640c8f05092441754d3946d08d0178a21643646abe5ce5be34d8b78e",
+    "source_revision": "f8194207544316e1db44ce1f0e81e5cf34a8055b",
+    "raw_files": 4,
+    "prepared_outputs": 25,
+    "stage3_outputs": 16,
+    "stage31_pairs": 2027
+  },
+  "protected_files_verified": 505,
+  "tests_passed": 212,
+  "test_seconds": 40.01,
+  "ruff_lint": "passed",
+  "ruff_format": "79files passed",
+  "env_unchanged": true,
+  "paired_same10verified": true,
+  "user_model_C_amendment_recorded": true,
+  "mass_calibration_started": false,
+  "human_store_used": false,
+  "audit_opened": false,
+  "production": false,
+  "test_access": false,
+  "oracle": false,
+  "report_files_sha256": {
+    "docs/annotation/consensus/TEST_RESULTS.txt": "ad0c25624eaf330c0039c68bd2be3d13ffc6df54d074a0377c0cbe80ea6704a2",
+    "docs/annotation/consensus/REPORT.md": "b97641ed9c178064769df97e4823285a84d98d8fc38bf0723ad7b8eb3f0f3590",
+    "docs/annotation/consensus/README.md": "6f890423221c3eaeacc5855a25b6807e4472bd0a136a802129a31cf560c9814c",
+    "docs/annotation/consensus/METHOD_MANIFEST.json": "bae82f664cfe288093716a61c3059e2270d61c07d9c35a6b64ee01f89c521a71"
+  },
+  "final_checked_at": "2026-12-27T20:06:35.791185+03:00"
+}

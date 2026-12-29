@@ -14,6 +14,7 @@ from adaptive_rag.annotation32.common import (
     load_items,
     progress,
 )
+from adaptive_rag.annotation32.rationale_templates import TEMPLATES, VERSION, choices, label
 from adaptive_rag.annotation32.workflow import audit_available
 from adaptive_rag.data.io import file_hash
 
@@ -22,8 +23,8 @@ st.title("Независимая ручная разметка — этап 3.2"
 package = Path(os.environ.get("ANNOTATION_PACKAGE", str(PACKAGE)))
 work = Path(os.environ.get("ANNOTATION_WORK", str(WORK)))
 initialize(package, work)
-choices = ["calibration"] + (["audit"] if audit_available(work) else [])
-subset = st.sidebar.selectbox("Выборка", choices)
+subsets = ["calibration"] + (["audit"] if audit_available(work) else [])
+subset = st.sidebar.selectbox("Выборка", subsets)
 st.sidebar.caption(
     "Audit закрыт до завершения калибровки и фиксации методики. Production недоступен."
 )
@@ -88,14 +89,67 @@ st.caption(
     "2 — существенная часть; 3 — прямой достаточный ответ."
 )
 edit = st.checkbox("Я намеренно исправляю свою сохранённую оценку", value=False) if old else True
-with st.form(f"{reviewer}-{subset}-{selected}-{old.get('revision', 0)}"):
-    grade = st.radio("Релевантность", [0, 1, 2, 3], index=old.get("relevance"), horizontal=True)
-    evidence = st.text_area(
-        "Evidence: точная цитата из целевого фрагмента", value=old.get("evidence", "")
-    )
-    rationale = st.text_area("Обоснование / комментарий", value=old.get("rationale", ""))
-    disputed = st.checkbox("Спорный случай", value=old.get("disputed", False))
-    submit = st.form_submit_button("Сохранить и перейти к следующей", disabled=not edit)
+# Per-item widget keys retain drafts across template/grade reruns without leaking
+# a previous item's rationale into the next task.
+base = f"{reviewer}-{subset}-{selected}-{old.get('revision', 0)}"
+rationale_key = base + "-rationale"
+
+
+def apply_template(template_key, target_key):
+    code = st.session_state[template_key]
+    if code is not None:
+        st.session_state[target_key] = TEMPLATES[code][2]
+
+
+def grade_changed(target_key, item_key):
+    # Clear a now-inapplicable untouched template, preserving custom draft text.
+    if st.session_state.get(target_key) in {row[2] for row in TEMPLATES.values()}:
+        st.session_state[target_key] = ""
+    for value in (None, 0, 1, 2, 3):
+        key = item_key + f"-template-{value}"
+        if key in st.session_state:
+            st.session_state[key] = None
+
+
+grade = st.radio(
+    "Релевантность",
+    [0, 1, 2, 3],
+    index=old.get("relevance"),
+    horizontal=True,
+    key=base + "-grade",
+    on_change=grade_changed,
+    args=(rationale_key, base),
+)
+options = choices(grade)
+previous_template = old.get("rationale_template_code")
+template_key = base + f"-template-{grade}"
+template = st.selectbox(
+    "Шаблон обоснования",
+    options,
+    format_func=label,
+    index=options.index(previous_template) if previous_template in options else 0,
+    key=template_key,
+    on_change=apply_template,
+    args=(template_key, rationale_key),
+    disabled=grade is None or not edit,
+)
+st.caption(
+    "Сначала выберите оценку, затем подходящий шаблон. Текст можно изменить или "
+    "дополнить конкретикой. Выбор шаблона не сохраняет оценку."
+)
+evidence = st.text_area(
+    "Evidence: точная цитата из целевого фрагмента",
+    value=old.get("evidence", ""),
+    key=base + "-evidence",
+)
+rationale = st.text_area(
+    "Обоснование / комментарий",
+    value=old.get("rationale", ""),
+    key=rationale_key,
+)
+disputed = st.checkbox("Спорный случай", value=old.get("disputed", False), key=base + "-disputed")
+submit = st.button("Сохранить и перейти к следующей", disabled=not edit, key=base + "-save")
+
 if submit:
     try:
         store.save(
@@ -107,6 +161,12 @@ if submit:
                 "rationale": rationale,
                 "disputed": disputed,
                 "workflow_version": "3.2-v1",
+                "ui_version": "human-templates-v1",
+                "rationale_template_code": template,
+                "rationale_template_version": VERSION if template else None,
+                "rationale_template_edited": rationale != TEMPLATES[template][2]
+                if template
+                else None,
                 "guidelines_sha256": file_hash(GUIDELINES),
             },
             old.get("revision", 0),
