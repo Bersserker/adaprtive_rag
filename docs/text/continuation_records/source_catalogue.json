@@ -1,0 +1,202 @@
+[
+  {
+    "reference_id": 1,
+    "record": "Lewis, P., et al. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS, 2020. https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html",
+    "proposed_use": "RAG architecture and the distinction between retrieval and generation.",
+    "verification": "Inherited from thesis/references.bib and research/bibliography_verification.md; not freshly fully audited in this writing task.",
+    "url": "https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html",
+    "checked_on": "inherited project verification log"
+  },
+  {
+    "reference_id": 2,
+    "record": "Robertson, S., and Zaragoza, H. The Probabilistic Relevance Framework: BM25 and Beyond. Foundations and Trends in Information Retrieval, 3(4), 333-389, 2009. https://doi.org/10.1561/1500000019",
+    "proposed_use": "Lexical retrieval and the BM25 baseline.",
+    "verification": "Inherited from thesis/references.bib and research/bibliography_verification.md; not freshly fully audited in this writing task.",
+    "url": "https://doi.org/10.1561/1500000019",
+    "checked_on": "inherited project verification log"
+  },
+  {
+    "reference_id": 3,
+    "record": "Karpukhin, V., et al. Dense Passage Retrieval for Open-Domain Question Answering. EMNLP, 6769-6781, 2020. https://aclanthology.org/2020.emnlp-main.550/",
+    "proposed_use": "Dense passage representations and query-encoding costs.",
+    "verification": "Inherited from thesis/references.bib and research/bibliography_verification.md; not freshly fully audited in this writing task.",
+    "url": "https://aclanthology.org/2020.emnlp-main.550/",
+    "checked_on": "inherited project verification log"
+  },
+  {
+    "reference_id": 4,
+    "record": "Cormack, G. V., Clarke, C. L. A., and Buettcher, S. Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods. SIGIR, 758-759, 2009. https://doi.org/10.1145/1571941.1572114",
+    "proposed_use": "Rank fusion and the RRF candidate contract.",
+    "verification": "Inherited from thesis/references.bib and research/bibliography_verification.md; not freshly fully audited in this writing task.",
+    "url": "https://doi.org/10.1145/1571941.1572114",
+    "checked_on": "inherited project verification log"
+  },
+  {
+    "reference_id": 5,
+    "record": "Gao, Y., et al. Retrieval-Augmented Generation for Large Language Models: A Survey. arXiv:2312.10997v5, 2024 revision. https://arxiv.org/abs/2312.10997v5",
+    "proposed_use": "RAG taxonomy and the broader system design space.",
+    "verification": "Inherited from thesis/references.bib and research/bibliography_verification.md; not freshly fully audited in this writing task.",
+    "url": "https://arxiv.org/abs/2312.10997v5",
+    "checked_on": "inherited project verification log"
+  },
+  {
+    "reference_id": 6,
+    "record": "Jeong, S., et al. Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity. NAACL-HLT, 7036-7050, 2024. https://aclanthology.org/2024.naacl-long.389/",
+    "proposed_use": "Complexity-based adaptation; compare action spaces explicitly.",
+    "verification": "Inherited from thesis/references.bib and research/bibliography_verification.md; not freshly fully audited in this writing task.",
+    "url": "https://aclanthology.org/2024.naacl-long.389/",
+    "checked_on": "inherited project verification log"
+  },
+  {
+    "reference_id": 7,
+    "record": "Asai, A., et al. Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection. ICLR, 2024. https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html",
+    "proposed_use": "Retrieval/reflection during generation; distinguish its intervention point.",
+    "verification": "Inherited from thesis/references.bib and research/bibliography_verification.md; not freshly fully audited in this writing task.",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html",
+    "checked_on": "inherited project verification log"
+  },
+  {
+    "reference_id": 8,
+    "record": "Liu, N. F., et al. Lost in the Middle: How Language Models Use Long Contexts. TACL, 12, 157-173, 2024. https://aclanthology.org/2024.tacl-1.9/",
+    "proposed_use": "Context-position sensitivity and separate answer-quality evaluation.",
+    "verification": "Inherited from thesis/references.bib and research/bibliography_verification.md; not freshly fully audited in this writing task.",
+    "url": "https://aclanthology.org/2024.tacl-1.9/",
+    "checked_on": "inherited project verification log"
+  },
+  {
+    "reference_id": 9,
+    "record": "Thakur, N., et al. BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models. NeurIPS Datasets and Benchmarks Track, 2021. https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/65b9eea6e1cc6bb9f0cd2a47751a186f-Abstract-round2.html",
+    "proposed_use": "Heterogeneous retrieval benchmarking and strong fixed baselines.",
+    "verification": "Inherited from thesis/references.bib and research/bibliography_verification.md; not freshly fully audited in this writing task.",
+    "url": "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/65b9eea6e1cc6bb9f0cd2a47751a186f-Abstract-round2.html",
+    "checked_on": "inherited project verification log"
+  },
+  {
+    "reference_id": 10,
+    "record": "Es, S., et al. RAGAs: Automated Evaluation of Retrieval Augmented Generation. EACL System Demonstrations, 150-158, 2024. https://aclanthology.org/2024.eacl-demo.16/",
+    "proposed_use": "Automated RAG assessment; do not substitute judge scores for expert qrels.",
+    "verification": "Inherited from thesis/references.bib and research/bibliography_verification.md; not freshly fully audited in this writing task.",
+    "url": "https://aclanthology.org/2024.eacl-demo.16/",
+    "checked_on": "inherited project verification log"
+  },
+  {
+    "reference_id": 11,
+    "record": "Posokhov, P., et al. Query-Adaptive Hybrid Search. Machine Learning and Knowledge Extraction, 8(4), Article 91, 2026. https://doi.org/10.3390/make8040091",
+    "proposed_use": "Query-adaptive hybrid fusion as close related work.",
+    "verification": "Inherited from thesis/references.bib and research/bibliography_verification.md; not freshly fully audited in this writing task. Existing log records incomplete numerical-table/reproduction checks.",
+    "url": "https://doi.org/10.3390/make8040091",
+    "checked_on": "inherited project verification log"
+  },
+  {
+    "reference_id": 12,
+    "record": "Lee, S., and Choi, M. TechDocRAG: Relation-Preserving Retrieval-Augmented Generation (RAG) for Technical Documents. AI, 7(5), Article 161, 2026. https://doi.org/10.3390/ai7050161",
+    "proposed_use": "Technical-document relations and evidence structure.",
+    "verification": "Inherited from thesis/references.bib and research/bibliography_verification.md; not freshly fully audited in this writing task. Existing log records incomplete numerical-table/reproduction checks.",
+    "url": "https://doi.org/10.3390/ai7050161",
+    "checked_on": "inherited project verification log"
+  },
+  {
+    "reference_id": 13,
+    "record": "Anand, N., et al. One Size Does Not Fit All! Dynamic Retriever and Generator Selection for RAG. arXiv:2609.17709v1, 2026. Research preprint. https://arxiv.org/abs/2609.17709v1",
+    "proposed_use": "Dynamic retriever-generator configurations as a broader action space.",
+    "verification": "Inherited from thesis/references.bib and research/bibliography_verification.md; not freshly fully audited in this writing task. Preprint status is retained; no peer-reviewed venue is inferred.",
+    "url": "https://arxiv.org/abs/2609.17709v1",
+    "checked_on": "inherited project verification log"
+  },
+  {
+    "reference_id": 14,
+    "record": "Nogueira, R., and Cho, K. Passage Re-ranking with BERT. arXiv:1901.04085, initially 2019; revised version 5, 2020. https://arxiv.org/abs/1901.04085v5",
+    "proposed_use": "Query-passage reranking background; the fixed scorer is not the new controller.",
+    "verification": "Metadata and abstract checked against the primary arXiv record; version5 is2020, initial submission2019.",
+    "url": "https://arxiv.org/abs/1901.04085v5",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "reference_id": 15,
+    "record": "Xin, J., Tang, R., Lee, J., Yu, Y., and Lin, J. DeeBERT: Dynamic Early Exiting for Accelerating BERT Inference. ACL, 2246-2251, 2020. https://aclanthology.org/2020.acl-main.204/",
+    "proposed_use": "Layer-level early exiting as a related conditional-computation idea.",
+    "verification": "Author list, title, venue, pages, DOI and abstract checked at ACL Anthology.",
+    "url": "https://aclanthology.org/2020.acl-main.204/",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "reference_id": 16,
+    "record": "Liu, W., Zhou, P., Wang, Z., Zhao, Z., Deng, H., and Ju, Q. FastBERT: a Self-distilling BERT with Adaptive Inference Time. ACL, 6035-6044, 2020. https://aclanthology.org/2020.acl-main.537/",
+    "proposed_use": "Adaptive inference with self-distillation; distinguish model depth from candidate depth.",
+    "verification": "Author list, title, venue, pages, DOI and abstract checked at ACL Anthology.",
+    "url": "https://aclanthology.org/2020.acl-main.537/",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "reference_id": 17,
+    "record": "Guo, C., Pleiss, G., Sun, Y., and Weinberger, K. Q. On Calibration of Modern Neural Networks. ICML, PMLR 70, 1321-1330, 2017. https://proceedings.mlr.press/v70/guo17a.html",
+    "proposed_use": "Probability calibration and the limits of interpreting raw confidence.",
+    "verification": "Metadata and abstract checked at the official PMLR record.",
+    "url": "https://proceedings.mlr.press/v70/guo17a.html",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "reference_id": 18,
+    "record": "Geifman, Y., and El-Yaniv, R. SelectiveNet: A Deep Neural Network with an Integrated Reject Option. ICML, PMLR 97, 2151-2159, 2019. https://proceedings.mlr.press/v97/geifman19a.html",
+    "proposed_use": "Risk-coverage and reject-option decisions; fallback is not automatically beneficial.",
+    "verification": "Metadata and abstract checked at the official PMLR record.",
+    "url": "https://proceedings.mlr.press/v97/geifman19a.html",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "reference_id": 19,
+    "record": "Varma, S., and Simon, R. Bias in Error Estimation When Using Cross-Validation for Model Selection. BMC Bioinformatics, 7, Article 91, 2006. https://doi.org/10.1186/1471-2105-7-91",
+    "proposed_use": "Separation of model selection from outer performance estimation.",
+    "verification": "Metadata, abstract, and the reported nested-design motivation checked at the publisher record.",
+    "url": "https://link.springer.com/article/10.1186/1471-2105-7-91",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "reference_id": 20,
+    "record": "Manning, C. D., Raghavan, P., and Schutze, H. Introduction to Information Retrieval. Cambridge University Press, 2008. https://nlp.stanford.edu/IR-book/information-retrieval-book.html",
+    "proposed_use": "Collection, indexing, ranking, and text-classification foundations.",
+    "verification": "Book identity and author-hosted online edition checked. This is not a full textbook audit.",
+    "url": "https://nlp.stanford.edu/IR-book/information-retrieval-book.html",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "reference_id": 21,
+    "record": "Jarvelin, K., and Kekalainen, J. Cumulated Gain-based Evaluation of IR Techniques. ACM Transactions on Information Systems, 20(4), 422-446, 2002. https://doi.org/10.1145/582415.582418",
+    "proposed_use": "Gain-based relevance evaluation and the origins of cumulative gain metrics.",
+    "verification": "Metadata checked against the authors' institutional publication record; publisher full-text access was unavailable.",
+    "url": "https://researchportal.tuni.fi/en/publications/cumulated-gain-based-evaluation-of-ir-techniques/",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "reference_id": 22,
+    "record": "Efron, B. Bootstrap Methods: Another Look at the Jackknife. The Annals of Statistics, 7(1), 1-26, 1979. https://doi.org/10.1214/aos/1176344552",
+    "proposed_use": "Bootstrap foundations; group-aware project design still needs explicit assumptions.",
+    "verification": "Original article reproduction title page confirms author, year, journal, volume and pages; the full primary-text audit remains open.",
+    "url": "https://blogs.helsinki.fi/bk-club/files/2012/05/Efron_Bootstrap_AS1979.pdf",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "reference_id": 23,
+    "record": "Holm, S. A Simple Sequentially Rejective Multiple Test Procedure. Scandinavian Journal of Statistics, 6(2), 65-70, 1979. https://www.jstor.org/stable/4615733",
+    "proposed_use": "Familywise error control across a declared comparison family.",
+    "verification": "Canonical JSTOR identity located; complete primary-text access was unavailable. Retain as a candidate requiring final metadata/full-text recheck.",
+    "url": "https://www.jstor.org/stable/4615733",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "reference_id": 24,
+    "record": "Graves, A. Adaptive Computation Time for Recurrent Neural Networks. arXiv:1603.08983, initially 2016; revised version 6, 2017. https://arxiv.org/abs/1603.08983v6",
+    "proposed_use": "Adaptive computation and stopping; no RNN modification is proposed in this thesis.",
+    "verification": "Author, title, version history and abstract checked at the primary arXiv record; version6 is2017.",
+    "url": "https://arxiv.org/abs/1603.08983v6",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "reference_id": 25,
+    "record": "Bates, S., Angelopoulos, A., Lei, L., Malik, J., and Jordan, M. I. Distribution-Free, Risk-Controlling Prediction Sets. arXiv:2101.02703v3, 2021. https://arxiv.org/abs/2101.02703v3",
+    "proposed_use": "Possible risk-control extension; assumptions and an approved independent fitting/assessment design would be necessary.",
+    "verification": "Authors, title, version3 identity and abstract checked at the primary arXiv record; cited as the pinned preprint, without assigning an unverified journal venue.",
+    "url": "https://arxiv.org/abs/2101.02703v3",
+    "checked_on": "2026-12-30"
+  }
+]

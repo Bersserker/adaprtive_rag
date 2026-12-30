@@ -1,0 +1,1239 @@
+{
+  "verified_at": "2026-12-30T21:37:13.638802+03:00",
+  "status": "PASS",
+  "language": "English",
+  "pages": {
+    "CHAPTERS_2_3_CONCLUSION_EN": 40,
+    "THESIS_WORKING_DRAFT_EN": 54,
+    "SOURCES_AND_READING_PLAN_EN": 10
+  },
+  "continuation_words": 13549,
+  "consolidated_words": 18349,
+  "source_records": 25,
+  "flowcharts": 8,
+  "deferred_items": 12,
+  "checks_count": 234,
+  "checks": [
+    {
+      "check": "exists CHAPTERS_2_3_CONCLUSION_EN.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exists CHAPTERS_2_3_CONCLUSION_EN.docx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exists CHAPTERS_2_3_CONCLUSION_EN.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ZIP integrity CHAPTERS_2_3_CONCLUSION_EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "CHAPTERS_2_3_CONCLUSION_EN [Content_Types].xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "CHAPTERS_2_3_CONCLUSION_EN docProps/core.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "CHAPTERS_2_3_CONCLUSION_EN docProps/app.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "CHAPTERS_2_3_CONCLUSION_EN word/document.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "CHAPTERS_2_3_CONCLUSION_EN word/styles.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "CHAPTERS_2_3_CONCLUSION_EN word/stylesWithEffects.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "CHAPTERS_2_3_CONCLUSION_EN word/settings.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "CHAPTERS_2_3_CONCLUSION_EN word/webSettings.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "CHAPTERS_2_3_CONCLUSION_EN word/fontTable.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "CHAPTERS_2_3_CONCLUSION_EN word/theme/theme1.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "CHAPTERS_2_3_CONCLUSION_EN customXml/item1.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "CHAPTERS_2_3_CONCLUSION_EN customXml/itemProps1.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "CHAPTERS_2_3_CONCLUSION_EN word/numbering.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "CHAPTERS_2_3_CONCLUSION_EN word/header1.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "CHAPTERS_2_3_CONCLUSION_EN word/footer1.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "PDF English CHAPTERS_2_3_CONCLUSION_EN",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "PDF no empty pages CHAPTERS_2_3_CONCLUSION_EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Markdown English CHAPTERS_2_3_CONCLUSION_EN",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "No program listings CHAPTERS_2_3_CONCLUSION_EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No unfilled diagram placeholders CHAPTERS_2_3_CONCLUSION_EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exists THESIS_WORKING_DRAFT_EN.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exists THESIS_WORKING_DRAFT_EN.docx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exists THESIS_WORKING_DRAFT_EN.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ZIP integrity THESIS_WORKING_DRAFT_EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "THESIS_WORKING_DRAFT_EN [Content_Types].xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "THESIS_WORKING_DRAFT_EN docProps/core.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "THESIS_WORKING_DRAFT_EN docProps/app.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "THESIS_WORKING_DRAFT_EN word/document.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "THESIS_WORKING_DRAFT_EN word/styles.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "THESIS_WORKING_DRAFT_EN word/stylesWithEffects.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "THESIS_WORKING_DRAFT_EN word/settings.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "THESIS_WORKING_DRAFT_EN word/webSettings.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "THESIS_WORKING_DRAFT_EN word/fontTable.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "THESIS_WORKING_DRAFT_EN word/theme/theme1.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "THESIS_WORKING_DRAFT_EN customXml/item1.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "THESIS_WORKING_DRAFT_EN customXml/itemProps1.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "THESIS_WORKING_DRAFT_EN word/numbering.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "THESIS_WORKING_DRAFT_EN word/header1.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "THESIS_WORKING_DRAFT_EN word/footer1.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "PDF English THESIS_WORKING_DRAFT_EN",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "PDF no empty pages THESIS_WORKING_DRAFT_EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Markdown English THESIS_WORKING_DRAFT_EN",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "No program listings THESIS_WORKING_DRAFT_EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No unfilled diagram placeholders THESIS_WORKING_DRAFT_EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exists SOURCES_AND_READING_PLAN_EN.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exists SOURCES_AND_READING_PLAN_EN.docx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exists SOURCES_AND_READING_PLAN_EN.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ZIP integrity SOURCES_AND_READING_PLAN_EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SOURCES_AND_READING_PLAN_EN [Content_Types].xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "SOURCES_AND_READING_PLAN_EN docProps/core.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "SOURCES_AND_READING_PLAN_EN docProps/app.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "SOURCES_AND_READING_PLAN_EN word/document.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "SOURCES_AND_READING_PLAN_EN word/styles.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "SOURCES_AND_READING_PLAN_EN word/stylesWithEffects.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "SOURCES_AND_READING_PLAN_EN word/settings.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "SOURCES_AND_READING_PLAN_EN word/webSettings.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "SOURCES_AND_READING_PLAN_EN word/fontTable.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "SOURCES_AND_READING_PLAN_EN word/theme/theme1.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "SOURCES_AND_READING_PLAN_EN customXml/item1.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "SOURCES_AND_READING_PLAN_EN customXml/itemProps1.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "SOURCES_AND_READING_PLAN_EN word/numbering.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "SOURCES_AND_READING_PLAN_EN word/header1.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "SOURCES_AND_READING_PLAN_EN word/footer1.xml",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "PDF English SOURCES_AND_READING_PLAN_EN",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "PDF no empty pages SOURCES_AND_READING_PLAN_EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Markdown English SOURCES_AND_READING_PLAN_EN",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "No program listings SOURCES_AND_READING_PLAN_EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No unfilled diagram placeholders SOURCES_AND_READING_PLAN_EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section 2.1. Formal Problem Statement",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section 2.2. Technical Documentation Corpus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section 2.3. Adaptive Selection Algorithm",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section 2.4. Conceptual Software Architecture",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section 3.1. Experimental Methodology",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section 3.2. Adaptation Potential",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section 3.3. Adaptive Method Evaluation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section 3.4. Computational Efficiency",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section Conclusion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section Appendix A.",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section Appendix B.",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section Appendix C.",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section Appendix D.",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section Appendix E.",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section Appendix F.",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Section Appendix G.",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Deferral explicit D01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Deferral explicit D02",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Deferral explicit D03",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Deferral explicit D04",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Deferral explicit D05",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Deferral explicit D06",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Deferral explicit D07",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Deferral explicit D08",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Deferral explicit D09",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Deferral explicit D10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Deferral explicit D11",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Deferral explicit D12",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific status / value H1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific status / value H2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific status / value HOLD",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific status / value PROPOSED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific status / value 99.4405%",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific status / value 58.6908%",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific status / value 38.3012",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific status / value 420",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific status / value 19.6678%",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific status / value 0.9899996223",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific status / value 0.769274",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific status / value 0.766714",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific status / value No new annotation budget",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific status / value not been independently tested",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific status / value partially achieved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 9",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 11",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 12",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 13",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 14",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 15",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 16",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 17",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 18",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 19",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 21",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 22",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 23",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 24",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliography entry 25",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Earlier Introduction and Chapter1 included",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conceptual model equations included",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Examples are illustrative only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Code appendix omission explained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Launch appendix omission explained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Saved fixed quality fixed0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Saved fixed quality fixed5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Saved fixed quality fixed10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Saved fixed quality fixed20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Saved fixed quality fixed50",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Saved Oracle quality binary_oracle",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Saved Oracle quality depth_quality_oracle",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Saved Oracle quality per_query_preservation_0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Saved Oracle quality cost_relative_0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Saved Oracle quality cost_relative_0.01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "8 theoretical flowcharts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG feature_availability",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure resolution feature_availability",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure DPI feature_availability",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SVG English feature_availability",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "PNG data_provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure resolution data_provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure DPI data_provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SVG English data_provenance",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "PNG static_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure resolution static_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure DPI static_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SVG English static_policy",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "PNG progressive_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure resolution progressive_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure DPI progressive_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SVG English progressive_policy",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "PNG system_architecture",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure resolution system_architecture",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure DPI system_architecture",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SVG English system_architecture",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "PNG evaluation_protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure resolution evaluation_protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure DPI evaluation_protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SVG English evaluation_protocol",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "PNG budget_fallback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure resolution budget_fallback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure DPI budget_fallback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SVG English budget_fallback",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "PNG launch_review",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure resolution launch_review",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figure DPI launch_review",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SVG English launch_review",
+      "passed": true,
+      "detail": "No Cyrillic text"
+    },
+    {
+      "check": "Local link continuation_assets/feature_availability.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/data_provenance.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/static_policy.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/progressive_policy.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/system_architecture.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/evaluation_protocol.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/budget_fallback.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/launch_review.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link assets/rag_architecture.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link assets/controller_options.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link assets/depth_quality.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link assets/depth_latency.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/feature_availability.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/data_provenance.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/static_policy.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/progressive_policy.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/system_architecture.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/evaluation_protocol.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/budget_fallback.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/launch_review.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link THESIS_WORKING_DRAFT_EN.docx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link THESIS_WORKING_DRAFT_EN.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link CHAPTERS_2_3_CONCLUSION_EN.docx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link CHAPTERS_2_3_CONCLUSION_EN.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link SOURCES_AND_READING_PLAN_EN.docx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link SOURCES_AND_READING_PLAN_EN.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link DEFERRED_SECTIONS_EN.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link CONTINUATION_VERIFICATION.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/feature_availability.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/feature_availability.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/data_provenance.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/data_provenance.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/static_policy.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/static_policy.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/progressive_policy.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/progressive_policy.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/system_architecture.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/system_architecture.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/evaluation_protocol.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/evaluation_protocol.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/budget_fallback.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/budget_fallback.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/launch_review.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Local link continuation_assets/launch_review.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Earlier files unchanged",
+      "passed": true,
+      "detail": "27113 protected; changes=[]"
+    }
+  ],
+  "failed_checks": [],
+  "protected_files": 27113,
+  "changed_previous_files": [],
+  "output_sha256": {
+    "SOURCES_AND_READING_PLAN_EN.md": "0c06541270b8d291a715196b0e87cef5b1d14852dcc8006ff6c1d5358a0597be",
+    "THESIS_WORKING_DRAFT_EN.docx": "442800b954c4adaeaea4221ac2379fdfc381b42d20ad9ab93a0da674abe5287c",
+    "CHAPTERS_2_3_CONCLUSION_EN.pdf": "92c5e0144f53637756e1e02adc959c4529e00e0679a9dee0345eccf42a2494d6",
+    "CHAPTERS_2_3_CONCLUSION_EN.md": "bd7cd6b2b9e437a00ee6b1ee4b2d59df5d2b141c948c8dcebedee8955599106c",
+    "SOURCES_AND_READING_PLAN_EN.pdf": "3ce6098e30879d86b7c167f1b932530a25dd5f0fd5e7647353b105c8a78b4893",
+    "SOURCES_AND_READING_PLAN_EN.docx": "db96d0698f2ecd985d0c2e4ac4eaeeaf0747eb375dffb5be4000bb7b592df5b4",
+    "THESIS_WORKING_DRAFT_EN.md": "4f6d0cac5b65f288b1c641b249b219306d9b4c728e431ca55e62cb21c10e672b",
+    "DEFERRED_SECTIONS_EN.md": "f2a7acd5e61a723e6bc365f7cef3080992f3c1fe50a33869709d9b1f6e6df86d",
+    "FLOWCHARTS_INDEX_EN.md": "8cefe2ca116fe6b3bcbed2e192e51a99452e511100a58cc48d242ada5e09f96f",
+    "THESIS_WORKING_DRAFT_EN.pdf": "23929d2b1e4594d41ec214fc4e08c7581801e6806d0ffb725808b6a2d8b15c8f",
+    "CONTINUATION_README_EN.md": "ee3601304a21349685246dc7ac8184feb73b8341f2e30eb19b5850dd74e8943e",
+    "CHAPTERS_2_3_CONCLUSION_EN.docx": "9135ffd78e41cc46ff88344f67f4d535a3a11e0be9a20ecb5e340bb000aad306",
+    "continuation_assets/system_architecture.svg": "62b792f2254d63183390db844f755db521fa62ee236a0b29c58e7f6e5f1b0fcd",
+    "continuation_assets/budget_fallback.png": "f9c84c7987cb81a43b0c565cbe6882aa09b4ff97819e986d46c340d280d12c13",
+    "continuation_assets/system_architecture.png": "34a6e1f6070786b3569320275589a0c450b99ab6311654353efc30115645bf65",
+    "continuation_assets/launch_review.png": "b793a74128b3395009a1969f83afdba900aee25daeadd5744a37f696c59da4b7",
+    "continuation_assets/progressive_policy.svg": "8421bb57b8366c30c337e32a2ff1b22a47540f95601f989bad2745540e17486e",
+    "continuation_assets/static_policy.png": "ca12cf12c18a4cb22204852219ab1607a387ef7e42ea80f5d127c6febf41281b",
+    "continuation_assets/budget_fallback.svg": "8d5ff409b3e97264bf8c394f6b89e765835fb38046229eaff74c636578f1f65e",
+    "continuation_assets/data_provenance.svg": "0d97ef24e2024c4b16b57c5ce5d9620e697c152bac98faeda3a1d0dc6ab2e92b",
+    "continuation_assets/data_provenance.png": "a9c325df27b8e18b1fd952550b482a858047cc6743abc315c34c3cce5cae506c",
+    "continuation_assets/feature_availability.svg": "3b6071e1655bfea6868f7a85cb52eea7cb30d2d36ab6e4857aa98a552d9e05d5",
+    "continuation_assets/launch_review.svg": "f468e92b9ed7eda37a98a64a9e50b3cafe83a2233402b704ca89781a597d615d",
+    "continuation_assets/evaluation_protocol.svg": "7b0230052dd81d5dddbc081e3231bd87ea5ad8425a46c843a7c8d6d8fddaa15e",
+    "continuation_assets/progressive_policy.png": "706c06a7d63e94cfb412ec07c7b01c42b121735eddc1702db9924df925cd86e1",
+    "continuation_assets/evaluation_protocol.png": "ac3fa832c9d654abb2d20843c66efdb70937a162f657e6d368cd68a78504e77d",
+    "continuation_assets/static_policy.svg": "52fbc75042e18dee8f009782f18eede2e75c5c6a35ed3dd118030914991b6c9b",
+    "continuation_assets/feature_availability.png": "e622aa409df1952143cf61f3c00b917126df32ec9f574e78ff496fbcc6275773",
+    "continuation_records/source_catalogue.json": "495c9242543733f6b9b3f7b9fc4d3b7e166a8470adbe7db13d4459f4f7c6ec5e",
+    "continuation_records/flowchart_index.json": "574230929ff28b979fd600a38c419cadf943af2a065c33004572848a3bbfa552",
+    "continuation_records/document_structure.json": "ef019661e540dcaafd4aabb0e672e1a3497368cf9c74f4db6cca0875a533b97c",
+    "continuation_records/preexisting_sha256.json": "46fd6100f3d05eb92ff02c7f6a2dbb09912918bceb4d91ab90ec4e69bf4b5766"
+  },
+  "visual_review": "All continuation pages reviewed as rendered contact sheets; selected theory/formula, flowchart, table, references and appendices inspected in detail. Consolidated Introduction/Chapter1 retained from the previously checked package.",
+  "literature_scope": "Targeted primary-source metadata/abstract checks and inherited project verification; restricted full-text access disclosed",
+  "application_code_changes": false,
+  "program_listings_in_manuscript": false,
+  "new_retrieval": 0,
+  "new_fits": 0,
+  "new_llm_calls": 0,
+  "new_judgments": 0,
+  "reserved_data_access": false,
+  "probe_aware_oracle_executed": false,
+  "next_stage_executed": false,
+  "git_push": false,
+  "hold_preserved": true,
+  "self_hash": "This verification file is excluded from its own hash map"
+}

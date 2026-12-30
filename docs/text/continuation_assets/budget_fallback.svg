@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="516.6pt" height="476.159844pt" viewBox="0 0 516.6 476.159844" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-30T21:25:53.105367</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 476.159844 
+L 516.6 476.159844 
+L 516.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 137.772 75.125049 
+L 378.828 75.125049 
+Q 380.5857 75.125049 380.5857 73.766769 
+L 380.5857 42.720369 
+Q 380.5857 41.362089 378.828 41.362089 
+L 137.772 41.362089 
+Q 136.0143 41.362089 136.0143 42.720369 
+L 136.0143 73.766769 
+Q 136.0143 75.125049 137.772 75.125049 
+z
+" clip-path="url(#pc6969843e0)" style="fill: #eef5f8; stroke: #087e8b; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 142.794 133.919169 
+L 258.3 108.693969 
+L 373.806 133.919169 
+L 258.3 159.144369 
+z
+" clip-path="url(#pc6969843e0)" style="fill: #fff4da; stroke: #ad7a22; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 17.244 261.403449 
+L 187.992 261.403449 
+Q 189.7497 261.403449 189.7497 260.045169 
+L 189.7497 201.833169 
+Q 189.7497 200.474889 187.992 200.474889 
+L 17.244 200.474889 
+Q 15.4863 200.474889 15.4863 201.833169 
+L 15.4863 260.045169 
+Q 15.4863 261.403449 17.244 261.403449 
+z
+" clip-path="url(#pc6969843e0)" style="fill: #fff1ee; stroke: #a45145; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 308.52 261.403449 
+L 494.334 261.403449 
+Q 496.0917 261.403449 496.0917 260.045169 
+L 496.0917 201.833169 
+Q 496.0917 200.474889 494.334 200.474889 
+L 308.52 200.474889 
+Q 306.7623 200.474889 306.7623 201.833169 
+L 306.7623 260.045169 
+Q 306.7623 261.403449 308.52 261.403449 
+z
+" clip-path="url(#pc6969843e0)" style="fill: #eef5f8; stroke: #087e8b; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 127.728 366.185049 
+L 388.872 366.185049 
+Q 390.6297 366.185049 390.6297 364.826769 
+L 390.6297 322.137969 
+Q 390.6297 320.779689 388.872 320.779689 
+L 127.728 320.779689 
+Q 125.9703 320.779689 125.9703 322.137969 
+L 125.9703 364.826769 
+Q 125.9703 366.185049 127.728 366.185049 
+z
+" clip-path="url(#pc6969843e0)" style="fill: #eef5f8; stroke: #087e8b; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #152b49" x="258.3" y="60.737694" transform="rotate(-0 258.3 60.737694)">Current information + actual paid work</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(204.43575 130.651981)">At least one permitted</text>
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(201.27225 142.174606)">action satisfies budget?</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(47.69325 221.910669)">Record infeasible state</text>
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(37.6815 233.433294)">apply approved alternative</text>
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(57.42075 244.955919)">or stop with failure</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(354.27 221.910669)">Apply frozen choice</text>
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(341.4285 233.433294)">within feasible action set</text>
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(340.99425 244.955919)">execute and record costs</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(149.694 340.215181)">Report final action AND total attempted work</text>
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(175.45575 351.737806)">never erase an already paid probe</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 258.3 75.766385 
+Q 258.3 91.231336 258.3 105.354646 
+" style="fill: none; stroke: #5f6f7f; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 260.3 101.354646 
+L 258.3 105.354646 
+L 256.3 101.354646 
+" style="fill: none; stroke: #5f6f7f; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 176.249121 156.313829 
+Q 140.284066 178.547709 105.460191 200.076104 
+" style="fill: none; stroke: #5f6f7f; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 109.914206 199.673921 
+L 105.460191 200.076104 
+L 107.810853 196.271582 
+" style="fill: none; stroke: #5f6f7f; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <g id="patch_9">
+     <path d="M 136.134 177.369678 
+L 149.454 177.369678 
+L 149.454 167.289678 
+L 136.134 167.289678 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ad7a22" x="142.794" y="174.667569" transform="rotate(-0 142.794 174.667569)">No</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 335.259759 156.426103 
+Q 366.273916 178.549022 396.195834 199.892829 
+" style="fill: none; stroke: #5f6f7f; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 394.10084 195.941753 
+L 396.195834 199.892829 
+L 391.777977 199.198179 
+" style="fill: none; stroke: #5f6f7f; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <g id="patch_11">
+     <path d="M 360.980016 177.369678 
+L 376.587984 177.369678 
+L 376.587984 167.289678 
+L 360.980016 167.289678 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ad7a22" x="368.784" y="174.667569" transform="rotate(-0 368.784 174.667569)">Yes</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 104.292358 261.134749 
+Q 150.327386 291.09182 195.237908 320.317124 
+" style="fill: none; stroke: #5f6f7f; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 192.97613 316.459098 
+L 195.237908 320.317124 
+L 190.794421 319.811731 
+" style="fill: none; stroke: #5f6f7f; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 397.334364 261.267393 
+Q 358.741261 291.090594 321.209761 320.093431 
+" style="fill: none; stroke: #5f6f7f; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 325.597778 319.230121 
+L 321.209761 320.093431 
+L 323.151924 316.065031 
+" style="fill: none; stroke: #5f6f7f; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #152b49" x="258.3" y="17.077969" transform="rotate(-0 258.3 17.077969)">Budget feasibility is checked before a successful action is claimed</text>
+   </g>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5f6f7f" x="250.2" y="467.037969" transform="rotate(-0 250.2 467.037969)">Conceptual specification • No controller implementation or new scientific execution</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc6969843e0">
+   <rect x="7.2" y="31.077969" width="502.2" height="388.08"/>
+  </clipPath>
+ </defs>
+</svg>

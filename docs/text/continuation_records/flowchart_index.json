@@ -1,0 +1,74 @@
+[
+  {
+    "key": "feature_availability",
+    "number": "2.1",
+    "title": "Information becomes available only after its cost is paid",
+    "description": "Feature availability and forbidden dependencies",
+    "png": "continuation_assets/feature_availability.png",
+    "svg": "continuation_assets/feature_availability.svg",
+    "evidence_type": "conceptual; proposed method"
+  },
+  {
+    "key": "data_provenance",
+    "number": "2.2",
+    "title": "Versioned corpus and judgment status remain separate",
+    "description": "Corpus identity, allowed membership, and relevance status",
+    "png": "continuation_assets/data_provenance.png",
+    "svg": "continuation_assets/data_provenance.svg",
+    "evidence_type": "conceptual; proposed method"
+  },
+  {
+    "key": "static_policy",
+    "number": "2.3",
+    "title": "Proposed static depth policy",
+    "description": "Single decision before cross-encoder scoring",
+    "png": "continuation_assets/static_policy.png",
+    "svg": "continuation_assets/static_policy.svg",
+    "evidence_type": "conceptual; proposed method"
+  },
+  {
+    "key": "progressive_policy",
+    "number": "2.4",
+    "title": "Proposed progressive depth policy with score reuse",
+    "description": "Finite stopping flow; mandatory probe and actual increments",
+    "png": "continuation_assets/progressive_policy.png",
+    "svg": "continuation_assets/progressive_policy.svg",
+    "evidence_type": "conceptual; proposed method"
+  },
+  {
+    "key": "system_architecture",
+    "number": "2.5",
+    "title": "Conceptual architecture: inference and evaluation boundaries",
+    "description": "Abstract components, with a one-way scientific evaluation boundary",
+    "png": "continuation_assets/system_architecture.png",
+    "svg": "continuation_assets/system_architecture.svg",
+    "evidence_type": "conceptual; proposed method"
+  },
+  {
+    "key": "evaluation_protocol",
+    "number": "3.1",
+    "title": "Proposed research gates; no automatic continuation",
+    "description": "Registration, feasibility, development, freeze, and independent decision",
+    "png": "continuation_assets/evaluation_protocol.png",
+    "svg": "continuation_assets/evaluation_protocol.svg",
+    "evidence_type": "conceptual; proposed method"
+  },
+  {
+    "key": "budget_fallback",
+    "number": "A.1",
+    "title": "Budget feasibility is checked before a successful action is claimed",
+    "description": "Fallback does not certify incompatible requirements",
+    "png": "continuation_assets/budget_fallback.png",
+    "svg": "continuation_assets/budget_fallback.svg",
+    "evidence_type": "conceptual; proposed method"
+  },
+  {
+    "key": "launch_review",
+    "number": "A.2",
+    "title": "Future launch-review checklist, expressed without commands",
+    "description": "Conceptual review procedure; no executable launch instructions",
+    "png": "continuation_assets/launch_review.png",
+    "svg": "continuation_assets/launch_review.svg",
+    "evidence_type": "conceptual; proposed method"
+  }
+]
