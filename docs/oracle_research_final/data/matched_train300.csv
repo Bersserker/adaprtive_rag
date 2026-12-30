@@ -1,0 +1,6 @@
+dataset,cohort,n,depth,quality_ndcg5,mean_ms,p95_ms,evidence,source_quality,source_latency
+A,matched Train300,300,0,0.6737857717572545,48.30439551111111,241.35481919999995,quality reconstruction + measured fixed runtime,artifacts/stage4_6/train/quality_matrix.csv,artifacts/stage4_6/benchmark_original/raw_timing_resources.csv
+A,matched Train300,300,5,0.7261773344505928,150.59238148,325.32641264999995,quality reconstruction + measured fixed runtime,artifacts/stage4_6/train/quality_matrix.csv,artifacts/stage4_6/benchmark_original/raw_timing_resources.csv
+A,matched Train300,300,10,0.7650339020121472,261.6216071366667,414.85354994999994,quality reconstruction + measured fixed runtime,artifacts/stage4_6/train/quality_matrix.csv,artifacts/stage4_6/benchmark_original/raw_timing_resources.csv
+A,matched Train300,300,20,0.769273651804371,487.3080720266667,631.36014415,quality reconstruction + measured fixed runtime,artifacts/stage4_6/train/quality_matrix.csv,artifacts/stage4_6/benchmark_original/raw_timing_resources.csv
+A,matched Train300,300,50,0.7667144212677401,1179.65955758,1440.2081412999999,quality reconstruction + measured fixed runtime,artifacts/stage4_6/train/quality_matrix.csv,artifacts/stage4_6/benchmark_original/raw_timing_resources.csv

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="572.4pt" height="315.629937pt" viewBox="0 0 572.4 315.629937" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-30T19:21:39.488010</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 315.629937 
+L 572.4 315.629937 
+L 572.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 124.38 90.827937 
+L 448.02 90.827937 
+Q 456.39 90.827937 456.39 86.669937 
+L 456.39 50.633937 
+Q 456.39 46.475937 448.02 46.475937 
+L 124.38 46.475937 
+Q 116.01 46.475937 116.01 50.633937 
+L 116.01 86.669937 
+Q 116.01 90.827937 124.38 90.827937 
+z
+" clip-path="url(#p9cfad19d5b)" style="fill: #f5f8fc; stroke: #087e8b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 18.36 226.655937 
+L 258.3 226.655937 
+Q 266.67 226.655937 266.67 222.497937 
+L 266.67 142.109937 
+Q 266.67 137.951937 258.3 137.951937 
+L 18.36 137.951937 
+Q 9.99 137.951937 9.99 142.109937 
+L 9.99 222.497937 
+Q 9.99 226.655937 18.36 226.655937 
+z
+" clip-path="url(#p9cfad19d5b)" style="fill: #f5f8fc; stroke: #087e8b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 314.1 226.655937 
+L 554.04 226.655937 
+Q 562.41 226.655937 562.41 222.497937 
+L 562.41 142.109937 
+Q 562.41 137.951937 554.04 137.951937 
+L 314.1 137.951937 
+Q 305.73 137.951937 305.73 142.109937 
+L 305.73 222.497937 
+Q 305.73 226.655937 314.1 226.655937 
+z
+" clip-path="url(#p9cfad19d5b)" style="fill: #f5f8fc; stroke: #087e8b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 124.38 298.727937 
+L 448.02 298.727937 
+Q 456.39 298.727937 456.39 294.569937 
+L 456.39 258.533937 
+Q 456.39 254.375937 448.02 254.375937 
+L 124.38 254.375937 
+Q 116.01 254.375937 116.01 258.533937 
+L 116.01 294.569937 
+Q 116.01 298.727937 124.38 298.727937 
+z
+" clip-path="url(#p9cfad19d5b)" style="fill: #f5f8fc; stroke: #087e8b; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #152b49" x="286.2" y="71.379887" transform="rotate(-0 286.2 71.379887)">Common BM25 + Dense + RRF candidate pool</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(70.201406 172.428605)">STATIC DEPTH SELECTION</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(53.213555 185.031477)">Query + initial retrieval features</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(70.13332 197.634348)">Choose 0 / 5 / 10 / 20 / 50</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(346.575469 172.429016)">PROGRESSIVE DEPTH SELECTION</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(356.887617 185.031887)">Probe5, then STOP or expand</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #152b49" transform="translate(350.965781 197.633938)">5 → 10 → 20 → 50; reuse scores</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #152b49" x="286.2" y="279.279887" transform="rotate(-0 286.2 279.279887)">Prefix sorting + original suffix → Top10 / context5</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 228.609932 93.103197 
+Q 185.760744 114.389568 144.41349 134.929817 
+" style="fill: none; stroke: #566678; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 149.332823 134.942528 
+L 144.41349 134.929817 
+L 147.375259 131.001977 
+" style="fill: none; stroke: #566678; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 343.790068 93.103197 
+Q 386.639256 114.389568 427.98651 134.929817 
+" style="fill: none; stroke: #566678; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 425.024741 131.001977 
+L 427.98651 134.929817 
+L 423.067177 134.942528 
+" style="fill: none; stroke: #566678; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 143.046299 228.580214 
+Q 185.759454 240.515785 226.857433 252.000019 
+" style="fill: none; stroke: #566678; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 223.211848 248.697034 
+L 226.857433 252.000019 
+L 222.027695 252.934697 
+" style="fill: none; stroke: #566678; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 429.353701 228.580214 
+Q 386.640546 240.515785 345.542567 252.000019 
+" style="fill: none; stroke: #566678; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 350.372305 252.934697 
+L 345.542567 252.000019 
+L 349.188152 248.697034 
+" style="fill: none; stroke: #566678; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c08a27" x="286.2" y="183.689937" transform="rotate(-0 286.2 183.689937)">OR</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 13.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #152b49" x="286.2" y="17.229937" transform="rotate(-0 286.2 17.229937)">Proposed controller options — not yet trained</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9cfad19d5b">
+   <rect x="7.2" y="31.229937" width="558" height="277.2"/>
+  </clipPath>
+ </defs>
+</svg>

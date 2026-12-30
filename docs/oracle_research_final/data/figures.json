@@ -1,0 +1,162 @@
+[
+  {
+    "number": 1,
+    "title": "История исследования",
+    "source": "Сохранённые протоколы 3–4.6; авторский синтез",
+    "description": "Хронология без причинного утверждения",
+    "chapter": 4,
+    "png": "figures/01_history.png",
+    "svg": "figures/01_history.svg",
+    "type": "conceptual"
+  },
+  {
+    "number": 2,
+    "title": "Исходные Oracle: сопоставимый Train",
+    "source": "artifacts/stage4_6/train/historical_pool_comparison.csv",
+    "description": "Разные action pools не вложены; historical quality",
+    "chapter": 3,
+    "png": "figures/02_original_oracles.png",
+    "svg": "figures/02_original_oracles.svg",
+    "type": "saved_numerical"
+  },
+  {
+    "number": 3,
+    "title": "Quality improvements: grouped OOF",
+    "source": "artifacts/stage4_3_2a/comparison.csv; artifacts/stage4_3_2a/statistics.json; artifacts/stage4_3_2b/comparison.csv; artifacts/stage4_3_2b/statistics.json; artifacts/stage4_3_3/comparison.csv; artifacts/stage4_3_3/statistics.json",
+    "description": "P2 содержит retrieval probe; не query-only. CIs не simultaneous",
+    "chapter": 4,
+    "png": "figures/03_query_only.png",
+    "svg": "figures/03_query_only.svg",
+    "type": "saved_numerical"
+  },
+  {
+    "number": 4,
+    "title": "Полезность полного reranking",
+    "source": "artifacts/stage4_6/train/quality_matrix.csv",
+    "description": "Все запросы сохранены, включая binary all-zero",
+    "chapter": 5,
+    "png": "figures/04_utility.png",
+    "svg": "figures/04_utility.svg",
+    "type": "saved_numerical"
+  },
+  {
+    "number": 5,
+    "title": "Глубина и качество; Train3061",
+    "source": "artifacts/stage4_6/train/fixed_quality.csv",
+    "description": "Реконструированное качество, weak labels",
+    "chapter": 9,
+    "png": "figures/05_depth_quality.png",
+    "svg": "figures/05_depth_quality.svg",
+    "type": "saved_numerical"
+  },
+  {
+    "number": 6,
+    "title": "Глубина и retention; Train3061",
+    "source": "artifacts/stage4_6/train/fixed_quality.csv",
+    "description": "Реконструированное качество, weak labels",
+    "chapter": 9,
+    "png": "figures/06_depth_retention.png",
+    "svg": "figures/06_depth_retention.svg",
+    "type": "saved_numerical"
+  },
+  {
+    "number": 7,
+    "title": "Глубина и measured mean latency",
+    "source": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv",
+    "description": "Train300; 3 повтора; batch1; квантиль по 900 наблюдениям/depth",
+    "chapter": 10,
+    "png": "figures/07_depth_mean_latency.png",
+    "svg": "figures/07_depth_mean_latency.svg",
+    "type": "saved_numerical"
+  },
+  {
+    "number": 8,
+    "title": "Глубина и measured p95 latency",
+    "source": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv",
+    "description": "Train300; 3 повтора; batch1; квантиль по 900 наблюдениям/depth",
+    "chapter": 10,
+    "png": "figures/08_depth_p95_latency.png",
+    "svg": "figures/08_depth_p95_latency.svg",
+    "type": "saved_numerical"
+  },
+  {
+    "number": 9,
+    "title": "Переносимость depth–quality",
+    "source": "artifacts/stage4_6/{train,validation,freshstack}/fixed_quality.csv",
+    "description": "Раздельные панели; не причинное сравнение",
+    "chapter": 11,
+    "png": "figures/09_dataset_comparison.png",
+    "svg": "figures/09_dataset_comparison.svg",
+    "type": "saved_numerical"
+  },
+  {
+    "number": 10,
+    "title": "Минимальные preserving depths",
+    "source": "artifacts/stage4_6/train/query_diagnostics.csv",
+    "description": "Не классификация реальной сложности запросов",
+    "chapter": 9,
+    "png": "figures/10_minimum_depth.png",
+    "svg": "figures/10_minimum_depth.svg",
+    "type": "saved_numerical"
+  },
+  {
+    "number": 11,
+    "title": "Budget-Constrained Oracle frontier",
+    "source": "artifacts/stage4_6/{train,validation,freshstack}/pair_budget_oracle.csv",
+    "description": "Линии соединяют наблюдаемые точки; не новая оптимизация",
+    "chapter": 7,
+    "png": "figures/11_budget_frontier.png",
+    "svg": "figures/11_budget_frontier.svg",
+    "type": "saved_numerical"
+  },
+  {
+    "number": 12,
+    "title": "Quality-Constrained Cost Oracle; Train3061",
+    "source": "artifacts/stage4_6/train/quality_constraints.csv",
+    "description": "Hindsight minimum cost; mean constraint допускает individual harm",
+    "chapter": 7,
+    "png": "figures/12_quality_cost.png",
+    "svg": "figures/12_quality_cost.svg",
+    "type": "saved_numerical"
+  },
+  {
+    "number": 13,
+    "title": "Fixed50, Fixed20 и hindsight Oracle",
+    "source": "artifacts/stage4_6/train/policy_summary.csv",
+    "description": "Не measured adaptive latency и не mixed-cohort quality–runtime",
+    "chapter": 9,
+    "png": "figures/13_fixed_vs_oracle.png",
+    "svg": "figures/13_fixed_vs_oracle.svg",
+    "type": "saved_numerical"
+  },
+  {
+    "number": 14,
+    "title": "Потенциальная экономия при mean-quality loss; Train3061",
+    "source": "artifacts/stage4_6/train/quality_constraints.csv",
+    "description": "Relative margin sensitivity; не утверждённые NI margins",
+    "chapter": 9,
+    "png": "figures/14_margin_saving.png",
+    "svg": "figures/14_margin_saving.svg",
+    "type": "saved_numerical"
+  },
+  {
+    "number": 15,
+    "title": "Предлагаемая архитектура; НЕ РЕАЛИЗОВАНА",
+    "source": "Авторский PROPOSED synthesis; без numerical experiment",
+    "description": "Альтернативные архитектуры, не последовательные контроллеры",
+    "chapter": 14,
+    "png": "figures/15_architecture.png",
+    "svg": "figures/15_architecture.svg",
+    "type": "conceptual"
+  },
+  {
+    "number": 16,
+    "title": "Переход Oracle → контроллер; только proposal",
+    "source": "Авторский PROPOSED synthesis; без numerical experiment",
+    "description": "Концептуальная схема, не измеренная система",
+    "chapter": 15,
+    "png": "figures/16_oracle_to_controller.png",
+    "svg": "figures/16_oracle_to_controller.svg",
+    "type": "conceptual"
+  }
+]

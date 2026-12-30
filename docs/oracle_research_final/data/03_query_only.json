@@ -1,0 +1,107 @@
+[
+  {
+    "dataset": "A",
+    "cohort": "Train OOF",
+    "n": 3061,
+    "method": "A0",
+    "quality": 0.7765060097870613,
+    "delta": -0.004023827161788265,
+    "ci": [
+      -0.008899884426522198,
+      0.0006610431762147224
+    ],
+    "p": 0.7622237776222378,
+    "source": "artifacts/stage4_3_2a/comparison.csv",
+    "stats_source": "artifacts/stage4_3_2a/statistics.json"
+  },
+  {
+    "dataset": "A",
+    "cohort": "Train OOF",
+    "n": 3061,
+    "method": "Robust A1",
+    "quality": 0.7771799135325711,
+    "delta": -0.0033499234162782305,
+    "ci": [
+      -0.008229726808615119,
+      0.0012656781906214194
+    ],
+    "p": 1.0,
+    "source": "artifacts/stage4_3_2a/comparison.csv",
+    "stats_source": "artifacts/stage4_3_2a/statistics.json"
+  },
+  {
+    "dataset": "A",
+    "cohort": "Train OOF",
+    "n": 3061,
+    "method": "Robust A2",
+    "quality": 0.7783457925977414,
+    "delta": -0.0021840443511080103,
+    "ci": [
+      -0.006729747572771391,
+      0.002102711231067337
+    ],
+    "p": 1.0,
+    "source": "artifacts/stage4_3_2a/comparison.csv",
+    "stats_source": "artifacts/stage4_3_2a/statistics.json"
+  },
+  {
+    "dataset": "A",
+    "cohort": "Train OOF",
+    "n": 3061,
+    "method": "OOD D1",
+    "quality": 0.7779711093200282,
+    "delta": -0.002558727628821198,
+    "ci": [
+      -0.006720425432954135,
+      0.0016673982653080419
+    ],
+    "p": 1.0,
+    "source": "artifacts/stage4_3_2a/comparison.csv",
+    "stats_source": "artifacts/stage4_3_2a/statistics.json"
+  },
+  {
+    "dataset": "A",
+    "cohort": "Train OOF",
+    "n": 3061,
+    "method": "Nonlinear B1",
+    "quality": 0.781959869250599,
+    "delta": 0.0014300323017495576,
+    "ci": [
+      -0.0008401922046211154,
+      0.003521448338349462
+    ],
+    "p": 0.6056394360563944,
+    "source": "artifacts/stage4_3_2b/comparison.csv",
+    "stats_source": "artifacts/stage4_3_2b/statistics.json"
+  },
+  {
+    "dataset": "A",
+    "cohort": "Train OOF",
+    "n": 3061,
+    "method": "Benefit-risk C1",
+    "quality": 0.780403455763866,
+    "delta": -0.0001263811849835157,
+    "ci": [
+      -0.0005820481761922265,
+      0.00024799814262918107
+    ],
+    "p": 0.7583241675832417,
+    "source": "artifacts/stage4_3_2b/comparison.csv",
+    "stats_source": "artifacts/stage4_3_2b/statistics.json"
+  },
+  {
+    "dataset": "A",
+    "cohort": "Train OOF",
+    "n": 3061,
+    "method": "Probe P2",
+    "quality": 0.7842813747770718,
+    "delta": 0.00375153782822243,
+    "ci": [
+      0.0015770027525864457,
+      0.006335196048926276
+    ],
+    "p": 0.003999600039996,
+    "source": "artifacts/stage4_3_3/comparison.csv",
+    "stats_source": "artifacts/stage4_3_3/statistics.json"
+  }
+]

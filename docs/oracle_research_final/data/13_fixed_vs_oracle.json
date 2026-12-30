@@ -1,0 +1,17 @@
+[
+  {
+    "policy": "fixed50",
+    "quality": 0.7805298369488495,
+    "total_pairs": 153050
+  },
+  {
+    "policy": "fixed20",
+    "quality": 0.7761626835617442,
+    "total_pairs": 61220
+  },
+  {
+    "policy": "cost_relative_0.01",
+    "quality": 0.7727463484362668,
+    "total_pairs": 2600
+  }
+]

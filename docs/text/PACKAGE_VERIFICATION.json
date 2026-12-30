@@ -1,0 +1,924 @@
+{
+  "verified_at": "2026-12-30T19:24:32.833357+03:00",
+  "status": "PASS",
+  "language": "English",
+  "manuscript_pages": 19,
+  "presentation_slides": 26,
+  "powerpoint_formats": [
+    "pptx",
+    "ppt"
+  ],
+  "speaker_notes": 26,
+  "checks": [
+    {
+      "check": "deliverable INTRODUCTION_AND_CHAPTER_1.docx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable ADAPTIVE_DEPTH_RESEARCH.pptx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable ADAPTIVE_DEPTH_RESEARCH.ppt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable INTRODUCTION_AND_CHAPTER_1.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable ADAPTIVE_DEPTH_RESEARCH.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable INTRODUCTION_AND_CHAPTER_1.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable README.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx ZIP integrity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx:[Content_Types].xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx:docProps/core.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx:docProps/app.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx:word/document.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx:word/styles.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx:word/stylesWithEffects.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx:word/settings.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx:word/webSettings.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx:word/fontTable.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx:word/theme/theme1.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx:customXml/item1.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx:customXml/itemProps1.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx:word/numbering.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx:word/header1.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1.docx:word/footer1.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx ZIP integrity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:docProps/core.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:docProps/app.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/presentation.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slideMasters/slideMaster1.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/presProps.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/theme/theme1.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/theme/theme2.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slideLayouts/slideLayout1.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slideLayouts/slideLayout2.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesMasters/notesMaster1.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide13.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide12.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide9.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide25.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide11.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide8.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide24.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide10.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide7.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide23.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide6.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide22.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide26.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide14.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide15.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide1.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide16.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide2.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide17.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide3.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide18.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide20.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide4.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide5.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide19.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/slides/slide21.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide13.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide12.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide11.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide9.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide10.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide8.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide7.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide6.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide5.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide4.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide3.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide2.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide1.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide26.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide14.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide25.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide24.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide23.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide22.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide21.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide19.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide20.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide18.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide17.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide16.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:ppt/notesSlides/notesSlide15.xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH.pptx:[Content_Types].xml contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word section Relevance of the Research Topic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word section State of Research and Development of the Problem",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word section Research Aim and Objectives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word section Object and Subject of the Research",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word section Research Hypothesis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word section Research Methods",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word section Scientific Novelty",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word section Theoretical and Practical Significance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word section 1.1. RAG Architecture and Technical Documentation as an Information Source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word section 1.2. Context Retrieval Strategies and Adaptive Query Routing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word section 1.3. Evaluation Metrics and Protocols, Limitations, and Problem Formulation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word has two data tables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "26 editable slides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "26 speaker note pages",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PPT compound binary header",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific qualification H1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific qualification H2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific qualification PROPOSED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific qualification Fixed20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific qualification HOLD",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific qualification 99.4405%",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific qualification 58.6908%",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific qualification 38.3012",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scientific qualification 420",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliographic record 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliographic record 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliographic record 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliographic record 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliographic record 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliographic record 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliographic record 7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliographic record 8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliographic record 9",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliographic record 10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliographic record 11",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliographic record 12",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bibliographic record 13",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word fixed quality fixed0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word retention fixed0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word fixed quality fixed5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word retention fixed5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word fixed quality fixed10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word retention fixed10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word fixed quality fixed20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word retention fixed20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word fixed quality fixed50",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word retention fixed50",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 0 mean_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 0 p50_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 0 p95_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 0 p99_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 5 mean_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 5 p50_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 5 p95_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 5 p99_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 10 mean_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 10 p50_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 10 p95_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 10 p99_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 20 mean_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 20 p50_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 20 p95_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 20 p99_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 50 mean_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 50 p50_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 50 p95_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Word measured latency 50 p99_ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1 PDF page count",
+      "passed": true,
+      "detail": "19"
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1 rendered PDF contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "INTRODUCTION_AND_CHAPTER_1 all PDF pages have text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH PDF page count",
+      "passed": true,
+      "detail": "26"
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH rendered PDF contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ADAPTIVE_DEPTH_RESEARCH all PDF pages have text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Legacy PPT was reopened and rendered",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Legacy PPT round-trip has26 slides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Legacy PPT rendered PDF contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SVG depth_quality.svg contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SVG depth_latency.svg contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SVG controller_options.svg contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SVG rag_architecture.svg contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Markdown INTRODUCTION_AND_CHAPTER_1.md contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Markdown README.md contains no Cyrillic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Four English figures",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Previous scientific files and documents preserved",
+      "passed": true,
+      "detail": "27085 protected; changed=[]"
+    }
+  ],
+  "failed_checks": [],
+  "protected_files": 27085,
+  "changed_previous_files": [],
+  "source_sha256": {
+    "artifacts/stage4_6/train/summary.json": "e493e3f88e8347b42484b6a26a08756d7ab9a971e728de873d943e69247c77bc",
+    "artifacts/stage4_6/train/fixed_quality.csv": "c462d8dc7e72047b22fb8d1d743df40b74eabd87122f0b9967e821fa535de7e3",
+    "artifacts/stage4_6/train/policy_summary.csv": "56f99ba77feef1e09eac9149288051f4e3c10ae678af2df12325269970cf783d",
+    "artifacts/stage4_6/benchmark_original/latency_summary.csv": "aba9a6a2bc5d04b79ffad882f61f35eb66ed778e7d96b7bccdf4283ded90fe7d",
+    "artifacts/stage4_6/benchmark_original/comparisons.csv": "7af4b3e28911ac30408bcb1dd79345fdac7e9bc286f1412056bcade69805eecc",
+    "artifacts/stage4_6/decision_gate.json": "f4d96d6bdeabc88851346b60f543d1308187b7d30a917ab8ee233e6032fe8b92",
+    "artifacts/stage4_6/completion.json": "fd573b8001455158cce7a6ddfad16126c413b6498128462737d2f16bd03cefa0",
+    "thesis/references.bib": "af0249fd560e41d4ee0429fae7741392356b07baa0c65fc0408bdd19222fc89c",
+    "research/bibliography_verification.md": "01a7c8bb9f2b58505d5a73e8c0189c5a7619c49ff6f4ef9c43600067e63c8d07",
+    "research/literature_matrix.md": "8209c9414cd6b128229ad47adbfe4408b1eb13f998c1c3f0f53e9086cddd8405",
+    "docs/oracle_research_final/ORACLE_RESEARCH_FINAL_REPORT.md": "9ff1c2533d5fde2453a795c2060be9c39636135a3ea34abe02d9acf4951e69b8",
+    "docs/oracle_research_final/REVISED_RESEARCH_HYPOTHESIS.md": "877d90f5bda5edb84a0ba1e8b7078f314d0ecbb4d2ef8e482f2f8b2859ba8b31"
+  },
+  "output_sha256": {
+    "INTRODUCTION_AND_CHAPTER_1.docx": "badb6808321089f66defc20a936b606e0b89e62398d35b0c4f66364981fccee4",
+    "ADAPTIVE_DEPTH_RESEARCH.ppt": "ed1327b00374071c26752202d5039a99aca26e0984d1c13c77d91cfc5e22808f",
+    "INTRODUCTION_AND_CHAPTER_1.pdf": "26e2f5a073c0b68cd88b23f033ff4e63a3b10394c3bab08838848f6ff8aa1ee6",
+    "ADAPTIVE_DEPTH_RESEARCH.pptx": "a881b345b2f1402714f309fc7ebb453ae7603075d2b38a9cac174ae69c8e60dd",
+    "INTRODUCTION_AND_CHAPTER_1.md": "a23d5c8f098e597e50096f52e2d3c5c5e1f75bd9320eabf6daeec56b3af20a5a",
+    "README.md": "26667df7bf4394b0c5b3e433696de5e59d8083fbc0749fa2096494e7be084d10",
+    "ADAPTIVE_DEPTH_RESEARCH.pdf": "dc1d27056bfd95c800b5d9ca4575b3eb5b9e41f0e5c7839b2d9af92b31daeca1",
+    "build/slides_rendered.txt": "c2bbacec7ffce6845ca868a57e766f67ce5d855ecaf715b9398e64ad9477dcda",
+    "build/manuscript_source.md": "171db6c5dcdf1df90237ee8d7a51681693bb2873d322c5aac419eb9234ca5afa",
+    "build/RENDERED_MANUSCRIPT.md": "a23d5c8f098e597e50096f52e2d3c5c5e1f75bd9320eabf6daeec56b3af20a5a",
+    "build/manuscript_rendered.txt": "038baf2f8a8886b8908df1f92916911770f78240096423f0f7851244423b5dae",
+    "build/slides_content.json": "155a6abbfd9436ea515e015a4d96c8c6223b0764e7a4b8c134df08e2499df1e9",
+    "build/ADAPTIVE_DEPTH_RESEARCH.odp": "e086fd3b021e4bcf1b0951192a3e580c668158d03574f8ae73da00f307925cd0",
+    "build/figure_sources.json": "03fb74a0eb5961f6c847a3f37499d85e6f5d4238ca008cf42c4a73fc1c4d8574",
+    "build/verify_package.py": "f30eebc95250530203e11cef79771ce035e3aa1a57769ebbc92f03d3cf185c0c",
+    "build/create_package.py": "4c6382467fc546eddf0b843b69d6afaa4a1e3233885e7f6aebcddc9b9a294c4a",
+    "build/preexisting_sha256.json": "2894b24b0dc30cd441d83fa15afeebd03525964d69ba93de7b17d7d14735bda4",
+    "assets/depth_quality.svg": "ac104a3519dd5d5137bc8bf6534f9d260975bd56c26dc20d7f2e4fe7731f75df",
+    "assets/depth_latency.svg": "7f9613dbefdd7a064d3667ddf8165be4768c5d2d722470da3635f9273752cabc",
+    "assets/controller_options.svg": "30b601171564790e385333db697189dcb89dcf81592aa27e32ef785402882bab",
+    "assets/depth_latency.png": "ba75bf8dc5ab44ca64b009ff805fad6152cbd5ba864bf0f2e1a817218c6fb9b4",
+    "assets/controller_options.png": "ee959312e3e77d27216ae271259a265a53aa6649702b2863e27c2c754f34d3e7",
+    "assets/depth_quality.png": "03e77ac74852a62851387381389d695e3fa75584b2e4721fe82cbedc23a70a20",
+    "assets/rag_architecture.png": "3c1ad00f38242c7ca92971c0dd65e12a582300391c8cfa700dfe8b496dd709b2",
+    "assets/rag_architecture.svg": "697b2cf6e359e085f9bdb6cac3e82b21ab4c92c3ab273e6262bcb05dc75dad27",
+    "build/legacy_preview/ADAPTIVE_DEPTH_RESEARCH.pdf": "f60159ec865429dbea03755dd51df249edd76433361f690bf9e82e4f77d542a8"
+  },
+  "visual_review": "All Word pages and all26 slides inspected as rendered contact sheets; selected detailed views and legacy round-trip inspected",
+  "new_model_training": 0,
+  "new_retrieval": 0,
+  "llm_calls": 0,
+  "new_judgments": 0,
+  "reserved_data_evaluation": false,
+  "next_stage_executed": false,
+  "git_push": false,
+  "hold_preserved": true,
+  "self_hash_convention": "Verification file excluded from its own hash map"
+}

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="628.2pt" height="295.629187pt" viewBox="0 0 628.2 295.629187" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-30T18:49:50.668794</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 295.629187 
+L 628.2 295.629187 
+L 628.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 19.476 115.831282 
+L 102.76975 115.831282 
+Q 109.76975 115.831282 109.76975 108.831282 
+L 109.76975 84.825813 
+Q 109.76975 77.825813 102.76975 77.825813 
+L 19.476 77.825813 
+Q 12.476 77.825813 12.476 84.825813 
+L 12.476 108.831282 
+Q 12.476 115.831282 19.476 115.831282 
+z
+" style="fill: #e9f1fb; stroke: #39658e; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(19.476 93.425227)">Oracle качества</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(19.476 105.427962)">Есть headroom</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 156.511046 96.828547 
+Q 179.06444 96.828547 200.499801 96.828547 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 196.499801 94.828547 
+L 200.499801 96.828547 
+L 196.499801 98.828547 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <g id="patch_4">
+     <path d="M 225.099 115.831282 
+L 318.847438 115.831282 
+Q 325.847438 115.831282 325.847438 108.831282 
+L 325.847438 84.825813 
+Q 325.847438 77.825813 318.847438 77.825813 
+L 225.099 77.825813 
+Q 218.099 77.825813 218.099 84.825813 
+L 218.099 108.831282 
+Q 218.099 115.831282 225.099 115.831282 
+z
+" style="fill: #e9f1fb; stroke: #39658e; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(225.099 93.425227)">Query-only / probe</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(225.099 105.427962)">Малый OOF gain</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 362.134046 96.828547 
+Q 384.68744 96.828547 406.122801 96.828547 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 402.122801 94.828547 
+L 406.122801 96.828547 
+L 402.122801 98.828547 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <g id="patch_6">
+     <path d="M 430.722 115.830501 
+L 484.081375 115.830501 
+Q 491.081375 115.830501 491.081375 108.830501 
+L 491.081375 84.826594 
+Q 491.081375 77.826594 484.081375 77.826594 
+L 430.722 77.826594 
+Q 423.722 77.826594 423.722 84.826594 
+L 423.722 108.830501 
+Q 423.722 115.830501 430.722 115.830501 
+z
+" style="fill: #e9f1fb; stroke: #39658e; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(430.722 93.425227)">RUN / SKIP</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(430.722 105.42718)">Gate FAIL</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_7">
+     <path d="M 19.476 238.327958 
+L 114.622875 238.327958 
+Q 121.622875 238.327958 121.622875 231.327958 
+L 121.622875 207.152177 
+Q 121.622875 200.152177 114.622875 200.152177 
+L 19.476 200.152177 
+Q 12.476 200.152177 12.476 207.152177 
+L 12.476 231.327958 
+Q 12.476 238.327958 19.476 238.327958 
+z
+" style="fill: #e9f1fb; stroke: #39658e; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(19.476 215.921903)">Глубины 0–50</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(19.476 227.924638)">Fixed20: measured</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 156.511046 219.240067 
+Q 179.06444 219.240067 200.499801 219.240067 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 196.499801 217.240067 
+L 200.499801 219.240067 
+L 196.499801 221.240067 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <g id="patch_9">
+     <path d="M 225.099 238.242802 
+L 292.208375 238.242802 
+Q 299.208375 238.242802 299.208375 231.242802 
+L 299.208375 207.237333 
+Q 299.208375 200.237333 292.208375 200.237333 
+L 225.099 200.237333 
+Q 218.099 200.237333 218.099 207.237333 
+L 218.099 231.242802 
+Q 218.099 238.242802 225.099 238.242802 
+z
+" style="fill: #e9f1fb; stroke: #39658e; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(225.099 215.836747)">Cost Oracle</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(225.099 227.839482)">GO feasibility</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 362.134046 219.240067 
+Q 384.68744 219.240067 406.122801 219.240067 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 402.122801 217.240067 
+L 406.122801 219.240067 
+L 402.122801 221.240067 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <g id="patch_11">
+     <path d="M 430.722 238.242021 
+L 511.117313 238.242021 
+Q 518.117313 238.242021 518.117313 231.242021 
+L 518.117313 207.238114 
+Q 518.117313 200.238114 511.117313 200.238114 
+L 430.722 200.238114 
+Q 423.722 200.238114 423.722 207.238114 
+L 423.722 231.242021 
+Q 423.722 238.242021 430.722 238.242021 
+z
+" style="fill: #e9f1fb; stroke: #39658e; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(430.722 215.836747)">Контроллер H2</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(430.722 227.8387)">PROPOSED</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="314.1" y="16.317187" transform="rotate(-0 314.1 16.317187)">Развитие исследовательской постановки; схема, не временная метрика</text>
+   </g>
+  </g>
+ </g>
+</svg>

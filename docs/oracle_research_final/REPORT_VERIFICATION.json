@@ -1,0 +1,4175 @@
+{
+  "verified_at": "2026-12-30T18:53:03.874544+03:00",
+  "status": "PASS",
+  "scope": "Additive scientific synthesis of saved allowed development artifacts; no new experiments",
+  "numerical_checks": 9554,
+  "report_checks": 810,
+  "failed_checks": [],
+  "protected_files_checked": 27019,
+  "changed_protected_files": [],
+  "initial_git_status": " M docs/thesis/RESULTS_FULL.md\n",
+  "current_git_status": " M docs/thesis/RESULTS_FULL.md\n?? docs/oracle_research_final/\n",
+  "source_artifacts_checked": 43,
+  "claims": 220,
+  "figures_png": 16,
+  "figures_svg": 16,
+  "local_links_checked": 211,
+  "report_word_count": 8414,
+  "historical_tests": {
+    "stage4_6_full_suite": 348,
+    "rerun_in_this_document_task": false
+  },
+  "current_validation": "Arithmetic, saved allocations and bootstrap intervals, raw timings, original seals; file preservation, local links, PNG/SVG and manual scientific review; no model tests run",
+  "new_model_fits": 0,
+  "new_retrieval": 0,
+  "llm_calls": 0,
+  "new_judgments": 0,
+  "new_calibration_test_audit_evaluation": false,
+  "probe_aware_oracle_executed": false,
+  "git_push": false,
+  "hold": true,
+  "h1_confirmed": false,
+  "h2_confirmed": false,
+  "oracle_feasibility_gate": "SUCCESS / GO; exploratory only",
+  "visual_review": [
+    "03_query_only.png",
+    "15_architecture.png",
+    "contact sheet all16"
+  ],
+  "manual_review": [
+    "formula definitions and ratio denominators",
+    "separate Train3061 and matched Train300",
+    "original H1 and RAAR FAIL preserved",
+    "pointwiseCI vs Holm distinctions",
+    "NI not inferred from point retention",
+    "mean Oracle harm vs per-query preservation",
+    "FreshStack Fixed0 stronger thanFull50",
+    "proposed thresholds not frozen"
+  ],
+  "limitations": [
+    "Preflight scope excludes reserved raw judgments, .env, symlinks, venvs and files outside named roots",
+    "Historical Calibration sensitivity uses already published aggregate report only",
+    "No independent semantic adjudication or new bibliography verification",
+    "Word count is not a fixed rendered page count; no PDF requested"
+  ],
+  "checks": [
+    {
+      "check": "preexisting regular files unchanged",
+      "passed": true,
+      "detail": "27019 protected; changes=[]"
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/train/summary.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/train/quality_matrix.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/train/query_diagnostics.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/validation/summary.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/validation/quality_matrix.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/validation/query_diagnostics.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/freshstack/summary.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/freshstack/quality_matrix.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/freshstack/query_diagnostics.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/train/quality.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/train/allocations.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/train/bootstrap.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/validation/quality.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/validation/allocations.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/validation/bootstrap.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/freshstack/quality.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/freshstack/allocations.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/freshstack/bootstrap.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/benchmark_original/raw_timing_resources.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/benchmark_original/latency_summary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/decision_gate.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/completion.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_3_2a/comparison.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_3_2a/statistics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_3_2b/comparison.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_3_2b/statistics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_3_3/comparison.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_3_3/statistics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_1/metrics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/runs/stage3/stage3-1798322390567674881-a0862018/summary.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_2b_freshstack/metrics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_4b/development_gate.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: docs/oracle/STAGE3_REPORT.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/oracle_sensitivity/ORACLE_SENSITIVITY_REPORT.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_2b_freshstack/dataset_manifest.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_4a/quality_analysis.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/plans/registration.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/plans/compatibility_amendment.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/verification.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/train/historical_pool_comparison.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/train/pair_budget_oracle.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/validation/pair_budget_oracle.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source hash: artifacts/stage4_6/freshstack/pair_budget_oracle.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "saved outcome arithmetic/CI/seal checks",
+      "passed": true,
+      "detail": "9554"
+    },
+    {
+      "check": "deliverable ORACLE_RESEARCH_FINAL_REPORT.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable ORACLE_RESEARCH_EXECUTIVE_SUMMARY.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable ORACLE_SUCCESS_JUSTIFICATION.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable REVISED_RESEARCH_HYPOTHESIS.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable ADAPTIVE_DEPTH_METHOD_PROPOSAL.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable UPDATED_RESEARCH_PLAN.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable THESIS_ORACLE_CHAPTER.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable SCIENTIFIC_CLAIMS_TRACEABILITY.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable FIGURES_INDEX.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable SOURCE_AUDIT.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deliverable README.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "17 report chapters",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no unfilled placeholders",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "original H1 preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "proposed H2 not frozen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "HOLD retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "non-inferiority limitation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "matched cohort disclosed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "different all-zero pools disclosed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "RAAR negative gate retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "freshstack stronger comparator disclosed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no next-stage execution claim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md figures/02_original_oracles.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../depth/COMPATIBILITY_DIAGNOSTIC.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/benchmark_original/compatibility.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md figures/15_architecture.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md figures/11_budget_frontier.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/validation/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/validation/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/validation/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/validation/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/validation/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/freshstack/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/freshstack/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/freshstack/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/freshstack/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/freshstack/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md figures/05_depth_quality.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md figures/06_depth_retention.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/policy_summary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/policy_summary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/policy_summary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/policy_summary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/policy_summary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md figures/10_minimum_depth.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/quality_constraints.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/quality_constraints.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/quality_constraints.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/quality_constraints.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/quality_constraints.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/quality_constraints.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md figures/12_quality_cost.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md figures/13_fixed_vs_oracle.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md figures/14_margin_saving.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/benchmark_original/raw_timing_resources.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/benchmark_original/raw_timing_resources.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/benchmark_original/raw_timing_resources.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/benchmark_original/raw_timing_resources.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/benchmark_original/raw_timing_resources.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md figures/07_depth_mean_latency.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md figures/08_depth_p95_latency.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md data/matched_train300.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md data/matched_train300.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md data/matched_train300.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md data/matched_train300.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md data/matched_train300.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md figures/09_dataset_comparison.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../depth/ORACLE_DEPTH_PROTOCOL_FULL.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/benchmark_original/comparisons.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/decision_gate.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../artifacts/stage4_6/benchmark_original/compatibility.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link THESIS_ORACLE_CHAPTER.md ../../thesis/references.bib",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../thesis/references.bib",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../oracl/AGENTS.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../oracl/PROTOCOL.yaml",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/02_original_oracles.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/01_history.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../oracle/STAGE3_REPORT.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/oracle_sensitivity/ORACLE_SENSITIVITY_REPORT.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_1/router_comparison.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_1/metrics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_1/metrics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_2/metrics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../routing/STAGE4_3_1.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_3_2a/comparison.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_3_2a/statistics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_3_2a/comparison.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_3_2a/statistics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_3_2a/comparison.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_3_2a/statistics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_3_2a/comparison.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_3_2a/statistics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_3_2b/comparison.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_3_2b/statistics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_3_2b/comparison.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_3_2b/statistics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_3_3/comparison.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_3_3/statistics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/03_query_only.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/04_utility.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_4b/development_gate.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../thesis/PROTOCOL_FULL.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../depth/COMPATIBILITY_DIAGNOSTIC.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/benchmark_original/compatibility.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/15_architecture.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/11_budget_frontier.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/validation/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/validation/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/validation/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/validation/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/validation/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/freshstack/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/freshstack/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/freshstack/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/freshstack/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/freshstack/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/05_depth_quality.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/06_depth_retention.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/policy_summary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/policy_summary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/policy_summary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/policy_summary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/policy_summary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/10_minimum_depth.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/quality_constraints.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/quality_constraints.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/quality_constraints.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/quality_constraints.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/quality_constraints.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/quality_constraints.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/12_quality_cost.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/13_fixed_vs_oracle.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/14_margin_saving.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/benchmark_original/raw_timing_resources.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/benchmark_original/raw_timing_resources.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/benchmark_original/raw_timing_resources.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/benchmark_original/raw_timing_resources.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/benchmark_original/raw_timing_resources.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/07_depth_mean_latency.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/08_depth_p95_latency.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md data/matched_train300.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md data/matched_train300.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md data/matched_train300.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md data/matched_train300.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md data/matched_train300.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/09_dataset_comparison.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../depth/ORACLE_DEPTH_PROTOCOL_FULL.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/benchmark_original/comparisons.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/decision_gate.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md ../../artifacts/stage4_6/benchmark_original/compatibility.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md figures/16_oracle_to_controller.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md UPDATED_RESEARCH_PLAN.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md SCIENTIFIC_CLAIMS_TRACEABILITY.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md SOURCE_AUDIT.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md FIGURES_INDEX.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_FINAL_REPORT.md REPORT_VERIFICATION.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link REVISED_RESEARCH_HYPOTHESIS.md ../../oracl/PROTOCOL.yaml",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_EXECUTIVE_SUMMARY.md ../../artifacts/stage4_6/train/policy_summary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_EXECUTIVE_SUMMARY.md ../../artifacts/stage4_6/benchmark_original/raw_timing_resources.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_EXECUTIVE_SUMMARY.md data/matched_train300.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_RESEARCH_EXECUTIVE_SUMMARY.md README.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/01_history.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/01_history.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/02_original_oracles.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/02_original_oracles.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/03_query_only.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/03_query_only.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/04_utility.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/04_utility.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/05_depth_quality.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/05_depth_quality.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/06_depth_retention.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/06_depth_retention.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/07_depth_mean_latency.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/07_depth_mean_latency.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/08_depth_p95_latency.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/08_depth_p95_latency.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/09_dataset_comparison.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/09_dataset_comparison.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/10_minimum_depth.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/10_minimum_depth.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/11_budget_frontier.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/11_budget_frontier.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/12_quality_cost.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/12_quality_cost.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/13_fixed_vs_oracle.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/13_fixed_vs_oracle.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/14_margin_saving.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/14_margin_saving.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/15_architecture.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/15_architecture.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/16_oracle_to_controller.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link FIGURES_INDEX.md figures/16_oracle_to_controller.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_SUCCESS_JUSTIFICATION.md ../depth/ORACLE_DEPTH_PROTOCOL_FULL.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_SUCCESS_JUSTIFICATION.md ../../artifacts/stage4_6/plans/registration.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_SUCCESS_JUSTIFICATION.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_SUCCESS_JUSTIFICATION.md ../../artifacts/stage4_6/train/fixed_quality.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_SUCCESS_JUSTIFICATION.md ../../artifacts/stage4_6/benchmark_original/comparisons.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_SUCCESS_JUSTIFICATION.md ../../artifacts/stage4_6/decision_gate.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_SUCCESS_JUSTIFICATION.md ../../artifacts/stage4_6/benchmark_original/compatibility.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_SUCCESS_JUSTIFICATION.md ../../artifacts/stage4_6/decision_gate.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ORACLE_SUCCESS_JUSTIFICATION.md data/matched_train300.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link ADAPTIVE_DEPTH_METHOD_PROPOSAL.md figures/15_architecture.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md ORACLE_RESEARCH_FINAL_REPORT.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md ORACLE_RESEARCH_EXECUTIVE_SUMMARY.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md ORACLE_SUCCESS_JUSTIFICATION.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md REVISED_RESEARCH_HYPOTHESIS.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md ADAPTIVE_DEPTH_METHOD_PROPOSAL.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md UPDATED_RESEARCH_PLAN.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md THESIS_ORACLE_CHAPTER.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md SCIENTIFIC_CLAIMS_TRACEABILITY.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md FIGURES_INDEX.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md SOURCE_AUDIT.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md REPORT_VERIFICATION.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md figures/",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md data/",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md data/matched_train300.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md build_evidence.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "link README.md verify_report.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "16 figures",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 01_history.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 01_history.png",
+      "passed": true,
+      "detail": "2617x1232"
+    },
+    {
+      "check": "PNG DPI 01_history.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 01_history.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 02_original_oracles.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 02_original_oracles.png",
+      "passed": true,
+      "detail": "2074x1257"
+    },
+    {
+      "check": "PNG DPI 02_original_oracles.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 02_original_oracles.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 03_query_only.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 03_query_only.png",
+      "passed": true,
+      "detail": "2723x1407"
+    },
+    {
+      "check": "PNG DPI 03_query_only.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 03_query_only.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 04_utility.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 04_utility.png",
+      "passed": true,
+      "detail": "2115x1256"
+    },
+    {
+      "check": "PNG DPI 04_utility.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 04_utility.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 05_depth_quality.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 05_depth_quality.png",
+      "passed": true,
+      "detail": "2101x1315"
+    },
+    {
+      "check": "PNG DPI 05_depth_quality.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 05_depth_quality.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 06_depth_retention.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 06_depth_retention.png",
+      "passed": true,
+      "detail": "2101x1315"
+    },
+    {
+      "check": "PNG DPI 06_depth_retention.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 06_depth_retention.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 07_depth_mean_latency.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 07_depth_mean_latency.png",
+      "passed": true,
+      "detail": "2115x1315"
+    },
+    {
+      "check": "PNG DPI 07_depth_mean_latency.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 07_depth_mean_latency.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 08_depth_p95_latency.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 08_depth_p95_latency.png",
+      "passed": true,
+      "detail": "2115x1315"
+    },
+    {
+      "check": "PNG DPI 08_depth_p95_latency.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 08_depth_p95_latency.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 09_dataset_comparison.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 09_dataset_comparison.png",
+      "passed": true,
+      "detail": "3005x1176"
+    },
+    {
+      "check": "PNG DPI 09_dataset_comparison.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 09_dataset_comparison.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 10_minimum_depth.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 10_minimum_depth.png",
+      "passed": true,
+      "detail": "2115x1315"
+    },
+    {
+      "check": "PNG DPI 10_minimum_depth.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 10_minimum_depth.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 11_budget_frontier.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 11_budget_frontier.png",
+      "passed": true,
+      "detail": "2074x1316"
+    },
+    {
+      "check": "PNG DPI 11_budget_frontier.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 11_budget_frontier.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 12_quality_cost.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 12_quality_cost.png",
+      "passed": true,
+      "detail": "2115x1315"
+    },
+    {
+      "check": "PNG DPI 12_quality_cost.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 12_quality_cost.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 13_fixed_vs_oracle.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 13_fixed_vs_oracle.png",
+      "passed": true,
+      "detail": "2772x1182"
+    },
+    {
+      "check": "PNG DPI 13_fixed_vs_oracle.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 13_fixed_vs_oracle.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 14_margin_saving.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 14_margin_saving.png",
+      "passed": true,
+      "detail": "2101x1315"
+    },
+    {
+      "check": "PNG DPI 14_margin_saving.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 14_margin_saving.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 15_architecture.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 15_architecture.png",
+      "passed": true,
+      "detail": "2617x1277"
+    },
+    {
+      "check": "PNG DPI 15_architecture.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 15_architecture.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature 16_oracle_to_controller.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG resolution 16_oracle_to_controller.png",
+      "passed": true,
+      "detail": "2617x1278"
+    },
+    {
+      "check": "PNG DPI 16_oracle_to_controller.png",
+      "passed": true,
+      "detail": "(299.9994, 299.9994)"
+    },
+    {
+      "check": "SVG valid 16_oracle_to_controller.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "32 figures files",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "plot axes 05_depth_quality",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "plot axes 06_depth_retention",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "plot axes 07_depth_mean_latency",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "plot axes 08_depth_p95_latency",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claims schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claims coverage",
+      "passed": true,
+      "detail": "220"
+    },
+    {
+      "check": "claim scope C001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C001",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C002",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C003",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C004",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C004",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C005",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C005",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C006",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C006",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C007",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C007",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C008",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C008",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C009",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C009",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C010",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C010",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C011",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C011",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C012",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C012",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C013",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C013",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C014",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C014",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C015",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C015",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C016",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C016",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C017",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C017",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C018",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C018",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C019",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C019",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C020",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C020",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C021",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C021",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C022",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C022",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C023",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C023",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C024",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C024",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C025",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C025",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C026",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C026",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C027",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C027",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C028",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C028",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C029",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C029",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C030",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C030",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C031",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C031",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C032",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C032",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C033",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C033",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C034",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C034",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C035",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C035",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C036",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C036",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C037",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C037",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C038",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C038",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C039",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C039",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C040",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C040",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C041",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C041",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C042",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C042",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C043",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C043",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C044",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C044",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C045",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C045",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C046",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C046",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C047",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C047",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C048",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C048",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C049",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C049",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C050",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C050",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C051",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C051",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C052",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C052",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C053",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C053",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C054",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C054",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C055",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C055",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C056",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C056",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C057",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C057",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C058",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C058",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C059",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C059",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C060",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C060",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C061",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C061",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C062",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C062",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C063",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C063",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C064",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C064",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C065",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C065",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C066",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C066",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C067",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C067",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C068",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C068",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C069",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C069",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C070",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C070",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C071",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C071",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C072",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C072",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C073",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C073",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C074",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C074",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C075",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C075",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C076",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C076",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C077",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C077",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C078",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C078",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C079",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C079",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C080",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C080",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C081",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C081",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C082",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C082",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C083",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C083",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C084",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C084",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C085",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C085",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C086",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C086",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C087",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C087",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C088",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C088",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C089",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C089",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C090",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C090",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C091",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C091",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C092",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C092",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C093",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C093",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C094",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C094",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C095",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C095",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C096",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C096",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C097",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C097",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C098",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C098",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C099",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C099",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C100",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C100",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C101",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C101",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C102",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C102",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C103",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C103",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C104",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C104",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C105",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C105",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C106",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C106",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C107",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C107",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C108",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C108",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C109",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C109",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C110",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C110",
+      "passed": true,
+      "detail": "artifacts/stage4_6/validation/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C111",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C111",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C112",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C112",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C113",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C113",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C114",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C114",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C115",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C115",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C116",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C116",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C117",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C117",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C118",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C118",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C119",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C119",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C120",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C120",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C121",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C121",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C122",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C122",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C123",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C123",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C124",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C124",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C125",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C125",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C126",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C126",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C127",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C127",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C128",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C128",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C129",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C129",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C130",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C130",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C131",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C131",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C132",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C132",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C133",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C133",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C134",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C134",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C135",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C135",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C136",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C136",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C137",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C137",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C138",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C138",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C139",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C139",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C140",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C140",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/fixed_quality.csv"
+    },
+    {
+      "check": "claim scope C141",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C141",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C142",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C142",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C143",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C143",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C144",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C144",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C145",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C145",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C146",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C146",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C147",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C147",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C148",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C148",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C149",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C149",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C150",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C150",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C151",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C151",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C152",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C152",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C153",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C153",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C154",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C154",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C155",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C155",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C156",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C156",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C157",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C157",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C158",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C158",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C159",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C159",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C160",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C160",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C161",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C161",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C162",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C162",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C163",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C163",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C164",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C164",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C165",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C165",
+      "passed": true,
+      "detail": "artifacts/stage4_6/freshstack/policy_summary.csv"
+    },
+    {
+      "check": "claim scope C166",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C166",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C167",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C167",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C168",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C168",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C169",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C169",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C170",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C170",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C171",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C171",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C172",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C172",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C173",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C173",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C174",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C174",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C175",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C175",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C176",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C176",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C177",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C177",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C178",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C178",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C179",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C179",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C180",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C180",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C181",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C181",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C182",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C182",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C183",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C183",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C184",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C184",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C185",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C185",
+      "passed": true,
+      "detail": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "check": "claim scope C186",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C186",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/comparison.csv"
+    },
+    {
+      "check": "claim source C186",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/statistics.json"
+    },
+    {
+      "check": "claim scope C187",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C187",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/comparison.csv"
+    },
+    {
+      "check": "claim source C187",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/statistics.json"
+    },
+    {
+      "check": "claim scope C188",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C188",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/comparison.csv"
+    },
+    {
+      "check": "claim source C188",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/statistics.json"
+    },
+    {
+      "check": "claim scope C189",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C189",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/comparison.csv"
+    },
+    {
+      "check": "claim source C189",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/statistics.json"
+    },
+    {
+      "check": "claim scope C190",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C190",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/comparison.csv"
+    },
+    {
+      "check": "claim source C190",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/statistics.json"
+    },
+    {
+      "check": "claim scope C191",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C191",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/comparison.csv"
+    },
+    {
+      "check": "claim source C191",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/statistics.json"
+    },
+    {
+      "check": "claim scope C192",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C192",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/comparison.csv"
+    },
+    {
+      "check": "claim source C192",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/statistics.json"
+    },
+    {
+      "check": "claim scope C193",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C193",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/comparison.csv"
+    },
+    {
+      "check": "claim source C193",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2a/statistics.json"
+    },
+    {
+      "check": "claim scope C194",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C194",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2b/comparison.csv"
+    },
+    {
+      "check": "claim source C194",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2b/statistics.json"
+    },
+    {
+      "check": "claim scope C195",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C195",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2b/comparison.csv"
+    },
+    {
+      "check": "claim source C195",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2b/statistics.json"
+    },
+    {
+      "check": "claim scope C196",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C196",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2b/comparison.csv"
+    },
+    {
+      "check": "claim source C196",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2b/statistics.json"
+    },
+    {
+      "check": "claim scope C197",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C197",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2b/comparison.csv"
+    },
+    {
+      "check": "claim source C197",
+      "passed": true,
+      "detail": "artifacts/stage4_3_2b/statistics.json"
+    },
+    {
+      "check": "claim scope C198",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C198",
+      "passed": true,
+      "detail": "artifacts/stage4_3_3/comparison.csv"
+    },
+    {
+      "check": "claim source C198",
+      "passed": true,
+      "detail": "artifacts/stage4_3_3/statistics.json"
+    },
+    {
+      "check": "claim scope C199",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C199",
+      "passed": true,
+      "detail": "artifacts/stage4_3_3/comparison.csv"
+    },
+    {
+      "check": "claim source C199",
+      "passed": true,
+      "detail": "artifacts/stage4_3_3/statistics.json"
+    },
+    {
+      "check": "claim scope C200",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C200",
+      "passed": true,
+      "detail": "artifacts/runs/stage3/stage3-1798322390567674881-a0862018/summary.json"
+    },
+    {
+      "check": "claim scope C201",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C201",
+      "passed": true,
+      "detail": "artifacts/runs/stage3/stage3-1798322390567674881-a0862018/summary.json"
+    },
+    {
+      "check": "claim scope C202",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C202",
+      "passed": true,
+      "detail": "artifacts/runs/stage3/stage3-1798322390567674881-a0862018/summary.json"
+    },
+    {
+      "check": "claim scope C203",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C203",
+      "passed": true,
+      "detail": "artifacts/stage4_1/metrics.json"
+    },
+    {
+      "check": "claim scope C204",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C204",
+      "passed": true,
+      "detail": "artifacts/stage4_1/metrics.json"
+    },
+    {
+      "check": "claim scope C205",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C205",
+      "passed": true,
+      "detail": "artifacts/stage4_2b_freshstack/metrics.json"
+    },
+    {
+      "check": "claim scope C206",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C206",
+      "passed": true,
+      "detail": "artifacts/stage4_2b_freshstack/metrics.json"
+    },
+    {
+      "check": "claim scope C207",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C207",
+      "passed": true,
+      "detail": "artifacts/stage4_2b_freshstack/metrics.json"
+    },
+    {
+      "check": "claim scope C208",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C208",
+      "passed": true,
+      "detail": "artifacts/stage4_2b_freshstack/metrics.json"
+    },
+    {
+      "check": "claim scope C209",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C209",
+      "passed": true,
+      "detail": "artifacts/stage4_4b/development_gate.json"
+    },
+    {
+      "check": "claim scope C210",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C210",
+      "passed": true,
+      "detail": "artifacts/stage4_4b/development_gate.json"
+    },
+    {
+      "check": "claim scope C211",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C211",
+      "passed": true,
+      "detail": "artifacts/stage4_4b/development_gate.json"
+    },
+    {
+      "check": "claim scope C212",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C212",
+      "passed": true,
+      "detail": "docs/oracle_research_final/data/matched_train300.csv"
+    },
+    {
+      "check": "claim source C212",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/quality_matrix.csv"
+    },
+    {
+      "check": "claim scope C213",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C213",
+      "passed": true,
+      "detail": "docs/oracle_research_final/data/matched_train300.csv"
+    },
+    {
+      "check": "claim source C213",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/quality_matrix.csv"
+    },
+    {
+      "check": "claim scope C214",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C214",
+      "passed": true,
+      "detail": "docs/oracle_research_final/data/matched_train300.csv"
+    },
+    {
+      "check": "claim source C214",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/quality_matrix.csv"
+    },
+    {
+      "check": "claim scope C215",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C215",
+      "passed": true,
+      "detail": "docs/oracle_research_final/data/matched_train300.csv"
+    },
+    {
+      "check": "claim source C215",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/quality_matrix.csv"
+    },
+    {
+      "check": "claim scope C216",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C216",
+      "passed": true,
+      "detail": "docs/oracle_research_final/data/matched_train300.csv"
+    },
+    {
+      "check": "claim source C216",
+      "passed": true,
+      "detail": "artifacts/stage4_6/train/quality_matrix.csv"
+    },
+    {
+      "check": "claim scope C217",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C217",
+      "passed": true,
+      "detail": "artifacts/stage4_6/decision_gate.json"
+    },
+    {
+      "check": "claim scope C218",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C218",
+      "passed": true,
+      "detail": "artifacts/stage4_6/decision_gate.json"
+    },
+    {
+      "check": "claim scope C219",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C219",
+      "passed": true,
+      "detail": "artifacts/oracle_sensitivity/ORACLE_SENSITIVITY_REPORT.md"
+    },
+    {
+      "check": "claim scope C220",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "claim source C220",
+      "passed": true,
+      "detail": "artifacts/stage4_1/metrics.json"
+    },
+    {
+      "check": "unchanged scientific gate",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "new_files_sha256": {
+    "ADAPTIVE_DEPTH_METHOD_PROPOSAL.md": "a20cc35d9cfe47cc2ed3382c160c7f1e2cd9224ab2f103ffa7440906cefacc08",
+    "FIGURES_INDEX.md": "1777ce94985393bad14563667a1621d61b37f563b2931683a9ad3bc7d5e5340f",
+    "ORACLE_RESEARCH_EXECUTIVE_SUMMARY.md": "22d9a6f79fe08b61936a068017fc7a0e0ae16df15d0f3f46a1c689a7e087d4e0",
+    "ORACLE_RESEARCH_FINAL_REPORT.md": "9ff1c2533d5fde2453a795c2060be9c39636135a3ea34abe02d9acf4951e69b8",
+    "ORACLE_SUCCESS_JUSTIFICATION.md": "3f38cbfbcdb94665842eedfda1c42f2fc52a206de765d6381661c88de3363955",
+    "README.md": "afa5d0d25e2d70dc84d1338a4f4db7996df0f47bd20b23dcadbf95cb47477897",
+    "REVISED_RESEARCH_HYPOTHESIS.md": "877d90f5bda5edb84a0ba1e8b7078f314d0ecbb4d2ef8e482f2f8b2859ba8b31",
+    "SCIENTIFIC_CLAIMS_TRACEABILITY.csv": "d5236ff51e8acf0c50b2870bc363b390a2a203dcc66641ce2011d2c0397b0106",
+    "SOURCE_AUDIT.md": "299f5c1972844ec1579f60b61bbfa2c38006c2409d0df86195a5bc5908854f0e",
+    "THESIS_ORACLE_CHAPTER.md": "c21aa82655d48a065967e93c77bd06b51d4793104ee9c5a5f91ef23c999e5ab3",
+    "UPDATED_RESEARCH_PLAN.md": "1fbfc37ef12b21531a56b3fbdf70e65244589890fd2672dcac544c94cec60a12",
+    "build_evidence.py": "7668c993510b5850ee6008e873e71b6e91aea12270c908576402e7efafc9c73c",
+    "data/02_original_oracles.json": "7a5e5f2f17c4fabdb4aefc986d0f8430b402310101bdd1e9ad87a31291271eea",
+    "data/03_query_only.json": "9209b43b42c8b7a7ad0b016cb3f9fb74cf59081b7d06bf20e79ba0d10d3e7145",
+    "data/04_utility.json": "76f050033f5cfa5df790813114822624371fd6ee91b1a533d3882b1030f53b9e",
+    "data/05_depth_quality.json": "22a7909d8e2ed1dd8e4ac178cfe69818e56904bc016f3275a3eaf7a15241dce1",
+    "data/06_depth_retention.json": "912236beb941af0eab2741f4b7e785323429afc0fdaf17e5e93cc22e1772d3b8",
+    "data/07_depth_mean_latency.json": "981b91d4815e5c1c9786f1a8488a5c88f408c58f76edb71a5816ab3606167e04",
+    "data/08_depth_p95_latency.json": "62dd74b63327df719e2432f5e1d3617b184077621065b8c9b3dcf97ddc8c2a94",
+    "data/09_dataset_comparison.json": "71a8936a3798a6d27e3e0ecbd23d7cf00370f9f286a9eac4ae59467a80dbb0a2",
+    "data/10_minimum_depth.json": "4133449c7bf679144d1bc1eb4ec345869a5fbd3b9854315c8c43e8435dad97e2",
+    "data/11_budget_frontier.json": "fc6cd91e29462b6d9a83b524cad3c62b5db20ed5e2203bdb70f694a114e65cc0",
+    "data/12_quality_cost.json": "e9e4086bd47aaf31b0a9e42eef16f22cfbd70ebd2d7386419fc526416a1d86ff",
+    "data/13_fixed_vs_oracle.json": "9a5a638632166e03452f469002df2f974e6bb69909f4ec2b2c43ea43d047c184",
+    "data/14_margin_saving.json": "d250bb02bcdf58bd394e11ff36de1bd9b4dffc64623f1dcf9d509af2f8ad9b27",
+    "data/evidence_summary.json": "500392d88473e5ad47421f49316b9905a35336fab939aa281d5a309a99a4c0c3",
+    "data/figures.json": "9ddb6285de3f3ea8db569fc908184b04f90f418c218acb822fa641d38f42ed05",
+    "data/historical_quality.json": "9209b43b42c8b7a7ad0b016cb3f9fb74cf59081b7d06bf20e79ba0d10d3e7145",
+    "data/matched_train300.csv": "3a483b5c52e3f39c3fd75684f67016a78d54ff72d7781d8a7ea947f2db4da286",
+    "data/numerical_checks.json": "37f4223879aacba8aae7098343d7129adab53640ce0b650dfb4b7fac5c79f865",
+    "data/prior_files_sha256.json": "7a42278e036d4dff28c492b034373ab069e876dbe405d38ed76a296439bc9e96",
+    "data/source_artifacts_sha256.json": "94c4fc9fd8b3c7efc95e6419b6db663ae8e56b0373c723b0a8cee354cd4b383e",
+    "figures/01_history.png": "5f119f5c973bd99965fe30102969cb8fd3cbbdeaba1ac3bb5a608b4ffffcc4db",
+    "figures/01_history.svg": "90996ff1405ae5406965dece10900a318bdc9fa40e676d1a65ef382fb9861dd3",
+    "figures/02_original_oracles.png": "b14a562cadca580f15a8ffda59dd5e01b3f0efab3a61014ab068834b9ada8954",
+    "figures/02_original_oracles.svg": "9310a80ee362285ea46a13aef96e26fd2fe8740a62acdbb8911e2eb0c577d18c",
+    "figures/03_query_only.png": "15c17c77b4165aa2b1d1c00f27ab4c732b743e72fc815f00300a6d5f3871d01e",
+    "figures/03_query_only.svg": "6aa6ea7109952bfa5eaca7530fb47f518f9bf151e7aa624bcd142ab477829084",
+    "figures/04_utility.png": "ab7a252c5457a4f4e68094aebd85521dac0614570ba0a5d0509a759add4a1046",
+    "figures/04_utility.svg": "6e46f5fb0d922e75e0d8bbaf114dc5d9e7b06d63f99c8414ceece7753caff556",
+    "figures/05_depth_quality.png": "d8ecf1369f1fbbf567d647094fcdf1dfae5038db6e1826fa1815264ae03ad09d",
+    "figures/05_depth_quality.svg": "3016aa2c9953cbfb04d6a86db7c731cba8eed13ab462f7aa94dfc05f8d01f86e",
+    "figures/06_depth_retention.png": "4e264179199df026713886afe6b1e0dffcde0c59b52c33221c150ee9636716e2",
+    "figures/06_depth_retention.svg": "2dd18fd897de077fa83bdaeb5d2fe727a4a0b57ce6dfd9dbecdcecb84d4c65f4",
+    "figures/07_depth_mean_latency.png": "cadb08407e5c8dd8807dfc12603d337ae17d042178541d4830eef25e73955d85",
+    "figures/07_depth_mean_latency.svg": "d06758cce25870d87d4b69abc0ec83734635fd08ca9bfb938b62473c6608830b",
+    "figures/08_depth_p95_latency.png": "8b06d3189596af0120c13a6cd5b332e033ca9bed8dd54d07d360e78a1ac945b7",
+    "figures/08_depth_p95_latency.svg": "6d217362a06fc7f68f3f100e0918ae98196dccd81e6cbdda171782db1cd5b7fe",
+    "figures/09_dataset_comparison.png": "04984ed930572551d8bcb2c01822a4818ba065e0434ccc1d1cb99d360041964a",
+    "figures/09_dataset_comparison.svg": "f6c19bf3c0144215bbbc3a2845ff410657965835616950c63e20e96fff70d349",
+    "figures/10_minimum_depth.png": "8afff68cfff2ba096a00086da051940410f955fa7b20745d6ab4fe0d140853f9",
+    "figures/10_minimum_depth.svg": "0a4ac6eab3e0ae302b777d01b5e5276e213f9de1f404b7a35a444dcd97570fa8",
+    "figures/11_budget_frontier.png": "a860e06cf31c9cdfc8134197d48c615da55cab2ea5e2b1c4d9694d5686d4682b",
+    "figures/11_budget_frontier.svg": "1d391e1361030a51609b6c8abf46214c814e57d168385417b4e432ecd76083ac",
+    "figures/12_quality_cost.png": "4b109c088f8b851c2c29b46b5c1ac33cf477c4da6246b24e5bc574fcbd7962c8",
+    "figures/12_quality_cost.svg": "d96eaad096ecfd40667662098a44b895622147c2a112b90ff713b92635c8c4a6",
+    "figures/13_fixed_vs_oracle.png": "b3f06f7f17483b70a8c447449b1dcdb7f9e67f38d8429f862dcaee5f5e95f5a8",
+    "figures/13_fixed_vs_oracle.svg": "938c27960a280819970fce77fd450002c0e4c935b9edeb40161be7a22a2e4199",
+    "figures/14_margin_saving.png": "1eb95474451d538d01f9b481c756908eba30f1c40bb372de4734b6f1fa96bcec",
+    "figures/14_margin_saving.svg": "cb9921bc89a4392a6d05c4e85b08da420ae11dc462b95ac219b68f611b521722",
+    "figures/15_architecture.png": "48a0e137538fd9f8eb2daca48e00ca3f472fbfee7cbcff7844f487c8911aa632",
+    "figures/15_architecture.svg": "7e6256a46745fcda86ed644c95a8649242d3bfba750e78a8d4b60c5c3dc4e6ce",
+    "figures/16_oracle_to_controller.png": "3c80056540b306f447bae546209766b3e6d797ed2f77b259088e8257d04d2443",
+    "figures/16_oracle_to_controller.svg": "d3d355dd3c015b2bbba7279566aa6234bb82952e0fe243816e7f51df84850cc1",
+    "verify_report.py": "33834f4191723941849c7cd132705d302d9351b7a44fd625ad1cc0e5381d6929"
+  },
+  "self_hash_convention": "REPORT_VERIFICATION.json excluded from its own hash manifest; all other generated files covered"
+}

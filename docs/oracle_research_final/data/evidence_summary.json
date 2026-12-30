@@ -1,0 +1,119 @@
+{
+  "cohorts": {
+    "train": {
+      "n": 3061,
+      "resampling_groups": 505,
+      "all_zero": 236,
+      "historical_four_pool_all_zero": 225,
+      "binary_pool_all_zero": 262,
+      "nonmonotone": 116,
+      "all_equal": 1795,
+      "optimal_ties": 2659,
+      "per_query_requires50": 45
+    },
+    "validation": {
+      "n": 745,
+      "resampling_groups": 122,
+      "all_zero": 27,
+      "historical_four_pool_all_zero": 26,
+      "binary_pool_all_zero": 31,
+      "nonmonotone": 28,
+      "all_equal": 436,
+      "optimal_ties": 640,
+      "per_query_requires50": 13
+    },
+    "freshstack": {
+      "n": 203,
+      "resampling_groups": 203,
+      "all_zero": 54,
+      "historical_four_pool_all_zero": 48,
+      "binary_pool_all_zero": 65,
+      "nonmonotone": 75,
+      "all_equal": 55,
+      "optimal_ties": 96,
+      "per_query_requires50": 17
+    }
+  },
+  "gate": {
+    "recommendation": "GO",
+    "fixed_optimization_useful": true,
+    "adaptive_reserve_sufficient": true,
+    "selected_fixed_depth": 20,
+    "fixed_retention": 0.9944048860397486,
+    "fixed_pair_saving": 0.6,
+    "fixed_measured_mean_latency_saving": 0.5869078761788277,
+    "runtime_regime": "benchmark_original",
+    "all300_joint_compatible": true,
+    "oracle_99pct_pair_saving": 0.9830120875530872,
+    "additional_absolute_pair_saving": 0.38301208755308724,
+    "additional_reserve_threshold": 0.1,
+    "learnability_established": false,
+    "h2_confirmed": false,
+    "stage4_6c_authorized": false
+  },
+  "mean_speedup_20": 2.420767529406831,
+  "p95_reduction_20": 0.5616188201935142,
+  "additional_fraction_of_fixed20": 0.957530218882718,
+  "matched300": [
+    {
+      "dataset": "A",
+      "cohort": "matched Train300",
+      "n": 300,
+      "depth": 0,
+      "quality_ndcg5": 0.6737857717572545,
+      "mean_ms": 48.30439551111111,
+      "p95_ms": 241.35481919999995,
+      "evidence": "quality reconstruction + measured fixed runtime",
+      "source_quality": "artifacts/stage4_6/train/quality_matrix.csv",
+      "source_latency": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "dataset": "A",
+      "cohort": "matched Train300",
+      "n": 300,
+      "depth": 5,
+      "quality_ndcg5": 0.7261773344505928,
+      "mean_ms": 150.59238148,
+      "p95_ms": 325.32641264999995,
+      "evidence": "quality reconstruction + measured fixed runtime",
+      "source_quality": "artifacts/stage4_6/train/quality_matrix.csv",
+      "source_latency": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "dataset": "A",
+      "cohort": "matched Train300",
+      "n": 300,
+      "depth": 10,
+      "quality_ndcg5": 0.7650339020121472,
+      "mean_ms": 261.6216071366667,
+      "p95_ms": 414.85354994999994,
+      "evidence": "quality reconstruction + measured fixed runtime",
+      "source_quality": "artifacts/stage4_6/train/quality_matrix.csv",
+      "source_latency": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "dataset": "A",
+      "cohort": "matched Train300",
+      "n": 300,
+      "depth": 20,
+      "quality_ndcg5": 0.769273651804371,
+      "mean_ms": 487.3080720266667,
+      "p95_ms": 631.36014415,
+      "evidence": "quality reconstruction + measured fixed runtime",
+      "source_quality": "artifacts/stage4_6/train/quality_matrix.csv",
+      "source_latency": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    },
+    {
+      "dataset": "A",
+      "cohort": "matched Train300",
+      "n": 300,
+      "depth": 50,
+      "quality_ndcg5": 0.7667144212677401,
+      "mean_ms": 1179.65955758,
+      "p95_ms": 1440.2081412999999,
+      "evidence": "quality reconstruction + measured fixed runtime",
+      "source_quality": "artifacts/stage4_6/train/quality_matrix.csv",
+      "source_latency": "artifacts/stage4_6/benchmark_original/raw_timing_resources.csv"
+    }
+  ]
+}
